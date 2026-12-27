@@ -4,7 +4,20 @@
 
 Umut burada. Kod da burada.
 
-Siyasal iletişim ve kampanya modellerinin Claude Code skill'i olarak açık kaynak derlemi. İki model var: Murat Ongun iletişim modeli (basın, sözcülük, kriz yanıtı) ve Necati Özkan kampanya modeli (strateji, konumlandırma, hikâye, slogan, film, saha). Başka modeller eklenecek.
+Bu depo, bağımsız geliştiriciler birlikte büyütsün diye açıldı. Ülkesinin Cumhuriyet değerlerine yeniden dönmesi için tek çatı altında, kimseye bağlı olmadan katkı sunmak isteyen herkese açık: yazılımcılar, vibe coder'lar, kreatifler, iletişimciler, sosyal medya yöneticileri, öğrenciler ve her meslekten gönüllüler.
+
+## İki skill
+
+Depoda şu an iki Claude Code skill'i var. İkisi de bir işi belirli bir iletişim okulunun yöntemine göre kurar ve her önerinin dayanağını etiketleyerek gösterir.
+
+| Skill | Ne için var | Nerede kullanılır | Neye katkı sağlar |
+|---|---|---|---|
+| `ongun`: Murat Ongun iletişim modeli | Basın ilişkisi, sözcülük ve kriz yanıtı | Basın açıklaması, yalanlama ve düzeltme, tekzip, iddiaya hızlı yanıt, kriz planı | Yanlış bilginin belgeyle, hızlı ve tutarlı biçimde düzeltilmesine |
+| `ozkan`: Necati Özkan kampanya modeli | Kampanya stratejisi ve yaratıcı iş | Konumlandırma, lider hikâyesi, slogan, reklam filmi, mecra planı, saha ve gönüllü düzeni | Bir adayın ya da fikrin tek mesaj etrafında tutarlı bir kampanyaya dönüşmesine |
+
+Ajans tutamayan bir ilçe örgütü, bir gençlik kolu, bir sivil girişim ya da tek başına çalışan bir gönüllü de aynı yöntemle çalışabilsin diye.
+
+**Yakında: Brezilya ve Sırbistan iletişim modelleri de eklenecek.**
 
 ## Dışarıda milyonlarca Ekrem var, milyonlarca Ongun var
 
