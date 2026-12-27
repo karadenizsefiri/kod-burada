@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-label="Kod Burada. Umut burada, kod da burada.">
+  <rect width="1280" height="640" fill="#C8102E"/>
+  <!-- konum iğnesi: "burada" -->
+  <g transform="translate(1084 56)" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round">
+    <path d="M60 0a60 60 0 0 1 60 60c0 44-60 110-60 110S0 104 0 60A60 60 0 0 1 60 0z"/>
+    <circle cx="60" cy="60" r="20" fill="#fff" stroke="none"/>
+  </g>
+  <text x="96" y="190" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="600" fill="#fff" opacity=".85">Umut burada.</text>
+  <text x="96" y="370" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="170" font-weight="900" textLength="1088" lengthAdjust="spacingAndGlyphs" fill="#fff">KOD BURADA</text>
+  <rect x="96" y="404" width="1088" height="10" fill="#fff"/>
+  <text x="96" y="500" font-family="Consolas, 'Courier New', monospace" font-size="34" textLength="1010" lengthAdjust="spacingAndGlyphs" fill="#fff">$ git clone https://github.com/karadenizsefiri/kod-burada</text>
+  <rect x="1120" y="470" width="20" height="38" fill="#fff">
+    <animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="96" y="572" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#fff" opacity=".8">Siyasal iletişim modelleri · açık kaynak · bağımsız analiz</text>
+</svg>

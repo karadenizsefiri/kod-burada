@@ -1,5 +1,7 @@
 # Kod Burada
 
+![Kod Burada](assets/kod-burada.svg)
+
 Umut burada. Kod da burada.
 
 Siyasal iletişim modellerinin Claude Code skill'i olarak açık kaynak derlemi; ilk model Murat Ongun iletişim modeli, başka modeller eklenecek.
