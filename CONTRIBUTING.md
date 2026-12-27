@@ -1,5 +1,7 @@
 # Katkı rehberi
 
+Bu depo katkıya açıktır. Uzman olmak gerekmez: eksik bir kaynak, yanlış bir tarih, skill'in tökezlediği bir istek ya da "şu da eklenmeli" diyen tek satırlık bir öneri yeterlidir. Her issue ve PR okunur.
+
 ## Nasıl katkı verilir
 
 1. Önce issue açın; değişiklik orada tartışılır.
