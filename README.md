@@ -2,7 +2,7 @@
 
 ![Kod Burada](assets/kod-burada.svg)
 
-Umut burada. Kod da burada.
+Umut Burada. Kod burada.
 
 Bu depo, bağımsız geliştiriciler birlikte büyütsün diye açıldı. Ülkesinin Cumhuriyet değerlerine yeniden dönmesi için tek çatı altında, kimseye bağlı olmadan katkı sunmak isteyen herkese açık: yazılımcılar, vibe coder'lar, kreatifler, iletişimciler, sosyal medya yöneticileri, öğrenciler ve her meslekten gönüllüler.
 
