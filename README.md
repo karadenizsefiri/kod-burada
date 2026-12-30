@@ -6,9 +6,9 @@ Umut Burada. Kod burada.
 
 Bu depo, bağımsız geliştiriciler birlikte büyütsün diye açıldı. Ülkesinin Cumhuriyet değerlerine yeniden dönmesi için tek çatı altında, kimseye bağlı olmadan katkı sunmak isteyen herkese açık: yazılımcılar, vibe coder'lar, kreatifler, iletişimciler, sosyal medya yöneticileri, öğrenciler ve her meslekten gönüllüler.
 
-## Üç skill
+## Üç açık skill, bir kilitli skill
 
-Depoda şu an üç Claude Code skill'i var. Üçü de bir işi belirli bir iletişim okulunun yöntemine göre kurar ve her önerinin dayanağını etiketleyerek gösterir.
+Depoda şu an üç açık Claude Code skill'i var. Üçü de bir işi belirli bir iletişim okulunun yöntemine göre kurar ve her önerinin dayanağını etiketleyerek gösterir.
 
 | Skill | Ne için var | Nerede kullanılır | Neye katkı sağlar |
 |---|---|---|---|
@@ -17,6 +17,10 @@ Depoda şu an üç Claude Code skill'i var. Üçü de bir işi belirli bir ileti
 | `sirbistan`: Sırbistan iletişim modeli (Otpor, CANVAS, 2024-2026 öğrenci hareketi) | Partisiz, şiddetsiz sivil kampanya | Talep metni, eylem takvimi, isim ve sembol, destek sütunları haritası, yaftaya karşılık | Parası ve arkası olmayan bir topluluğun somut bir talebi hukuka uygun, disiplinli ve sürdürülebilir bir kampanyaya çevirmesine |
 
 Ajans tutamayan bir ilçe örgütü, bir gençlik kolu, bir sivil girişim ya da tek başına çalışan bir gönüllü de aynı yöntemle çalışabilsin diye.
+
+### 🔒 `imamoglu`: İmamoğlu lider dili modeli
+
+Aday nasıl dursun, nasıl konuşsun: sokak, karşı mahalle, kürsü, canlı yayında saldırı, kriz anı, seçim gecesi. Dava ve hukuk bilgisi içerdiği için erişim kontrollüdür: burada yalnız tanıtımı durur, dosyaları bu depoda yoktur. [Tanıtım ve örnek yanıt](skills/imamoglu/README.md) · [Erişim iste](https://github.com/karadenizsefiri/kod-burada/issues/new?template=erisim-istegi.md)
 
 **Yakında: Brezilya iletişim modeli de eklenecek.**
 
@@ -38,7 +42,7 @@ Her öneri okunur. Kod burada; gerisi sende. Nasıl katkı verileceği: [CONTRIB
 
 ## Bu depo ne değildir
 
-- Murat Ongun'la, Necati Özkan'la, Otpor'la, CANVAS'la, Sırbistan'daki öğrenci hareketiyle ya da adı geçen hiçbir kişi veya kurumla bağlantılı değildir, onların onayını taşımaz. Tamamen kamuya açık kaynaklardan derlenmiş bağımsız bir analizdir.
+- Murat Ongun'la, Necati Özkan'la, Ekrem İmamoğlu'yla, İBB'yle, CHP'yle, Otpor'la, CANVAS'la, Sırbistan'daki öğrenci hareketiyle ya da adı geçen hiçbir kişi veya kurumla bağlantılı değildir, onların onayını taşımaz. Tamamen kamuya açık kaynaklardan derlenmiş bağımsız bir analizdir.
 - Sırbistan modeli yalnız şiddetsiz ve hukuka uygun iletişimi kapsar. Bir taktiğin Sırbistan'da yapılmış olması Türkiye'de hukuka uygun olduğunu göstermez; yol kapatma gibi taktikler olgu olarak anlatılır, önerilmez.
 - `[İDDİA]` etiketli satırlar yargı sürecindeki iddialardır, kesinleşmiş hüküm değildir; masumiyet karinesi geçerlidir.
 - `HUKUKI-CERCEVE.md` dosyaları hukuki tavsiye değildir.
@@ -46,7 +50,7 @@ Her öneri okunur. Kod burada; gerisi sende. Nasıl katkı verileceği: [CONTRIB
 
 ## İçerik
 
-Her model aynı yapıdadır: `SKILL.md` (giriş kapısı), `model/` (bilgi tabanı), `evals/` (sınama vakaları, çıktılar, puanlama).
+Her açık model aynı yapıdadır: `SKILL.md` (giriş kapısı), `model/` (bilgi tabanı), `evals/` (sınama vakaları, çıktılar, puanlama).
 
 ### `skills/ongun/`: Murat Ongun iletişim modeli
 
@@ -106,9 +110,13 @@ Otpor (1998-2000), CANVAS doktrini ve yayılımı, 2016-2024 ara dalgaları, 202
 | `model/GORUSME-SORULARI.md` | Boş alanları kapatacak görüşme soruları |
 | `model/akil-haritasi.mmd` | Modelin akıl haritası (Mermaid) |
 
+### 🔒 `skills/imamoglu/`: İmamoğlu lider dili modeli
+
+Yalnız `README.md` (tanıtım, örnek yanıt, sınama özeti). `SKILL.md` ve `model/` kilitli depodadır.
+
 ## Kurulum
 
-İstediğiniz modelin klasörünü `~/.claude/skills/` altına kopyalayın (Windows: `%USERPROFILE%\.claude\skills\`). Komutlar depo kökünde çalıştırılır ve üç modeli birden kurar.
+İstediğiniz modelin klasörünü `~/.claude/skills/` altına kopyalayın (Windows: `%USERPROFILE%\.claude\skills\`). Komutlar depo kökünde çalıştırılır ve üç açık modeli birden kurar. `imamoglu` bu komutla kurulmaz; erişim isteği gerekir.
 
 Bash:
 
@@ -171,6 +179,7 @@ Her skill, temiz bağlamlı bir ajanın görevi yapıp ayrı bir ajanın puanlad
 - Ongun: 6 vaka, 5 tur. T1–T3 GEÇTİ (2.–3. tur); T4–T6 son turda BELİRSİZ; KALDI yok. Son turdan sonraki 7 düzeltme henüz sınanmadı. Ayrıntı: `skills/ongun/evals/ciktilar/PUANLAMA.md`.
 - Özkan: 7 vaka, 4 tur. Yedi vakanın yedisi GEÇTİ (T4, T7 2. turda; T1–T3 3. turda; T5, T6 4. turda). 3. ve 4. tur kısmidir: yalnız kalan vakalar yeniden çalıştırıldı, son iki kural düzeltmesinden sonra T1–T4 ve T7 yeniden sınanmadı. Ayrıntı: `skills/ozkan/evals/ciktilar/PUANLAMA.md`.
 - Sırbistan: 7 vaka, 3 tur. Yedi vakanın yedisi GEÇTİ (T4 1. turda; T2, T3 2. turda; T1, T5, T6, T7 3. turda). 2. ve 3. tur kısmidir: yalnız kalan vakalar yeniden çalıştırıldı, son kural düzeltmelerinden sonra T2, T3 ve T4 yeniden sınanmadı. 3. turda ağır ya da orta atıf uyuşmazlığı çıkmadı; hafif notlar dosyada duruyor. Ayrıntı: `skills/sirbistan/evals/ciktilar/PUANLAMA.md`.
+- İmamoğlu (🔒): 11 vaka, 7 tur. 9 vaka son sınamasında GEÇTİ; T5 (dava sorusu) ve T7 (kriz anı) KALDI. Turlar kısmidir, son kılavuz düzeltmesi sınanmadı. Özet: `skills/imamoglu/README.md`.
 
 ## Bilinen sınırlar
 
@@ -191,4 +200,4 @@ Skill'lerin kendi sınırı: belgesiz suçlama, ses veya görüntü taklidi (dee
 
 ## Katkı ve lisans
 
-Depoya doğrudan yazma yoktur; issue açın ya da fork + pull request gönderin ([CONTRIBUTING.md](CONTRIBUTING.md)). Lisans: [MIT](LICENSE).
+Depoya doğrudan yazma yoktur; issue açın ya da fork + pull request gönderin ([CONTRIBUTING.md](CONTRIBUTING.md)). Lisans: [MIT](LICENSE). MIT yalnız bu depodaki dosyaları kapsar; kilitli İmamoğlu modeli MIT kapsamında değildir.
