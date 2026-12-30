@@ -3,7 +3,7 @@ name: ozkan
 description: Necati Özkan kampanya modeli. "Özkan'a göre kur/uyarla", "Özkan olsa nasıl yapardı", "Özkan gözüyle bak" denince ya da kampanya stratejisi, konumlandırma, lider hikâyesi, slogan, reklam filmi, mecra planı, saha/gönüllü, lansman işi istenince ÖNCE bunu çalıştır. Basın ve kriz yanıtı için ongun, gençlik kolları için genclik.
 ---
 
-# Özkan modeli: giriş kapısı
+# Özkan modeli v.1.1: giriş kapısı
 
 Kök: bu skill klasörünün içindeki model/ (dosya yolları model/ ile başlar). Beklenti: genel pazarlama tavsiyesi değil; Özkan'ın belgeli yöntem izinden kurulmuş, kodlu dayanaklı, doğrudan uygulanabilir hamle.
 

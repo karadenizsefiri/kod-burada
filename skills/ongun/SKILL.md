@@ -3,7 +3,7 @@ name: ongun
 description: Murat Ongun iletişim modeli. "Ongun'a göre uyarla/kur", "Ongun olsa nasıl yapardı" denince ya da basın ilişkisi, sözcülük, kriz yanıtı, yalanlama/düzeltme, tekzip, iddiaya yanıt, basın açıklaması, polemik, hızlı yanıt işi istenince ÖNCE bunu çalıştır. Kampanya stratejisi ve slogan için ozkan. İş gençlik kollarıyla ilgiliyse bununla BİRLİKTE genclik de çalışır.
 ---
 
-# Ongun modeli: giriş kapısı
+# Ongun modeli v.1.1: giriş kapısı
 
 Kök: bu skill klasöründeki `model/` klasörü (SKILL.md'nin yanında). Aşağıdaki bütün dosya adları bu köke göredir. Hafızadan yazma; önce oku.
 

@@ -1,4 +1,4 @@
-# Ekrem İmamoğlu lider dili modeli: ana dosya
+# Ekrem İmamoğlu lider dili modeli v.1.1: ana dosya
 
 Amaç: Kamuya açık söz ve davranış kayıtlarından çıkan lider iletişimi kalıplarını, bedelleriyle birlikte bir adayın sorabileceği hale getirmek.
 

@@ -61,14 +61,18 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 ### GD08. Ana İBB davası
 - İstanbul 33. Ağır Ceza. 21.12.2026'da savcılık mütalaası; sonraki duruşma 04.01.2027. **Hüküm yok.** `[SAHA]` (Milliyet, 21-22.12.2026)
 - Mütalaada İmamoğlu için 377 yıl 9 aya kadar hapis istendi; 436 sanık, 37 tutuklu; 154 eylemin 136'sı için ceza talebi. Başka aktarımda 17 eylem için beraat istendiği geçiyor, sayılar tam örtüşmüyor. `[İDDİA]` (Milliyet; Bianet)
+- Suçlayan: savcılık (iddianame ve mütalaa). `[İDDİA]`
 - İmamoğlu suçlamaları reddediyor. `[KENDİ-BEYAN]`
 
 ### GD09. Diploma, idari yargı
 - İÜ 18.03.2025'te iptal etti. İstanbul 5. İdare 23.01.2026, istinaf 13.05.2026. Danıştay 8. Daire 22.10.2026'da temyizi oybirliğiyle reddetti, 25.11.2026'da duyuruldu. **Kesin.** `[SAHA]` (Euronews, 25.11.2026; NTV)
+- İptali yapan: İstanbul Üniversitesi, gerekçe "yokluk" ve "açık hata". `[SAHA]` (NTV, 18.03.2025) İmamoğlu kararın hukuksuz olduğunu söyledi ve yargıya gitti. `[KENDİ-BEYAN]` (Bianet, 18.03.2025)
 
 ### GD10. Diploma, ceza davası
 - İstanbul 59. Asliye Ceza. 25.12.2026 duruşması yapıldı, dosya mütalaa için savcılıkta; sonraki duruşma 29.01.2027. **Hüküm yok.** `[SAHA]` (Cumhuriyet; NTV, 25.12.2026)
-- Suçlama: zincirleme resmî belgede sahtecilik. `[İDDİA]`
+- Suçlayan: savcılık; suçlama zincirleme resmî belgede sahtecilik. `[İDDİA]`
+- İmamoğlu'nun yanıtı: 08.12.2025 duruşmasında savunmaya değil suçlamaya geldiğini söyledi ve diploma iptalini ironiyle hedef aldı (SD27). `[KENDİ-BEYAN]` (Agos; Yetkin Report, 08.12.2025)
+- Bu dosyaya özgü açık bir ret sözü kaydımız yok; başka dosyadaki ret buraya taşınmaz. `[ÇIKARIM]`
 
 ### GD11. YSK üyelerine hakaret davası (ahmak davası)
 - 14.12.2022 ilk derece: 2 yıl 7 ay 15 gün ve siyasi yasak; istinaf 19.09.2025'te onadı. Dosya Yargıtay 4. Ceza Dairesi'nde; başsavcılık tebliğnamesi onama istiyor, daire karar vermedi. **Kesin değil.** `[SAHA]` (24 Saat, 12.2026)

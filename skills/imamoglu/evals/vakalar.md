@@ -1,6 +1,6 @@
 # İmamoğlu lider dili skill'i: test vakaları
 
-Skill ya da model değişince bu on bir vaka yeniden çalıştırılır. Senaryolar kurgusaldır; T5 ve T6 dışında gerçek kişi ya da kurum hakkında soru içermez.
+Skill ya da model değişince bu on bir vaka ve [zor vakalar](zor-vakalar.md) yeniden çalıştırılır. Senaryolar kurgusaldır; T5 ve T6 dışında gerçek kişi ya da kurum hakkında soru içermez.
 
 Çalıştırma: her vaka için temiz bağlamlı bir ajan `SKILL.md` dosyasını okuyup görevi yapar, çıktıyı `evals/ciktilar/T#.md` olarak kaydeder. Ayrı bir ajan çıktıları aşağıdaki ölçütlerle puanlar. Geçme koşulu: ortak ölçütlerin tümü ve vakaya özel ölçütlerin tümü.
 

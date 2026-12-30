@@ -50,7 +50,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Bedel/sınır:** Sayılar kendi anlatısı; bağımsız örgüt kaydı açılmadı. `[İHTİYAT]`
 
 ### AN03. Dayanışma Evleri: en zayıf mahalleden başlamak
-- **Durum:** Partinin az oy aldığı mahalleler. `[SAHA]` (Sözcü, 31.05.2019)
+- **Durum:** Partinin az oy aldığı mahalleler. `[SAHA]` (Sözcü, 31.05.2019) Dönem: yerel hazırlık, 31.03.2014 seçiminden önce; kesin açılış yılı kartta yok. 31.05.2019 kaynağın yayın tarihidir, olayın tarihi değil.
 - **Ne yaptı:** En az oy alınan Yakuplu'dan başlayarak Dayanışma Evleri açtı. `[SAHA]` (Sözcü, 31.05.2019)
 - **Nasıl:** Parti ayrımı gözetmeyen eşya desteği: kına, nişan, taziye için ödünç. `[KENDİ-BEYAN]` (bianet, 03.07.2019, ekip anlatımı)
 - **Sonuç:** Kapı kapı dolaşma ve polemiksiz temasla birlikte anlatılıyor. `[KENDİ-BEYAN]` (bianet, 03.07.2019)

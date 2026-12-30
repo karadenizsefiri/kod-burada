@@ -18,7 +18,9 @@ Bu depo katkıya açıktır. Uzman olmak gerekmez: eksik bir kaynak, yanlış bi
 6. Belgesiz suçlama, deepfake ve sahte hesap içeriği kabul edilmez.
 7. Bir PR tek iş yapar.
 8. `SKILL.md` ya da `MODEL.md` değişirse `evals/vakalar.md` vakaları yeniden çalıştırılır ve sonuç PR'a yazılır.
+9. `python tools/dogrula.py` temiz geçmeli; GitHub Actions her PR'da çalıştırır. Zorunlu dosyaları, sürümü, bağlantıları, kart atıflarını ve her kartta kaynak izini denetler. Kaynağın doğruluğunu denetlemez.
+10. Yayımlanan her skill değişikliği o skill'in `CHANGELOG.md` dosyasına yeni `## v.X.Y` başlığı ekler; `SKILL.md` ve `README.md` aynı sürümü taşır.
 
 ## Yeni model eklemek
 
-Başka bir kişi ya da ekol için `skills/<ad>/` altında aynı yapıyı kurun: `SKILL.md`, `model/`, `evals/`. Önce "Yeni model" şablonuyla issue açın.
+Başka bir kişi ya da ekol için `skills/<ad>/` altında aynı yapıyı kurun: `SKILL.md`, `CHANGELOG.md`, `model/MODEL.md`, `evals/vakalar.md`; adı `kur.sh`, `kur.ps1` ve kök `README.md`'ye ekleyin. Önce "Yeni model" şablonuyla issue açın.

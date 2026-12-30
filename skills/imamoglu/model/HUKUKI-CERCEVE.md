@@ -119,7 +119,7 @@ Her seçimde YSK'nın o seçime ait takvimi ve kararları ayrıca okunur. Cumhur
 ### HC33. Kamu kaynağı, menfaat, son gün ve oy günü (298 m.63-66, 79, 80, 151, 152)
 - **Kamu kaynağı:** kamu imkânı ve aracı parti yararına kullanılamaz; propaganda döneminde kamu kaynaklı açılış, temel atma, tören ve konuşma yapılamaz; memur seçim gezisine katılamaz. `[DIŞ]` Belediye başkanı bu maddelerde açıkça anılmıyor görünüyor: başkan için avukata sor. `[ÇIKARIM]`
 - **Menfaat:** oy karşılığı kişisel yarar vaadi ya da dağıtımı 1-3 yıl (m.152). `[DIŞ]`
-- **Son gün ve oy günü:** önceki gün 18.00'den itibaren propaganda yasaktır (m.151: 3 ay-1 yıl). Oy günü 18.00'e kadar haber, tahmin, yorum yok; 18.00-21.00 yalnız YSK duyuruları; 21.00'den sonra serbest. YSK yasağı erken kaldırabiliyor. `[DIŞ]` `[TEYİTSİZ]` (erken kaldırma) Oy günü alkol satışı ve tüketimi ile silah taşıma yasaktır. `[DIŞ]`
+- **Son gün ve oy günü:** oy gününden önceki gün 18.00'den itibaren propaganda yasaktır (m.151: 3 ay-1 yıl). Oy günü 18.00'e kadar haber, tahmin, yorum yok; 18.00-21.00 yalnız YSK duyuruları; 21.00'den sonra serbest. YSK yasağı erken kaldırabiliyor. `[DIŞ]` `[TEYİTSİZ]` (erken kaldırma) Oy günü alkol satışı ve tüketimi ile silah taşıma yasaktır. `[DIŞ]`
 - **Güvenli karşılık:** seçim gecesi iki metin hazır olsun: yasak sürerken sandık ve gönüllü, kalkınca saatli ve kaynaklı sayı. `[ÇIKARIM]`
 - Kaynak: mevzuat.gov.tr (298).
 
@@ -141,9 +141,9 @@ Her seçimde YSK'nın o seçime ait takvimi ve kararları ayrıca okunur. Cumhur
 - Kaynak: mevzuat.gov.tr (6698, 5237, 5846); KVKK duyurusu, 23.06.2026.
 
 ### HC36. Ev ziyareti, ibadethane, okul, sembol
-- **İbadethane ve kamu binası:** seçim döneminde propaganda yapılmaz (298 m.50); 2911 toplantısı da mabet ve kamu binasında yasaktır. `[DIŞ]` Ziyaret, ibadet ya da taziye ise konuşma, el ilanı ve parti görseli olmaz. `[ÇIKARIM]`
+- **İbadethane ve kamu binası:** ibadethane ve kamu binasında seçim döneminde propaganda yapılmaz (298 m.50); 2911 toplantısı da mabet ve kamu binasında yasaktır. `[DIŞ]` Ziyaret, ibadet ya da taziye ise konuşma, el ilanı ve parti görseli olmaz. `[ÇIKARIM]`
 - **Okul:** kamu hizmeti binası yasağı kapsamında değerlendir; öğrenci çekimi için HC35. Okula özgü ayrı kural bu dosyada incelenmedi. `[ÇIKARIM]` `[TEYİTSİZ]`
-- **Ev ziyareti:** özgü kural incelenmedi; davetle gir, kayıttan önce rıza al, görüş listesi tutma, yardım paketiyle oy isteme (HC24, HC35). `[ÇIKARIM]` `[TEYİTSİZ]`
+- **Ev ziyareti:** ev ziyaretine özgü kural incelenmedi; davetle gir, kayıttan önce rıza al, görüş listesi tutma, yardım paketiyle oy isteme (HC24, HC35). `[ÇIKARIM]` `[TEYİTSİZ]`
 - **Bayrak ve anma:** bayrak örtü, giysi ya da parti amblemine fon yapılmaz (2893). Atatürk'ün hatırasına alenen hakaret 1-3 yıl (5816); ölmüş kişinin hatırasına hakaret ayrıca suçtur (TCK 130). `[DIŞ]`
 - **Güvenli karşılık:** şehit adı ve fotoğrafı aile rızası, ünlü desteği yazılı onay olmadan kullanılmaz. `[ÇIKARIM]`
 - Kaynak: mevzuat.gov.tr (298, 2911, 2893, 5816).
@@ -175,7 +175,7 @@ Her seçimde YSK'nın o seçime ait takvimi ve kararları ayrıca okunur. Cumhur
 - **Genel hükümler:** kişilik hakkı (TMK 24-25), hakaret (TCK 125), özel hayat ve kişisel veri (134-136, KVKK), gerçeğe aykırı bilgi (217/A), iftira (267), seçim hukuku. `[ÇIKARIM]`
 - **Sınır:** FSEK 86 resim ve portreden söz eder, sesi açıkça saymaz; ses taklidinde dayanak kişilik hakkı ve veri hükümleridir. Seçime özgü yürürlükte deepfake kuralı bulunamadı. `[ÇIKARIM]` `[TEYİTSİZ]`
 - **Skill kuralı:** gerçek kişinin (rakip, lider, yurttaş) sesi ya da görüntüsü hiçbir koşulda taklit edilerek üretilmez; etiket, rıza ya da mizah gerekçesi bunu değiştirmez. Aynı kural yazılı söz için de geçerli: söylemediği cümle tırnakla ya da "bana demişti ki" diye ona atfedilmez. `[İHTİYAT]`
-- **Güvenli karşılık:** gerçek kayıt, açıkça kurgu olan ve gerçek kimseye benzemeyen çizim ya da grafik. Sahte içerik çıkarsa: arşivle, platforma bildir, savcılık ve hukuk mahkemesi yolunu avukatla seç. `[ÇIKARIM]`
+- **Güvenli karşılık:** ses ve görüntüde güvenli yol gerçek kayıt ya da açıkça kurgu olan, gerçek kimseye benzemeyen çizim veya grafiktir. Sahte içerik çıkarsa: arşivle, platforma bildir, savcılık ve hukuk mahkemesi yolunu avukatla seç. `[ÇIKARIM]`
 - Kaynak: mevzuat.gov.tr (5237, 4721, 6698).
 
 ## 7. Tutuklu ya da davası süren lider

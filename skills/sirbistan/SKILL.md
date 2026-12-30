@@ -3,7 +3,7 @@ name: sirbistan
 description: Sırbistan iletişim modeli (Otpor, CANVAS, 2024-2026 öğrenci hareketi). "Sırbistan modeline göre kur/uyarla", "Otpor ya da CANVAS gözüyle bak", "öğrenci hareketi gibi" denince ya da şiddetsiz sivil kampanya, partisiz yerel ya da öğrenci kampanyası, talep metni, eylem takvimi, sembol ve slogan, destek sütunları, yaftaya karşılık istenince ÖNCE bunu çalıştır. Basın açıklaması, tekzip, kriz ve sözcülük için ongun; aday ya da parti kampanya stratejisi, konumlandırma, reklam filmi ve mecra planı için ozkan.
 ---
 
-# Sırbistan modeli: giriş kapısı
+# Sırbistan modeli v.1.1: giriş kapısı
 
 Kök: bu skill klasörünün içindeki `model/` (dosya yolları `model/` ile başlar).
 

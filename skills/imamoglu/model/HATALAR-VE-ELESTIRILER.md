@@ -26,7 +26,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Yanıtı:** 2019'da meteoroloji uyarılarını gösterdiği aktarıldı, özür bulunamadı `[TEYİTSİZ]`; 2022'de ekipleri yönettiğini anlattı: "Üç yıldır altyapı çalışması yaptığımız hiçbir noktada sorun yaşanmadı." (Diken, 10.07.2022). 3 yılda 4 tatil, 20 gün olduğunu savundu (BirGün).
 - **Bedeli:** Aynı eleştiri tekrarlandı; oy etkisi ölçülmedi.
 - **Taklit:** Hayır. **Düzeltilmiş `[ÇIKARIM]`:** Uyarı günü yerinde ol; değilsen dönüş saatini söyle, savunmayı tatil hakkından kurma (KB05).
-- **Erken belirti `[ÇIKARIM]`:** Meteoroloji uyarısı yayımlanmış, program değişmemiş, vekil adı belli değil. *[aday]: Dönüyorum, saat sekizde koordinasyon noktasındayım.*
+- **Erken belirti `[ÇIKARIM]`:** Meteoroloji uyarısı yayımlanmış, program değişmemiş, vekil adı belli değil. *[aday]: Geç kaldım, özür dilerim. Dönüyorum, saat sekizde koordinasyon noktasındayım.*
 
 ### HE03. Depremden sonra kayak, 2020
 - **Ne oldu:** Elazığ'dan sonra Palandöken'de kayak; fotoğrafı kendisi paylaştı.
@@ -208,7 +208,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Erken belirti:** Konuşma, henüz yapılmamış işi yapılmış gibi anlatmaya kayıyor.
 
 ### HE25. Ulusal yarışta
-- **Dayanak:** Kılıçdaroğlu 2023 ton değişimi, Márki-Zay 2022 ve Trzaskowski 2025 (%49,11) yerel başarı dilinin ulusala otomatik taşınmadığını gösterir; neden tek değildir.
+- **Dayanak:** Kılıçdaroğlu 2023 ton değişimi (KE03), Márki-Zay 2022 yenilgisi (seçim öncesi uyarı: The Conversation, 20.10.2021; sonuç: Vikipedi, 2022 Macaristan seçimi) ve Trzaskowski 2025 (%49,11; KE02) yerel başarı dilinin ulusala otomatik taşınmadığını gösterir; neden tek değildir.
 - **Koşul:** Güvenlik, ekonomi ve dış politika cevabı olmadan yumuşak dil yetmez.
 - **Erken belirti:** Yerel örnekler tükenince sorulara genel iyi niyet cümleleriyle yanıt veriliyor.
 

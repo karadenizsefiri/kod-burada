@@ -120,17 +120,17 @@ Sıklık iddiaları yalnız hakemli bir çalışmaya dayanır: Okuroğlu ve Dağ
 - **İşlediği yer:** meydan, pankart, kısa video. **İşlemediği yer:** ayrıntı isteyen bütçe ve usul tartışması.
 
 ### SD45. Aile ve mahalle sözcükleri
-- **Olgu:** hemşehrilerim, kardeşiniz, sevgili gençler, ana, evlat; 31 konuşmada aile beş ana temadan biri. `[DIŞ]` Kendine küçültücü akrabalık unvanı kullanıyor. `[SAHA]`
+- **Olgu:** hemşehrilerim, kardeşiniz, sevgili gençler, ana, evlat; 31 konuşmanın haber metinlerinde aile beş ana temadan biri. `[DIŞ]` Kendine küçültücü akrabalık unvanı kullanıyor. `[SAHA]`
 - **Kalıp `[ÇIKARIM]`:** önce en geniş çatı (millet), sonra alt gruplar, en son kişi.
 - **Sınır:** başkasının ailesini ya da çocuğunu eleştiriye katma: 20.01.2025 başsavcı konuşması soruşturma ve ceza haberine konu oldu `[İDDİA]`. Esnafa özgü hitap kalıbı doğrulanamadı.
 - **Hitap basamağı:** Çok kıymetli İstanbullular, 16 milyon, millet, 85-87 milyon; ölçek konuya göre büyüyor. 2019'da rakibe Sayın Yıldırım, Sayın Cumhurbaşkanı, AK Parti; 2025-2026'da adsız ya da doğrudan Erdoğan ve rejim. `[SAHA]`
 - **Ad kullanımı:** 16.05-23.06.2019 arasında Erdoğan'ı iki kez, ikisinde de Sayın diyerek andığı, Twitter'da hiç anmadığı aktarılıyor (Journal of Democracy 31(2), 2020) `[DIŞ]`; kampanyanın sonunda 21.06.2019'da diploma iğnesiyle bu çizgi kırıldı. `[SAHA]` Kalıp `[ÇIKARIM]`: oy isterken adı geri planda tut, hesap sorarken adı söyle.
 
 ### SD46. İsraf çerçevesi
-- **Olgu:** 31 haber metninde israf ve gösteriş sık, yolsuzluk seyrek; rakibe kibir, kendine tevazu atfediliyor. `[DIŞ]` `[KANIT: Z]`
+- **Olgu:** 31 konuşmanın haber metinlerinde israf ve gösteriş sık, yolsuzluk seyrek; rakibe kibir, kendine tevazu atfediliyor. `[DIŞ]` `[KANIT: Z]`
 - **Kalıp `[ÇIKARIM]`:** suç sözcüğü yerine hanede herkesin anladığı savurganlık sözcüğü; yanında rakam ya da kalem.
 - **Sınır:** kendi gezi, tatil ve davet harcaması aynı ölçüyle sorulur (2022, 2024 tartışmaları `[SAHA]`).
-- **`[aday]` örneği `[ÇIKARIM]`:** `[Kalem]` için `[tutar]` ödendi; o parayla `[hizmet]` yapılabilirdi.
+- **`[aday]` örneği `[ÇIKARIM]`:** `[rakip]` yönetimi `[kalem]` için `[tutar]` ödedi; o parayla `[hizmet]` yapılabilirdi.
 
 ### SD47. Din ve adalet göndermesi
 - **Olgu:** helal, haram, kul hakkı, dua gibi sözler halk iradesi ve hukuk gibi seküler kavramlarla eşleniyor; son 10 günde dinî vurgu artmış, sivil toplum ve parti örgütü önünde azalmış. `[DIŞ]` `[KANIT: Z]`
@@ -175,7 +175,7 @@ Hepsi `[ÇIKARIM]`; İmamoğlu cümlesi değil, kalıbın yerel uyarlaması. Kö
 - **SD56. Açılış:** `[İlçe]`de oturan herkese söylüyorum: kime oy verdiyseniz verin, `[sorun]` hepimizin kapısında.
 - **SD57. Karşıtlık:** Bizim derdimiz `[koltuk]` değil, `[mahallede yapılacak iş]`.
 - **SD58. Yeniden adlandırma:** Buna `[karşı tarafın adı]` diyorlar; sizin evinizde bunun adı `[günlük sonuç]`.
-- **SD59. Soru:** `[Belgeli harcama kalemi]` kime yaradı, `[bekleyen hizmet]` neden bekledi?
+- **SD59. Soru:** `[rakip]`, `[belgeli harcama kalemi]` kime yaradı, `[bekleyen hizmet]` neden bekledi?
 - **SD60. İftira:** `[İddia]` doğru değil; belgesi burada, `[tarih]`. Siz de inanmadan önce bakın.
 - **SD61. Kimlik yaftası:** Ben `[yerel bağ: okul, çarşı, mahalle]` üzerinden bilinirim; gelin `[asıl konu]`yu konuşalım.
 - **SD62. Özür:** `[Sözüm ya da kararım]` yanlıştı, özür dilerim. `[Ne yapılacak]`, `[hangi güne kadar]` bildireceğim.

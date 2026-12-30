@@ -38,7 +38,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Olgu:** 17.08.2019 selinde Bodrum'da tatildeydi; Erdoğan tatilde olmasıyla alay etti `[İKTİDAR-BEYAN]`. Meteoroloji uyarılarına işaret ettiği aktarıldı; 2019 için özür bulunamadı `[TEYİTSİZ]`. Kısa süre dönüp yeniden gittiği aktarımı `[TEYİTSİZ]`.
 - **Kalıp `[ÇIKARIM]`:** Uyarı varsa tatil ertelenir; uzaktaysan dönüş saatini ilk cümlede söyle.
 - **Bedeli ya da sınırı:** Yer sorusu olayın önüne geçti; Temmuz 2022'de tekrarlandı (HE02).
-- **Aday için `[ÇIKARIM]`:** Tatil ya da program sorusu geldiğinde savunma hakkından değil dönüş saatinden konuş. *[aday]: Uyarı varken uzaktaydım, bu akşam buradayım.*
+- **Aday için `[ÇIKARIM]`:** Tatil ya da program sorusu geldiğinde savunma hakkından değil dönüş saatinden konuş. *[aday]: Uyarı varken uzaktaydım, özür dilerim; bu akşam buradayım.*
 
 ### KB06. 2020 depremi sonrası kayak
 - **Olgu:** 24.01.2020 depreminden sonra Elazığ'a gitti, ardından Palandöken'de kayak yaptı; eleştirildi. 30.01.2020'de gezinin 20-25 gün önce planlandığını söyledi `[KENDİ-BEYAN]` (Milliyet, 2020).
@@ -216,14 +216,14 @@ Yalnız aşama ve tarih; dava hakkında yorum yoktur.
 Tümü öneridir. Yangın ve sahte görüntü için İmamoğlu örneği kaynaklarda yeterli değil. `[KANIT: Z]`
 
 ### KB35. Sel
-1. Güvenlik: su altı alana ekip gönderme; resmi uyarı numaralarını paylaş.
+1. Güvenlik: su basan yere eğitimsiz ekip ya da gönüllü sokma; kurtarma yetkili ekibin işidir; resmi uyarı numaralarını paylaş.
 2. İlk saat: *[aday]: İlçe örgütü nöbette, ihtiyaç bildirimi için tek hat bu.*
 3. Saha: ihtiyaç listesi, resmi kurumlara ilet.
 4. Gün sonu: ne yapıldı, ne eksik, sonraki saat.
 5. Sular çekilince yapısal soru (dere, altyapı), belgeyle.
-- **Yetki `[ÇIKARIM]`:** Belediye başkanı ya da adayıysa ilk cümle hangi işin kimde olduğunu söyler: ilçe, büyükşehir, su idaresi, valilik. Yetki farkı gerekçe değil yönlendirmedir. *[aday/başkan]: [iş] bizde, ekip [yer]'de; [iş] [kurum]'da, talebi [saat]'te ilettik.*
+- **Yetki `[ÇIKARIM]`:** Belediye başkanı ya da adayıysa ilk metin hangi işin kimde olduğunu söyler (ilçe, büyükşehir, su idaresi, valilik): yerindeyse ilk cümlede, yerinde değilse dönüş saati ve koşulsuz özürden hemen sonraki cümlede; sonraki saate bırakılmaz. Yetki farkı gerekçe değil yönlendirmedir. *[aday/başkan]: [iş] bizde, ekip [yer]'de; [iş] [kurum]'da, talebi [saat]'te ilettik.*
 - **Yokluk iddiası:** gerçekse dönüş saati (KB05); görüntü eski ya da sahteyse KB38.
-- **Sınır:** Yardım görüntüsünde rıza olmadan yüz yok.
+- **Sınır:** Yardım görüntüsünde kalabalık geniş plan; tek kişiye yakın planda kayıtlı ya da yazılı açık rıza ve geri çekme yolu (HC35). `[ÇIKARIM]`
 
 ### KB36. Yangın ve deprem
 1. Tahliye ve itfaiye yönergesini paylaş; söylenti paylaşma.

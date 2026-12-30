@@ -8,4 +8,5 @@
 - [ ] İddia hüküm gibi yazılmadı
 - [ ] Özel hayat, aile, sağlık ayrıntısı yok
 - [ ] Uzun birebir alıntı yok
+- [ ] `python tools/dogrula.py` temiz
 - [ ] Vakalar çalıştırıldı ve sonuç yazıldı / gerekmedi

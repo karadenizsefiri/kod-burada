@@ -1,0 +1,24 @@
+name: dogrula
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  dogrula:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Dosyalar, sürüm, bağlantılar, kaynak izi
+        run: python3 tools/dogrula.py
+      - name: Doğrulayıcının öz sınaması
+        run: python3 tools/test_dogrula.py
+      - name: kur.sh sözdizimi
+        run: bash -n kur.sh
+      - name: kur.ps1 sözdizimi
+        shell: pwsh
+        run: $null = [scriptblock]::Create((Get-Content kur.ps1 -Raw))

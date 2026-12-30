@@ -52,7 +52,7 @@ Etiketler: `[KENDİ-BEYAN]` kendi ya da ekibinin anlatımı, `[SAHA]` basın akt
 ## 3. Belgeli temaslar
 
 ### KM08. En zayıf yerden başlamak: Beylikdüzü Dayanışma Evleri
-- **Durum:** İlçe başkanlığı ve yerel hazırlık dönemi, partinin zayıf olduğu mahalleler. `[SAHA]` (Sözcü, 31.05.2019)
+- **Durum:** İlçe başkanlığı ve yerel hazırlık dönemi, partinin zayıf olduğu mahalleler. `[SAHA]` (Sözcü, 31.05.2019) Dönem: yerel hazırlık, 31.03.2014 seçiminden önce; kesin açılış yılı kartta yok. 31.05.2019 kaynağın yayın tarihidir, olayın tarihi değil.
 - **Ne yaptı:** En az oy alınan Yakuplu'dan başlayarak Dayanışma Evleri açtı. `[SAHA]` (Sözcü) Zayıf mahallelere ayrı sorumlu verildi. `[KENDİ-BEYAN]` (ekip, bianet, 03.07.2019)
 - **Nasıl:** Parti ayrımı gözetmeden eşya yardımı; kına, nişan, taziye için açık mekân; rakiple polemiğe girmeden ev ve site gezileri. `[KENDİ-BEYAN]` (ekip) `[SAHA]`
 - **Sonuç:** 2014'te belediye %50,83 ile alındı (AKP %39,65). `[SAHA]` (Habertürk seçim sayfası) Mahalle bazlı dağılım bulunamadı; evlerin payı ölçülemez.
@@ -232,7 +232,7 @@ Bu bölümün tamamı model önerisidir; sınanmamıştır. Varsayım: 40 gönü
 - İkili gidilir; gece, tek başına ev içine girilmez; 18 yaş altı kapı çalışmasına alınmaz.
 - Yasak: sahte kimlikle gitme, başka kurum gibi tanıtma, yardım karşılığı telefon toplama.
 
-### KM32. Aylık akış
+### KM32. Aylık akış `[ÇIKARIM]`
 
 | Ay | İş | Çıkış şartı |
 |---|---|---|

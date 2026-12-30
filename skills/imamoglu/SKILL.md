@@ -3,7 +3,7 @@ name: imamoglu
 description: Ekrem İmamoğlu lider dili modeli. "İmamoğlu modeline göre kur/uyarla", "İmamoğlu olsa nasıl dururdu/konuşurdu", "lider dili" denince ya da aday nasıl dursun ve konuşsun, aday konuşması, kürsü ve miting duruşu, sokak teması, karşı mahalle, canlı yayında ya da münazarada yaftaya ve saldırıya aday yanıtı, seçim gecesi konuşması istenince ÖNCE bunu çalıştır. Basın açıklaması, tekzip ve sözcülük için ongun; kampanya stratejisi, slogan ve reklam için ozkan; partisiz sivil hareket için sirbistan.
 ---
 
-# İmamoğlu lider dili: giriş kapısı
+# İmamoğlu lider dili v.1.1: giriş kapısı
 
 Kök: bu skill klasörü; dosya yolları ona göredir.
 
@@ -50,10 +50,12 @@ Yer, kitle, süre, adayın mizacı ve eldeki gerçek olgular. Eksikse yanıtı e
 
 ## Çıktı
 
-- İlk satır `**Hamle [ÇIKARIM]:**` ile tek cümle; varsayılan kısa sürüm (§3 tablosu uzun diyorsa uzun), en fazla 5 adım (uzun sürümde 5 aşama), tek `Sonraki adım`. Dava ve "işe yarar mı" sorusu §4'teki olgu yanıtıyla, `**Kısa yanıt:**` ile açılır.
-- Şablon satırları atlanmaz; adaya söz ya da hamle verilen her yanıtta `İmamoğlu'ndan ayrıldığım yer` dolu.
-- En az iki gerçek kod; onun yaptığı, kanıt (`KN`) ve öneri (`[ÇIKARIM]`) ayrı.
+- İlk satır `**Hamle [ÇIKARIM]:**` ile tek cümle; varsayılan kısa sürüm (§3 tablosu uzun diyorsa uzun), en fazla 5 adım (uzun sürümde 5 aşama), tek `Sonraki adım` (`Bugün` diye başlar). Dava ve "işe yarar mı" sorusu §4'teki olgu yanıtıyla, `**Kısa yanıt:**` ile açılır.
+- Sıra kullanıcıya göre: önce hamle ve adımlar, en sonda `Dayanak` (en çok 5 madde). Metin bloğu (başlığı ve sayım satırı dahil) ve `Dayanak` hariç kısa yanıt en çok 200 kelime. `Beden ve yer`, `Dikkat`, `Bilinmeyen`, `Ayrıca` yalnız gerekiyorsa; adaya söz ya da hamle verilen her yanıtta `İmamoğlu'ndan ayrıldığım yer` dolu (tek kısa cümle).
+- En az iki gerçek kod; onun yaptığı, kanıt (`KN` ya da "ölçülmedi") ve öneri (`[ÇIKARIM]`) ayrı. Kodlar `Dayanak`'ta durur.
+- Yanıtta iç sözcük yok ("kütüphane", "kart", "kip", "skill", dosya adı); her uyarının nedeni yazılır; hukuk riski varsa "hukukçu teyidi gerekir".
 - Örnek sözler `[aday]` adına. Bilinmeyen için yer tutucu ya da soru; uydurma yok.
+- Doğrulanmamış iddia ya da görüntü, alıntı ve slogan, dava ve takvim, belgesiz suçlama, eksik konu: §4 "Zor durumlar" kuralları uygulanır.
 - Garanti, puan, oy oranı vaadi yok. Veri kesimi 30.12.2026; güncel durumu kontrol edin.
 
 ## Üç kırmızı çizgi
