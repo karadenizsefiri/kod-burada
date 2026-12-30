@@ -41,7 +41,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - `[KANIT: G]`
 
 ### KN04. 31 Mart 2024
-- **Bulgu:** İmamoğlu yaklaşık yüzde 51, Kurum yaklaşık yüzde 39,6. İki rakam seti var. `[SAHA]` `[TEYİTSİZ]`
+- **Bulgu:** İmamoğlu yaklaşık yüzde 51,1, Kurum yaklaşık yüzde 39,6. `[SAHA]` (NTV; Sözcü)
 
 | Kaynak | İmamoğlu | Kurum |
 |---|---|---|
@@ -70,8 +70,8 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - `[KANIT: O]`
 
 ### KN06. MHP seçmeninden geçiş
-- **Bulgu:** Kaynaklar çelişiyor: Journal of Democracy yarıdan fazlası, KONDA özetinde oran 11'den 28'e, Kalaycıoğlu anlamlı kayma yok. `[DIŞ]` `[TEYİTSİZ]`
-- **Yöntem:** Üç farklı tahmin, ikisi özet aktarım.
+- **Bulgu:** KONDA raporu aktarımı: MHP seçmeninden İmamoğlu'na giden oyların oranı %11'den %28'e (Karar). Beş akademisyenin Haziran 2019 saha anketi (n=1.019) MHP'den anlamlı geçiş bulmadı (Bianet). `[DIŞ]`
+- **Yöntem:** İki kaynak, iki yöntem; KONDA rakamı haber aktarımıdır.
 - **Neyi göstermez:** Tek bir MHP rakamı verilemez.
 - `[KANIT: Z]`
 
@@ -83,9 +83,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - `[KANIT: O]`
 
 ### KN08. Sonraki yılların grup verisi
-- **Bulgu:** Rawest'in İstanbul Kürtleri ölçümünde İmamoğlu %33,4; aktarımda tarih Kasım 2023 (AKP adayı 24,5) ya da Mart 2024 (vermem 31,4). `[DIŞ]` `[TEYİTSİZ]`
-- DEM seçmeninin en az %40'ının İmamoğlu'na eğilimli olduğu aktarımı (2024, BirGün). `[TEYİTSİZ]`
-- **Yöntem:** Tek kurum ve araştırmacı aktarımı.
+- **Bulgu:** İstanbul Kürtleri ve DEM seçmeni kırılımı için doğrulanmış kayıt yok.
 - **Neyi göstermez:** Güncel AKP, MHP, genç ve kır kırılımı bulunamadı; muhafazakârda güçlü ya da zayıf diye rakamlı iddia kurulmaz.
 - `[KANIT: Z]`
 
@@ -146,7 +144,7 @@ Bu bölümdeki çalışmalar ne söylendiğini sayar ya da yorumlar; hiçbiri se
 - `[KANIT: Z]`
 
 ### KN17. Sözcük ve değer sayımları
-- **Bulgu:** Bir yapay zekâ sayımı 2024'te yapılan işi anlatan fiilin öne çıktığını, rakipte gelecek kipinin baskın olduğunu aktarır; Schwartz değer çalışmaları öz yönelimi öne çıkarır. `[DIŞ]` `[TEYİTSİZ]`
+- **Bulgu:** Yapay zekâ destekli bir sayım, 2024 kampanyasında İmamoğlu'nda “yaptık”, rakipte “yapacağız” fiilinin öne çıktığını aktarır. `[SAHA]` (Serbestiyet, 30.03.2024).
 - **Yöntem:** Fayn Stüdyo (Serbestiyet, 30.03.2024), sayı ve yöntem yayımlanmadı; diğerleri özet.
 - **Neyi göstermez:** Gerçek frekans dökümü bulunamadı.
 - `[KANIT: Z]`
@@ -214,28 +212,28 @@ Bu bölümdeki çalışmalar ne söylendiğini sayar ya da yorumlar; hiçbiri se
 ## 5. Anketler
 
 ### KN27. ASAL aday serisi (tek kurum)
-- **Bulgu:** Eylül 2025 %20,2; Kasım 2025 %20,4; Mart 2026 %16,2; Kasım 2026 %15,5; Aralık 2026 %14,0. `[DIŞ]` `[TEYİTSİZ]`
+- **Bulgu:** ASAL; Kasım 2026 %15,5; Aralık 2026 %14,0. `[DIŞ]`
 - **Yöntem:** ASAL; 04-10.10.2026 (2.020 kişi): Erdoğan 36,3, Yavaş 22,2, İmamoğlu 16,0. 10-18.12.2026 (2.025 kişi, telefon): Erdoğan 37,2, Yavaş 22,4, İmamoğlu 14,0, Özel 8,5.
 - **Neyi göstermez:** Başka kurumla karşılaştırmadan çöküş denmez; düşüşün nedeni ölçülmedi.
 - **Kullanım `[ÇIKARIM]`:** Seri anılırken kurum adı ve tarih birlikte yazılır.
 - `[KANIT: Z]`
 
 ### KN28. Diğer 2026 ölçümleri
-- **Bulgu:** GÜNDEMAR (28-31.07.2026, 2.300): Erdoğan'a karşı ikinci turda İmamoğlu 57,5, Yavaş 60,2, Özel 58,7. MetroPOLL (14-19.11.2026, 1.206): İmamoğlu 39,2, Yavaş 40,6, Özel 40,5, Erdoğan 36,7; ölçü tanımı doğrulanmadı. `[DIŞ]` `[TEYİTSİZ]`
-- Medyascope aktarımı (06.11.2026): Erdoğan 25,8, İmamoğlu 9,9; Türkiye'nin Veri Haritası (Kasım 2026): 39,5 ve 36,7. `[TEYİTSİZ]`
+- **Bulgu:** GÜNDEMAR (28-31.07.2026): Erdoğan'a karşı ikinci turda İmamoğlu 57,5. `[DIŞ]`
+- Kasım 2026'ya ilişkin diğer aktarımlar için doğrulanmış kayıt yok.
 - **Yöntem:** Soru biçimleri farklı; sonuçlar kurumlar arasında çok ayrışıyor.
 - **Neyi göstermez:** Tek bir İmamoğlu oy oranını.
 - **Kullanım `[ÇIKARIM]`:** Farklı soru tipleri yan yana toplanmaz ve ortalaması alınmaz.
 - `[KANIT: Z]`
 
 ### KN29. Parti oyu, aday oyu değildir
-- **Bulgu:** Aralık 2026: ASAL AKP 30,5 ve YENİ 24,3; HBS (01-07.12, 3.000) 26,1 ve 23,6; GENAR 32,8 ve 23,2. Toplulaştırmada (20.12.2026) AKP 29,4, YENİ 26,1; YENİ aralığı 21,2-33,3. `[DIŞ]` `[TEYİTSİZ]`
-- **Yöntem:** Ayrı kurum yayınları; siyasetmarkt ortalaması 11-22 anket.
+- **Bulgu:** Aralık 2026: ASAL (10-18.12, 2.025 kişi, kararsızlar dağıtılmış) AKP 30,5 ve YENİ 24,3; GENAR AKP 32,8 ve YENİ 23,2. Aynı ayın bir derlemesinde 4 ankette YENİ, 2 ankette AKP önde. `[DIŞ]` (politikam.com, 21.12.2026; Yeniçağ, 16 ve 20.12.2026)
+- **Yöntem:** Ayrı kurum yayınları; saha tarihi ve kararsız dağıtımı kuruma göre değişir.
 - **Neyi göstermez:** İmamoğlu'nun kişisel desteğini ya da dilinin etkisini.
 - `[KANIT: Z]`
 
 ### KN30. Tutuklama ve davalar hakkında kamuoyu
-- **Bulgu:** KONDA 24-25.03.2025: tutuklamayı %65 yanlış, %30 doğru. KONDA 07-08.03.2026 (2.058): %57 tutukluluğu hukuka aykırı buluyor; %43 isnat edilen suçu işlediği kanaatinde. MetroPOLL Haziran 2026: %58,6 davaları siyasi buluyor. MetroPOLL Mart 2026 beğeni 44 (+5). `[DIŞ]` `[TEYİTSİZ]`
+- **Bulgu:** KONDA 24-25.03.2025: tutuklamayı %43 yanlış, %26 doğru, %31 fikri yok. KONDA 07-08.03.2026 (2.058): %57 tutukluluğu hukuka aykırı buluyor; %43 isnat edilen suçu işlediği kanaatinde. `[DIŞ]` (bianet; Yeniçağ)
 - **Yöntem:** İkincil aktarımlar (Gazete Pencere, 08.04.2026 ve diğerleri); soru metni bilinmiyor.
 - **Neyi göstermez:** Kanaat suçluluk ya da suçsuzluk kanıtı değildir; dilin etkisi ayrıştırılmadı.
 - **Kullanım `[ÇIKARIM]`:** Tarafsız dille aktarılır: kimin neye kanaat getirdiği söylenir, kanaatten sonuç çıkarılmaz.
@@ -282,7 +280,7 @@ Bu bölümdeki çalışmalar ne söylendiğini sayar ya da yorumlar; hiçbiri se
 
 ### KN37. Sertleşmenin etkisi
 - **Bulgu:** 2025 sonrası dilde sertleşmeyi ölçen sistemli analiz yok; tez olay seçimine dayanıyor. `[ÇIKARIM]`
-- İktidar yayını TRT World, Erdoğan'a odaklanmanın merkez seçmeni uzaklaştırabileceğini ileri sürdü. `[İKTİDAR-BEYAN]` `[TEYİTSİZ]`
+- İktidar yayınlarına ilişkin doğrulanmış kayıt yok.
 - **Neyi göstermez:** Sert dilin destek etkisi tutuklama etkisinden ayrılamıyor.
 - `[KANIT: Z]`
 
@@ -293,7 +291,7 @@ Bu bölümdeki çalışmalar ne söylendiğini sayar ya da yorumlar; hiçbiri se
 - `[KANIT: Z]`
 
 ### KN39. Sosyal medya başarısı
-- **Bulgu:** Etkileşim üstünlüğü raporlandı (Dilekli ve ark., 2021: olumlu kampanya, İmamoğlu önde). `[DIŞ]` `[TEYİTSİZ]`
+- **Bulgu:** Facebook ve Twitter'da etkileşimde İmamoğlu öndeydi; kampanyası olumlu bulundu. `[DIŞ]` (Dilekli ve ark., Alternatif Politika, 2021).
 - **Yöntem:** Facebook ve Twitter, Aralık 2018-Haziran 2019; özet.
 - **Neyi göstermez:** Etkileşimin oya dönüştüğünü.
 - `[KANIT: Z]`

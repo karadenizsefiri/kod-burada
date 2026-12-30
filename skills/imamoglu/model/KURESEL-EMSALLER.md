@@ -28,43 +28,43 @@ Bu dosya bağımsız analizdir: Ekrem İmamoğlu, İBB, CHP ya da adı geçen ki
 - **Benzeşen `[ÇIKARIM]`:** Medya kuşatması, rejim çerçevesi, yeni parti bağlamı.
 - **Ayrışan `[ÇIKARIM]`:** Magyar serbest dolaşıyordu ve eski rejimin içinden geliyordu; AB üyesi ülke. İmamoğlu 19.03.2025'ten beri tutuklu, bu turu bizzat yapamıyor.
 - **Kalıp `[ÇIKARIM]`:** Medyanın girmediği yere git, saldırıyı yanıtsız bırakma, rejimi gündelik hayatla anlat, neşeyi koru.
-- **Bedeli ya da sınırı:** `[KANIT: Z]` Başarının nedeni yorum düzeyinde; ek ziyaretlerin belirleyiciliğinden kuşku duyan bir değerlendirme var `[TEYİTSİZ]` (Good Authority, 2026). İktidara geldikten sonra sürekli görünürlük risk sayılıyor, ilk destek düşüşü aktarılıyor `[TEYİTSİZ]` (Daily News Hungary, 2026).
+- **Bedeli ya da sınırı:** `[KANIT: Z]` Başarının nedeni yorum düzeyinde.
 
 ### KE02. Rafał Trzaskowski, Polonya 2025: kapsayıcı kampanya, yenilgi
 - **Durum:** Tanınmış büyükşehir başkanı, iktidar partisinin cumhurbaşkanı adayı. `[SAHA]`
-- **Ne yaptı:** Geniş kesime seslendi. Herkese her şey olmaya çalıştığı, muhafazakârı kazanamadan ilerici tabanı soğuttuğu eleştirildi. `[TEYİTSİZ]` (Böll, Verfassungsblog, 2025)
+- **Ne yaptı:** Geniş kesime seslendi.
 - **Sonuç:** 01.06.2025 ikinci tur: %49,11'e Nawrocki %50,89; fark 369.591, katılım %71,63. `[SAHA]` (Vikipedi, Böll)
 - **Yorumlanan nedenler:** Hükümete tepki oyu ve Nawrocki seçmenine tepeden bakış. `[DIŞ]` (Böll, 25.07.2025; yorum)
 - **Benzeşen `[ÇIKARIM]`:** Popüler büyükşehir başkanından ulusal adaya geçiş.
 - **Ayrışan `[ÇIKARIM]`:** İktidarın yükünü taşıyordu; İmamoğlu muhalefette.
 - **Kalıp `[ÇIKARIM]`:** Kapsayıcılık kimliksizliğe dönerse iki yandan kaybettirir. Herkese seslen, ama neyi savunduğun belli olsun.
-- **Bedeli ya da sınırı:** `[KANIT: Z]` Yenilgiyi dile bağlayan nedensel çalışma yok. Münazara düzenlemesindeki tutumu da eleştirildi; ayrıntısı doğrulanamadı `[TEYİTSİZ]`.
+- **Bedeli ya da sınırı:** `[KANIT: Z]` Yenilgiyi dile bağlayan nedensel çalışma yok.
 
 ### KE03. Kemal Kılıçdaroğlu, Türkiye 2023: olumlu ton, yenilgi
 - **Durum:** Ulusal muhalefet adayı, cumhurbaşkanlığı seçimi.
-- **Ne yaptı:** Olumlu, kapsayıcı tonu kampanyaya taşıdı. `[TEYİTSİZ]` (Middle East Institute, 2023)
-- **Sonuç:** İkinci turda yaklaşık %47,8 ile kaybetti. `[TEYİTSİZ]` (Baker Institute, 2023)
-- **Karşı anlatı:** Hükümete yakın SETA yenilgiyi muhalefetin kendi tutarsızlığına bağlıyor. `[İKTİDAR-BEYAN]` `[TEYİTSİZ]`
+- **Ne yaptı:** Olumlu, kapsayıcı tonu kampanyaya taşıdı. (Middle East Institute, 2023)
+- **Sonuç:** İkinci turda yaklaşık %47,8 ile kaybetti. (Baker Institute, 2023)
+- **Karşı anlatı:** Doğrulanmış kayıt yok.
 - **Benzeşen `[ÇIKARIM]`:** Aynı ülke, aynı seçmen havzası, akraba bir kapsayıcı dil.
 - **Ayrışan `[ÇIKARIM]`:** Aday, ittifak ve güvenlik çerçevesi farklı.
 - **Kalıp `[ÇIKARIM]`:** Kapsayıcı ton tek başına formül değildir; adaya, ittifaka ve güvenlik kaygısına verilen yanıtla birlikte sınanır.
 - **Bedeli ya da sınırı:** `[KANIT: Z]` Tek seçimden dilin payı ayrıştırılamaz; "yumuşaklık kaybettirdi" de aynı ölçüde kanıtsızdır.
 
 ### KE04. López Obrador, Meksika: yargı hamlesi püskürtüldü, seçim kaybedildi
-- **Durum:** Büyükşehir başkanı; Nisan 2005'te dokunulmazlığı kaldırıldı. `[TEYİTSİZ]` (Vikipedi)
-- **Ne yaptı:** 24.04.2005 mitinginde kitlesini topladı (tahmin bir milyonun üstü); günler sonra federal hükümet geri adım attı. `[TEYİTSİZ]` (Vikipedi, MercoPress, 2005)
-- **Yafta:** 2006'da rakip taraf onu ülke için tehlike diye gösteren spotlar yürüttü; yaklaşık %0,6 farkla kaybetti. `[TEYİTSİZ]` (Vikipedi)
-- **Sonrası:** Sonucu reddetti, protesto kampı kurdu. İktidarda günlük sabah basın toplantısı, basını hedef alma ve yanlış beyan eleştirisi aldı. `[TEYİTSİZ]` (DFRLab, 21.06.2023)
+- **Durum:** Büyükşehir başkanı; Nisan 2005'te dokunulmazlığı kaldırıldı. (Vikipedi)
+- **Ne yaptı:** 24.04.2005 mitinginde kitlesini topladı (tahmin bir milyonun üstü); günler sonra federal hükümet geri adım attı. (Vikipedi, MercoPress, 2005)
+- **Yafta:** 2006'da rakip spotları onu “Meksika için tehlike” diye gösterdi; Seçim Mahkemesi bu ifadeli spotların yayından kaldırılmasına hükmetti `[DIŞ]` (Banderas News, 05.2006). Yaklaşık %0,6 farkla kaybetti. `[SAHA]` (Vikipedi).
+- **Sonrası:** Sonucu reddetti; destekçileri 47 gün süren protesto kampı kurdu. `[SAHA]` (Vikipedi).
 - **Benzeşen `[ÇIKARIM]`:** Büyükşehirden ulusala; yargı yoluyla engelleme iddiası.
 - **Ayrışan `[ÇIKARIM]`:** Orada girişim geri çekildi; İmamoğlu tutuklu.
 - **Kalıp `[ÇIKARIM]`:** Yargı hamlesi seferberlik yaratabilir; "tehlikeli lider" yaftasına yanıtsız ya da malzeme vererek yakalanmak pahalıdır.
-- **Bedeli ya da sınırı:** `[KANIT: Z]` Spotların sonucu belirlediği ölçülmedi. Sonuç reddi ve basınla kavga taklit edilecek kalıp değildir `[ÇIKARIM]`.
+- **Bedeli ya da sınırı:** `[KANIT: Z]` Spotların sonucu belirlediği ölçülmedi. Sonuç reddi taklit edilecek kalıp değildir `[ÇIKARIM]`.
 
 ### KE05. Lula, Brezilya: hapisten dönüş
 - **Durum:** Curitiba'da hapis; 2018'de adaylığı engellendi. Mahkûmiyetler 2021'de yetki gerekçesiyle iptal edildi: bu bir aklanma kararı diye anlatılmaz. `[SAHA]` (Vikipedi)
-- **Ne yaptı:** İçeriden mektupla seslendi, vekil aday Haddad'ı gösterdi. Vekili kendisiyle özdeşleştiren slogan ve iki mektup ayrıntısı doğrulanamadı. `[TEYİTSİZ]` (Brasil de Fato, 11.09.2018)
+- **Ne yaptı:** İçeriden mektupla seslendi, vekil aday Haddad'ı gösterdi; mektup "Lula é Haddad. Haddad é Lula" cümlesiyle ikisini özdeşleştirdi. `[KENDİ-BEYAN]` (pt.org.br, 11.09.2018)
 - **Sonuç:** 2018'de Haddad kaybetti. 2022'de eski rakibi Alckmin yardımcı adayıyla %50,90 aldı. `[SAHA]` (Vikipedi)
-- **Dönüş tonu:** Zafer konuşmasında birlik ve barış vurgusu. `[TEYİTSİZ]` (Al Jazeera, 30.10.2022)
+- **Dönüş tonu:** Zafer konuşmasında birlik ve barış vurgusu. `[SAHA]` (Al Jazeera, 31.10.2022; Brasil de Fato, 30.10.2022).
 - **Benzeşen `[ÇIKARIM]`:** Hapis, adaylık engeli, dışarıya yazılı sesleniş.
 - **Ayrışan `[ÇIKARIM]`:** İki dönem başkanlık geçmişi ve köklü parti örgütü vardı; yargı kararı sonradan döndü.
 - **Kalıp `[ÇIKARIM]`:** İçeriden kısa ve adresli mesaj, dışarıda tek yetkili ses, dönüşte intikam değil geniş cephe.
@@ -72,12 +72,12 @@ Bu dosya bağımsız analizdir: Ekrem İmamoğlu, İBB, CHP ya da adı geçen ki
 
 ### KE06. Enver İbrahim, Malezya: hapisten başbakanlığa
 - **Durum:** 2015'te 5 yıl hapis cezası; davayı siyasi olduğunu söyleyerek karşıladı. `[SAHA]` `[İDDİA]` (BenarNews, 16.05.2018)
-- **Ne yaptı:** 16.05.2018'de afla çıktı. `[SAHA]` Af, Mahathir'le siyasi anlaşmaya bağlıydı; 2022 hükümetinde eski hasım UMNO ile çalıştığı aktarılıyor. `[TEYİTSİZ]` (SCMP, 2018; GPB, 24.11.2022)
+- **Ne yaptı:** 16.05.2018'de afla çıktı. `[SAHA]` (NPR, 16.05.2018) 2022 birlik hükümetinde eski hasım UMNO'nun desteğiyle yer aldı. `[DIŞ]` (Journal of Democracy; Al Jazeera)
 - **Sonuç:** 24.11.2022'de birlik hükümetiyle başbakan. `[SAHA]` Aralık 2026'da kişisel onayı %56, Ağustos'ta %50. `[SAHA]` (Merdeka Center aktarımı, The Star, 16.12.2026; n=1.213)
 - **Benzeşen `[ÇIKARIM]`:** Siyasi olduğu ileri sürülen davalar, uzun baskı dönemi.
 - **Ayrışan `[ÇIKARIM]`:** Parlamenter pazarlık sistemi; yol onlarca yıl.
 - **Kalıp `[ÇIKARIM]`:** Eski hasımla masaya oturmanın gerekçesini önceden kur; yoksa "ilke terk edildi" diye okunur.
-- **Bedeli ya da sınırı:** Reform vaadi üzerinden eleştiri aldı `[TEYİTSİZ]` (RSIS, 2024). Cezaevi dilini inceleyen kaynak bulunamadı; dil kalıbı çıkarılamaz. `[KANIT: Z]`
+- **Bedeli ya da sınırı:** Cezaevi dilini inceleyen kaynak bulunamadı; dil kalıbı çıkarılamaz. `[KANIT: Z]`
 
 ### KE07. Aleksey Navalni, Rusya: cezaevinden ses, sonuçsuz
 - **Durum:** Rekabetçi seçimin olmadığı kapalı rejimde tutukluluk ve ağır tecrit. `[ÇIKARIM]`
@@ -91,7 +91,7 @@ Bu dosya bağımsız analizdir: Ekrem İmamoğlu, İBB, CHP ya da adı geçen ki
 
 ### KE08. Nelson Mandela: uzlaşma sembolü
 - **Durum:** Onlarca yıllık hapis sonrası rejim geçişi. `[ÇIKARIM]`
-- **Ne yaptı:** Uzlaşma siyaseti yürüttü; bu çizgi ekonomik adaletsizliği yerinde bıraktığı yönünde tartışılıyor. `[TEYİTSİZ]` (The Conversation; Al Jazeera görüş, 11.02.2020)
+- **Ne yaptı:** Uzlaşma siyaseti yürüttü.
 - **Dil incelemesi:** Zagacki ve Boleyn-Fitzgerald'ın 2006 tarihli öfke retoriği makalesinin yalnız künyesi görüldü; içeriği hakkında iddia kurulmaz. `[TEYİTSİZ]`
 - **Benzeşen `[ÇIKARIM]`:** Hapisten sonra birleştirici dil beklentisi.
 - **Ayrışan `[ÇIKARIM]`:** Geçiş masası, silahlı mücadele geçmişi, ölçek.
@@ -99,9 +99,9 @@ Bu dosya bağımsız analizdir: Ekrem İmamoğlu, İBB, CHP ya da adı geçen ki
 - **Bedeli ya da sınırı:** Sembol olarak çağrılabilir, yöntem olarak kopyalanamaz. `[ÇIKARIM]` `[KANIT: Z]`
 
 ### KE09. Gergely Karácsony, Budapeşte: sanık konumunu sahiplenmek
-- **Durum:** Merkezle çatışan muhalif büyükşehir başkanı. 2024 seçimini yeniden sayım sonrası 293 oyla kazandı. `[TEYİTSİZ]` (Telex, 12.07.2024)
-- **Ne yaptı:** 2025 Onur Yürüyüşü'nü belediye etkinliği ilan etti; Ocak 2026'da suçlandı ve kendini gururlu sanık olarak çerçeveledi. `[TEYİTSİZ]` `[İDDİA]` (Al Jazeera, 28.01.2026)
-- **Sonuç:** Savcılık Haziran 2026'da suçlamaları düşürdü. `[TEYİTSİZ]` (Daily Maverick, 04.06.2026)
+- **Durum:** Merkezle çatışan muhalif büyükşehir başkanı. 2024 seçimini kazandı.
+- **Ne yaptı:** 2025 Onur Yürüyüşü'nü belediye etkinliği ilan etti; Ocak 2026'da suçlandı ve kendini gururlu sanık olarak çerçeveledi. `[İDDİA]` (Al Jazeera, 28.01.2026)
+- **Sonuç:** Savcılık Haziran 2026'da suçlamaları düşürdü. (Daily Maverick, 04.06.2026)
 - **Benzeşen `[ÇIKARIM]`:** Yargı baskısı altında büyükşehir başkanı.
 - **Ayrışan `[ÇIKARIM]`:** Tutuklu değildi; ulusal muhalefet liderliği Magyar'da toplandı.
 - **Kalıp `[ÇIKARIM]`:** Yargıyı yalnız savunma yeri değil, neyi savunduğunu anlatma kürsüsü yap.
@@ -109,17 +109,17 @@ Bu dosya bağımsız analizdir: Ekrem İmamoğlu, İBB, CHP ya da adı geçen ki
 
 ### KE10. Zohran Mamdani, New York 2025: dar ve tekrarlı geçim dili
 - **Durum:** Serbest, rekabetçi yarışta ideolojik sol aday. `[ÇIKARIM]`
-- **Ne yaptı:** Hayat pahalılığında az sayıda somut vaadi tekrarladı: kira dondurma, ücretsiz otobüs, belediye marketi. `[TEYİTSİZ]` (CBS News, Kasım 2025)
-- **Sonuç:** 04.11.2025'te kazandı. `[TEYİTSİZ]` (NPR, 04.11.2025)
+- **Ne yaptı:** Hayat pahalılığında az sayıda somut vaadi tekrarladı: kira dondurma, ücretsiz otobüs, belediye marketi. (CBS News, Kasım 2025)
+- **Sonuç:** 04.11.2025'te kazandı. (NPR, 04.11.2025)
 - **Benzeşen `[ÇIKARIM]`:** Geçim gündemi, yüksek enerji.
 - **Ayrışan `[ÇIKARIM]`:** Serbest aday, farklı ideoloji ve medya düzeni.
 - **Kalıp `[ÇIKARIM]`:** Üç ezberlenebilir somut vaat, her mecrada aynı sözlerle.
-- **Bedeli ya da sınırı:** Ön seçimde bazı düşük gelirli bölgelerde geride kaldığı aktarılıyor `[TEYİTSİZ]` (Al Jazeera, 03.07.2025). `[KANIT: Z]`
+- **Bedeli ya da sınırı:** Ön seçimin ilk sonuçlarında bazı düşük gelirli bölgelerde geride kaldı. `[SAHA]` (Al Jazeera, 03.07.2025). `[KANIT: Z]`
 
 ### KE11. Jacinda Ardern, Yeni Zelanda: kriz sesi, sonra çözülme
 - **Durum:** 2020 salgın krizinde görevdeki başbakan.
-- **Ne yaptı:** Tutarlı, olumlu mesajla güven ve dayanışma kurdu (40 konuşma ve açıklamanın incelemesi). `[TEYİTSİZ]` (McGuire ve ark., 2020)
-- **Sonuç:** Ocak 2023'te istifasını açıkladı; partisi Ekim 2023'te seçimi kaybetti. Hayat pahalılığı ana yük sayıldı. `[TEYİTSİZ]` (NPR, 22.01.2023; CNN, 13.10.2023)
+- **Ne yaptı:** Tutarlı, olumlu mesajla güven ve dayanışma kurdu (40 konuşma ve açıklamanın incelemesi). `[DIŞ]` (McGuire ve ark., 2020).
+- **Sonuç:** Ocak 2023'te istifasını açıkladı; partisi Ekim 2023'te seçimi kaybetti. Hayat pahalılığı ana yük sayıldı. (NPR, 22.01.2023; CNN, 13.10.2023)
 - **Benzeşen `[ÇIKARIM]`:** Kriz anında yakınlık beklentisi.
 - **Ayrışan `[ÇIKARIM]`:** Yürütme yetkisi elindeydi; İmamoğlu muhalefette ve tutuklu.
 - **Kalıp `[ÇIKARIM]`:** Krizde sırayla: ne biliyoruz, ne bilmiyoruz, sizden ne istiyoruz.

@@ -45,7 +45,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Durum:** İlçe örgütü yaklaşık 30 bin TL borçluydu ve zayıftı. `[KENDİ-BEYAN]` (Sözcü, 31.05.2019)
 - **Ne yaptı:** Yönetimi görev adlı rollerle genişletti, parti içi muhaliflerini de aldı; yarısı kadın, gençlik yaklaşık 1000 üye, 139 gönüllü anlatılıyor. `[KENDİ-BEYAN]` (Sözcü, 31.05.2019)
 - **Nasıl:** Zaman: seçime yıllar varken; dil: herkese adı konmuş iş. `[ÇIKARIM]`
-- **Sonuç:** Gönüllü sayısı 2014'e doğru 500'den 2000'e çıktığı aktarılıyor. `[TEYİTSİZ]`
+- **Sonuç:** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** Karşı kanattakine yetki ver; "kimin adamı" değil "hangi iş" diye sor. `[KANIT: O]`
 - **Bedel/sınır:** Sayılar kendi anlatısı; bağımsız örgüt kaydı açılmadı. `[İHTİYAT]`
 
@@ -82,9 +82,9 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Bedel/sınır:** Sonradan bakılan bir yorum; o gün geniş kamuda etkisi ölçülmedi. `[İHTİYAT]`
 
 ### AN07. Düşük tanınırlıkla İBB adaylığı (17-27.12.2018)
-- **Durum:** 18.12.2018'de aday açıklandı; tanınırlığı yaklaşık %14-16 aktarılıyor. `[TEYİTSİZ]`
+- **Durum:** 18.12.2018'de aday açıklandı.
 - **Ne yaptı:** Açıklama öncesi söyleşide aile geçmişindeki ANAP çizgisini anlattı; "Beni tanıyınca çok sevecekler" dediği aktarıldı (farklı biçimde). `[KENDİ-BEYAN]` (Hürriyet, 17.12.2018)
-- **Nasıl:** Dil özgüvenli, saldırısız; 27.12 Haliç açılışında "yolsuzluk" yerine "israf" sözcüğünü seçtiği aktarılıyor. `[TEYİTSİZ]`
+- **Nasıl:** Dil özgüvenli, saldırısız.
 - **Sonuç:** Kampanya tanınırlık açığını kapatma üzerine kuruldu. `[ÇIKARIM]`
 - **Kalıp `[ÇIKARIM]`:** Bilinmiyorsan bunu söyle ve tanışmayı kampanyanın işi yap. `[KANIT: O]`
 - **Bedel/sınır:** İddialı özgüven cümlesi kaybedilseydi aleyhe dönerdi. `[ÇIKARIM]`
@@ -124,10 +124,10 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Bedel/sınır:** Tek örnek; kural sayılmaz. Kişi rızası olmadan hikâye kampanya malzemesi yapılmaz. `[İHTİYAT]`
 
 ### AN12. Cami içinde Christchurch için Yasin (Mart 2019)
-- **Durum:** Yeni Zelanda cami saldırısı günleri, Eyüpsultan. `[TEYİTSİZ]`
-- **Ne yaptı:** Saldırı kurbanları için Yasin'den bölüm okudu. `[TEYİTSİZ]` (memurlar.net, Mart 2019)
+- **Durum:** Yeni Zelanda cami saldırısı günleri, Eyüpsultan.
+- **Ne yaptı:** Saldırı kurbanları için Yasin'den bölüm okudu. (memurlar.net, Mart 2019)
 - **Nasıl:** Dini dil, cami mekânı; 2019 boyunca cuma namazı ve iftar ziyaretleri laik itirazlara rağmen sürdü. `[DIŞ]` (Journal of Democracy, 2020)
-- **Sonuç:** Eleştiri geldi; imamın savunduğu aktarılıyor. `[TEYİTSİZ]`
+- **Sonuç:** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** İnanç pratiği kampanya için değil süreklilikle ve samimiyetle yapılır; `[aday]` yapmadığı ibadeti sahnelemez. `[KANIT: Z]`
 - **Bedel/sınır:** İki taraftan da "gösteri" okuması mümkün; dini kimlik araçsallaştırılmaz. `[İHTİYAT]`
 
@@ -177,7 +177,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Durum:** Sonuç itirazda, mazbata yok. `[SAHA]`
 - **Ne yaptı:** Sosyal medya tanımını İBB Başkanı yaptı; Anıtkabir defterini bu sıfatla imzaladı; 3 Nisan'da mazbatasını istedi. `[SAHA]` (NTV, 04.2019)
 - **Nasıl:** Kurumsal sembol, sakin ısrar. `[ÇIKARIM]`
-- **Sonuç:** AKP 39 ilçede itiraz etti. `[DIŞ]` (İngilizce Vikipedi, seçim maddesi) `[TEYİTSİZ]`
+- **Sonuç:** AKP 39 ilçede itiraz etti. `[İKTİDAR-BEYAN]` (NTV, 02.04.2019).
 - **Kalıp `[ÇIKARIM]`:** Fiili hazırlık iddiayı görünür kılar; yetki kullanmadan yapılır. `[KANIT: O]`
 - **Bedel/sınır:** Karşı taraf "acelecilik" diye okuyabilir; sıfat hukuken tartışmalıyken dikkat gerekir. `[ÇIKARIM]`
 
@@ -191,9 +191,9 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 
 ### AN20. TV sahiplerine isimle çıkış ve stat (08-14.04.2019)
 - **Durum:** Bazı kanalların yayını ve stadyumlarda tezahürat. `[SAHA]`
-- **Ne yaptı:** 8 Nisan'da NTV, CNN Türk, Habertürk sahiplerini adıyla eleştirdi. `[KENDİ-BEYAN]` (08.04.2019) `[TEYİTSİZ]` 13-14 Nisan'da statlarda lehine sloganlar atıldı; "Hiçbir şey olmaz kardeşim." dedi. `[KENDİ-BEYAN]` (14.04.2019)
+- **Ne yaptı:** 8 Nisan'da NTV, CNN Türk, Habertürk sahiplerini adıyla eleştirdi. `[KENDİ-BEYAN]` (08.04.2019) 13-14 Nisan'da statlarda lehine sloganlar atıldı; "Hiçbir şey olmaz kardeşim." dedi. `[KENDİ-BEYAN]` (14.04.2019)
 - **Nasıl:** Medyada sert ve adresli, tribünde rahatlatıcı. `[ÇIKARIM]`
-- **Sonuç:** Bazı ıslıklar "sporu siyasete karıştırma" diye geldi. `[İKTİDAR-BEYAN]` (Haber7, 04.2019) `[TEYİTSİZ]`
+- **Sonuç:** Stattaki bir bölüm slogana ıslıkla tepki gösterdi; sosyal medyada sporun siyasete karıştırılmaması istendi. `[SAHA]` (Haber7, 15.04.2019).
 - **Kalıp `[ÇIKARIM]`:** Eleştiriyi yayın davranışına bağla, adı ancak belgeyle an. `[KANIT: Z]`
 - **Bedel/sınır:** Medya sahiplerine isimle çıkış ilişkileri kapatır; stat görüntüsü herkesi memnun etmez. `[ÇIKARIM]`
 
@@ -210,7 +210,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 ### AN22. İptal akşamı (06.05.2019)
 - **Durum:** YSK seçimi 7-4 iptal etti; Ramazan'ın ilk akşamı. `[SAHA]` (NTV, 06.05.2019)
 - **Ne yaptı:** Beylikdüzü Yaşam Vadisi'nde "YSK'yı kınıyorum." dedi; aynı kurulların 2018 seçimi ve referandumu yönettiği mantığını kurdu, kul hakkı çerçevesiyle tüm seçmenlere seslendi, umut cümlesiyle bitirdi. `[KENDİ-BEYAN]` (NTV, 06.05.2019)
-- **Nasıl:** Kravatını çıkardı, gömleğinin kollarını sıvadı `[SAHA]` (Cumhuriyet, 13.05.2019); ceketin de çıkarıldığı `[TEYİTSİZ]`. Kınama, mantık, inanç, umut sırası. `[ÇIKARIM]`
+- **Nasıl:** Kravatını çıkardı, gömleğinin kollarını sıvadı `[SAHA]` (Cumhuriyet, 13.05.2019). Kınama, mantık, inanç, umut sırası. `[ÇIKARIM]`
 - **Sonuç:** 23 Haziran'da fark büyüdü. `[SAHA]` (YSK, RG 11.07.2019)
 - **Kalıp `[ÇIKARIM]`:** Haksızlık anında: adı koy, tek mantık delili ver, herkesi çağır, umutla kapat. `[KANIT: G]`
 - **Bedel/sınır:** Beden jesti planlanırsa sahte görünür; öfke uzarsa umut kaybolur. `[ÇIKARIM]`
@@ -251,7 +251,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Durum:** Kökenine dair ithamlar, Karadeniz gezisi. `[SAHA]`
 - **Ne yaptı:** "Neymiş? Yunanmış, Pontusmuş." diye itham dilini tekrar edip alaya aldı. `[KENDİ-BEYAN]` (BirGün, 05.06.2019) Aynı günkü "Ben bir tek anamın kucağını biliyorum" sözü ise köken değil terör yaftasına yanıt olarak aktarıldı (farklı biçimde; bkz. SD11). `[KENDİ-BEYAN]` (Cumhuriyet, 05.06.2019)
 - **Nasıl:** Yerel aidiyet, mizah, kısa. `[ÇIKARIM]`
-- **Sonuç:** Gezi sürdü; Trabzon'un karakterindeki payını sonra da vurguladı. `[TEYİTSİZ]`
+- **Sonuç:** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** Kimlik yaftasına kimlik ispatıyla değil saçmalığını göstererek yanıt ver; başka kimliği aşağılamadan. `[KANIT: O]`
 - **Bedel/sınır:** İthamı tekrar etmek onu büyütebilir; hiçbir etnik kimlik hakaret sayılmamalı. `[İHTİYAT]`
 
@@ -267,7 +267,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Durum:** CNN Türk, Ahmet Hakan "Tarafsız Bölge". `[SAHA]` (Diken, 20.05.2019)
 - **Ne yaptı:** Program 00.00 yerine 23.30'da bitirildi; İmamoğlu tarafı tepki gösterdi. `[SAHA]` (BirGün; Diken, 20.05.2019) Ayrıca 13.03.2019'da banttan bir program Erdoğan konuşmasına geçmek için kesilmişti. `[SAHA]` (Diken, 2019)
 - **Nasıl:** Kesinti, haberin kendisi oldu. `[ÇIKARIM]`
-- **Sonuç:** Kanal süre karşılaştırmasıyla yanıt verdi. `[İKTİDAR-BEYAN]` `[TEYİTSİZ]`
+- **Sonuç:** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** Kesintiyi süre ve saatle belgele, abartısız anlat. `[KANIT: O]`
 - **Bedel/sınır:** Niyet okuması ispatsız kalır. `[İHTİYAT]`
 
@@ -277,7 +277,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Nasıl:** Saldırgan olmayan ama talepkâr; süre takibi. `[ÇIKARIM]`
 - **Sonuç:** Yıldırım AA davranışının normal olmadığını kabul etti; yayın reytingde birinci; yorumlar karışık. `[SAHA]` (Posta, 17.06.2019)
 - **Kalıp `[ÇIKARIM]`:** Sayılı belge, net soru, süre hakkını sakin iste. `[KANIT: O]`
-- **Bedel/sınır:** FETÖ yurtları sorusuna yanıtı rakibin "hayır"ı kadar doğrudan bulunmadı; ne o ne rakip mal bildirimi taahhüt etti; son bölümde inisiyatif kaybettiği yorumu. `[TEYİTSİZ]`
+- **Bedel/sınır:** Doğrulanmış kayıt yok.
 
 ### AN31. 23 Haziran zafer gecesi (23.06.2019)
 - **Durum:** 4.742.082 (%54,22) karşı 3.936.068 (%45,00), katılım %84,51. `[SAHA]` (YSK, RG 11.07.2019)
@@ -293,14 +293,14 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Durum:** "İsrafı bitirme" vaadi. `[SAHA]` (BirGün, 05.09.2019)
 - **Ne yaptı:** Kiralık araçları meydanda dizdi (1.000'den fazla; 1.247 ve 1.300 rakamları da var). `[SAHA]` (BirGün; Diken, 09.2019)
 - **Nasıl:** Görsel kanıt; en keskin cümle bir yurttaştan geldi. `[SAHA]`
-- **Sonuç:** AKP grubundan Göksu "dağ fare doğurdu" dedi. `[İKTİDAR-BEYAN]` `[TEYİTSİZ]`
+- **Sonuç:** AKP grubundan Göksu sergi için “dağ fare doğurdu” dedi. `[İKTİDAR-BEYAN]` (BirGün; soL, 09.2019).
 - **Kalıp `[ÇIKARIM]`:** Soyut israfı sayılabilir bir nesneye çevir. `[KANIT: G]`
 - **Bedel/sınır:** Gösteri tasarruf hesabıyla desteklenmezse "şov" kalır. `[ÇIKARIM]`
 
 ### AN33. Sel sırasında tatil (17.08.2019)
 - **Durum:** İstanbul'da sel; İmamoğlu Bodrum'da tatildeydi. `[SAHA]` (Diken, 13.07.2022)
-- **Ne yaptı:** Erdoğan eleştirdi; İmamoğlu meteoroloji uyarısıyla savundu, özür bulunamadı. `[TEYİTSİZ]`
-- **Nasıl:** Savunma; 2022'de üç yılda dört tatil, 20 gün dediği aktarıldı. `[TEYİTSİZ]`
+- **Ne yaptı:** 2019 için özür bulunamadı.
+- **Nasıl:** Savunma.
 - **Sonuç:** Bu olay sonradan tekrarlanan hata listesine girdi. `[SAHA]` (Diken, 13.07.2022)
 - **Kalıp `[ÇIKARIM]`:** Afette yer, ilk mesajdan önemlidir; yoksan dönüş saatini söyle. `[KANIT: G]`
 - **Bedel/sınır:** Savunma tek başına yetmedi; tekrarlandıkça kalıplaştı. `[ÇIKARIM]`
@@ -309,7 +309,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Durum:** Ani sarsıntı, panik. `[SAHA]` (bianet, 26.09.2019)
 - **Ne yaptı:** İlk siyasetçi açıklaması ondan geldi; AKOM'dan gece boyu yayınlara çıktı, minareler dışında yıkım olmadığını söyledi. `[SAHA]` (bianet, 26.09.2019)
 - **Nasıl:** Hız, sürekli bilgi, sakinlik. `[ÇIKARIM]`
-- **Sonuç:** 27.09'da AFAD toplantısına çağrılmadığını söyledi. `[KENDİ-BEYAN]` `[TEYİTSİZ]`
+- **Sonuç:** 27.09'da AFAD toplantısına çağrılmadığını söyledi. `[KENDİ-BEYAN]` (Diken, 09.2019)
 - **Kalıp `[ÇIKARIM]`:** İlk dakikada ölçülü bilgi, sonra düzenli güncelleme. `[KANIT: G]`
 - **Bedel/sınır:** Erken "yıkım yok" cümlesi yanlış çıkarsa güven düşer. `[ÇIKARIM]`
 
@@ -356,8 +356,8 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 ### AN40. Karşı çoğunluklu meclis ve taksi retleri (2019-2024)
 - **Durum:** UKOME ve mecliste karşı çoğunluk; taksi önerisi 15 kez reddedildi (10'uncusu 10.2021). `[SAHA]` (Halk TV, 10.2021)
 - **Ne yaptı:** Reddin ardından "Bu talimat sürecini halkın vicdanına havale ediyorum" dedi (26.11.2020, 3. ret). `[KENDİ-BEYAN]` (26.11.2020) İhale ve meclisleri yayınladı. `[SAHA]` AKP yalnız iki ihalenin yayınlandığını söyledi. `[İKTİDAR-BEYAN]` `[İDDİA]`
-- **Nasıl:** Her ret sayılıp kamuya gösterildi; Göksu ile kişisel polemik ve montaj video tartışması yaşandı. `[SAHA]` (Sözcü) `[TEYİTSİZ]`
-- **Sonuç:** 01.2022'de kısmi dönüşüm (1.000 minibüs); 08.2024 bakanlık onayı aktarımı `[TEYİTSİZ]`. `[SAHA]`
+- **Nasıl:** Her ret sayılıp kamuya gösterildi.. `[SAHA]` (Sözcü)
+- **Sonuç:** 01.12.2022'de UKOME 1.803 minibüs ve 322 dolmuşun taksiye dönüşümünü onayladı. `[SAHA]` (Medyascope, 04.12.2022)
 - **Kalıp `[ÇIKARIM]`:** Engeli numarala ve karar yerini görünür yap; kişisel kavgaya inme. `[KANIT: O]`
 - **Bedel/sınır:** Retleri anlatmak, sorun çözülmedikçe mazeret gibi okunur. `[ÇIKARIM]`
 
@@ -379,7 +379,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 
 ### AN43. Bayramda sağanak, şehir dışında (10.07.2022)
 - **Durum:** Bayramda ani yağış; İmamoğlu İstanbul dışındaydı. `[SAHA]` (Diken, 10.07.2022)
-- **Ne yaptı:** 03.30'dan itibaren yönettiğini anlattı; "Üç yıldır altyapı çalışması yaptığımız hiçbir noktada sorun yaşanmadı." dedi. `[KENDİ-BEYAN]` (Diken, 10.07.2022) "Çizme giy" eleştirisine şov anlayışı diye karşılık verdi. `[KENDİ-BEYAN]` `[TEYİTSİZ]`
+- **Ne yaptı:** 03.30'dan itibaren yönettiğini anlattı; "Üç yıldır altyapı çalışması yaptığımız hiçbir noktada sorun yaşanmadı." dedi. `[KENDİ-BEYAN]` (Diken, 10.07.2022)
 - **Nasıl:** Performans savunusu ve karşı suçlama. `[ÇIKARIM]`
 - **Sonuç:** Köşe yazıları tekrarlayan hataları sıraladı. `[SAHA]` (Diken, 13.07.2022)
 - **Kalıp `[ÇIKARIM]`:** Uzaktan yönetimi anlatmadan önce yokluğu kabul et. `[KANIT: O]`
@@ -397,7 +397,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 
 ### AN45. 6 Şubat depremi (02.2023)
 - **Durum:** Sabah 04.17 depremi. `[SAHA]`
-- **Ne yaptı:** 05.00'te AKOM'da olduğu aktarılıyor; ikinci gün bölgeye gitti, İBB Hatay ile eşleştirildi. `[TEYİTSİZ]` 12.02'de sordu: "Bunun adı 'asrın felaketi' mi ya da 'asrın ihmali' mi?" `[KENDİ-BEYAN]` (Cumhuriyet, 12.02.2023)
+- **Ne yaptı:** Bölgeye gitti; İBB Hatay ile eşleştirildi. `[SAHA]` (Cumhuriyet, Sözcü, 2023) 12.02'de sordu: "Bunun adı 'asrın felaketi' mi ya da 'asrın ihmali' mi?" `[KENDİ-BEYAN]` (Cumhuriyet, 12.02.2023)
 - **Nasıl:** Önce yardım, sonra hesap sorusu. `[ÇIKARIM]`
 - **Sonuç:** Sonraki dönemde İstanbul için "İstanbul durursa Türkiye durur" seferberliği kurdu. `[KENDİ-BEYAN]`
 - **Kalıp `[ÇIKARIM]`:** İlk günlerde iş; hesabı birkaç gün sonra soruyla sor. `[KANIT: O]`
@@ -425,13 +425,13 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Nasıl:** Çocuk, genç, kadın, erkek ayrı ayrı seslenme. `[KENDİ-BEYAN]` (NTV, 29.05.2023)
 - **Sonuç:** Gündem değişime döndü. `[ÇIKARIM]`
 - **Kalıp `[ÇIKARIM]`:** Duyguyu adlandır, geçmiş toparlanmayı hatırlat, takvim ver. `[KANIT: G]`
-- **Bedel/sınır:** Yenilginin nedenlerine kendi payı yer almadı; nedeni iftiraya bağladığı aktarımı `[TEYİTSİZ]`.
+- **Bedel/sınır:** Yenilginin nedenlerine kendi payı yer almadı.
 
 ### AN49. Değişim çağrısı ve kurultay (06-11.2023)
 - **Durum:** Parti içi yönetim tartışması. `[SAHA]`
-- **Ne yaptı:** 07.06'da "O değişim anlayışını halen en güçlü şekilde talep eder durumdayım." dedi; 22.06'da hizmet sunumunu değişim çağrısıyla birleştirdi. `[KENDİ-BEYAN]` (Medyascope, 22.06.2023) Genel başkanlık yerine İstanbul'a aday olduğu 15.08'de aktarıldı. `[TEYİTSİZ]` Kurultayı yönetti; Özel 812-536 seçildi. `[SAHA]` (04-05.11.2023)
+- **Ne yaptı:** 07.06'da "O değişim anlayışını halen en güçlü şekilde talep eder durumdayım." dedi; 22.06'da hizmet sunumunu değişim çağrısıyla birleştirdi. `[KENDİ-BEYAN]` (Medyascope, 22.06.2023) Kurultayı yönetti; Özel 812-536 seçildi. `[SAHA]` (04-05.11.2023)
 - **Nasıl:** Belirsizlikte net talep, sonra görev seçimi. `[ÇIKARIM]`
-- **Sonuç:** Temmuz 2023'te bir çevrim içi "değişim" toplantısı sızdırıldı. `[TEYİTSİZ]` Kurultaya ilişkin ayrı davada 18.11.2026 kararı kesinleşmemiş. `[İDDİA]`
+- **Sonuç:** Temmuz 2023'te bir çevrim içi "değişim" toplantısı sızdırıldı. Kurultaya ilişkin ayrı davada 18.11.2026 kararı kesinleşmemiş. `[İDDİA]`
 - **Kalıp `[ÇIKARIM]`:** Ne istediğini ve hangi görevi istemediğini birlikte söyle. `[KANIT: O]`
 - **Bedel/sınır:** Parti içi kavga dışarıya yansıdı. `[ÇIKARIM]`
 
@@ -440,7 +440,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 ### AN50. Haliç açılışı: "yaptık" dili (05.01.2024)
 - **Durum:** İkinci dönem kampanyası; rakip Murat Kurum. `[SAHA]`
 - **Ne yaptı:** Tam Yol İleri sloganıyla açtı; İstanbul İttifakı'nı parti yönetimlerini aşan bir çağrıyla kurdu. `[SAHA]`
-- **Nasıl:** Bir kelime incelemesine göre rakip "yapacağız", İmamoğlu "yaptık" dedi (akademik çalışma değil). `[SAHA]` (Serbestiyet, 30.03.2024) `[TEYİTSİZ]`
+- **Nasıl:** Yapay zekâ destekli bir kelime incelemesine göre rakip “yapacağız”, İmamoğlu “yaptık” fiilini öne çıkardı (akademik çalışma değil). `[SAHA]` (Serbestiyet, 30.03.2024).
 - **Sonuç:** İYİ Parti'den tepki; DEM adayı Beştaş oyların partinin olduğunu söyledi. `[SAHA]`
 - **Kalıp `[ÇIKARIM]`:** Görevdeki aday vaatten önce yapılanı sayar; ittifakı seçmene kurar. `[KANIT: O]`
 - **Bedel/sınır:** Parti yönetimlerini atlamak kırgınlık yaratır. `[ÇIKARIM]`
@@ -455,7 +455,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 
 ### AN52. Rakibe özür koşulu (11-29.03.2024)
 - **Durum:** Kurum'un kent lokantası ve süt dağıtımına dair sözleri. `[SAHA]`
-- **Ne yaptı:** Seviye düşüklüğü sayıp özür koşulu koydu; "Sayın Cumhurbaşkanı da bir gün bana oy verecek." `[KENDİ-BEYAN]` (DHA, 11.03.2024) Köfte polemiğinde "Ben ona bakan olamazsın demedim, köfteci olamazsın dedim." (tek kaynak). `[KENDİ-BEYAN]` (Sözcü, 27.03.2024) 29'unda arkasında kabine değil 16 milyon olduğunu söyledi (farklı biçimde aktarıldı). `[KENDİ-BEYAN]` (Yeni Birlik, 29.03.2024) Aynı ay otobüsü bozulunca video çekenleri niteledi. `[SAHA]` `[TEYİTSİZ]`
+- **Ne yaptı:** Seviye düşüklüğü sayıp özür koşulu koydu; "Sayın Cumhurbaşkanı da bir gün bana oy verecek." `[KENDİ-BEYAN]` (DHA, 11.03.2024) Köfte polemiğinde "Ben ona bakan olamazsın demedim, köfteci olamazsın dedim." (tek kaynak). `[KENDİ-BEYAN]` (Sözcü, 27.03.2024) 29'unda arkasında kabine değil 16 milyon olduğunu söyledi (farklı biçimde aktarıldı). `[KENDİ-BEYAN]` (Yeni Birlik, 29.03.2024)
 - **Nasıl:** Koşul koyma, iğne, arkasında yalnız şehrin olduğu çerçevesi. `[ÇIKARIM]`
 - **Sonuç:** Polemik uzadı. `[SAHA]`
 - **Kalıp `[ÇIKARIM]`:** Alaya değil kamu hizmetine dön; rakibe koşul seyrek kullanılır. `[KANIT: O]`
@@ -465,7 +465,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Durum:** CHP adayı Burcu Köksal'ın DEM karşıtı sözü. `[SAHA]`
 - **Ne yaptı:** Net karşı çıktı: "İnsan ayırt eden dili, asla kabul etmeyiz." (tek kaynak). `[KENDİ-BEYAN]` (08.03.2024)
 - **Nasıl:** Kendi partisinin adayına, hızlı ve net. `[ÇIKARIM]`
-- **Sonuç:** Kürt seçmenle bağı koruduğu yorumlandı. `[SAHA]` (Bir haber analizi, 08.03.2024) `[TEYİTSİZ]`
+- **Sonuç:** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** Kendi tarafından gelen ayrımcı söze aynı gün sınır koy. `[KANIT: G]`
 - **Bedel/sınır:** Parti içi gerilim; DEM karşıtı seçmeni uzaklaştırabilir. `[ÇIKARIM]`
 
@@ -479,7 +479,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 
 ### AN55. 31 Mart 2024 zafer konuşması (31.03 - 04.04.2024)
 - **Durum:** İki rakam var: %51,21 (4.438.727; Kurum %39,59) ve %51,14 (4.432.862). `[SAHA]` Katılım %79,28 ya da %79,22. `[SAHA]`
-- **Ne yaptı:** Son ıslak imzalı tutanağa kadar sandık nöbeti istedi `[TEYİTSİZ]`; yuhalamayı durdurdu, ceketini çıkardı. "Bu seçimin kaybedeni yok." `[KENDİ-BEYAN]` (bianet, 01.04.2024)
+- **Ne yaptı:** Yuhalamayı durdurdu, ceketini çıkardı. "Bu seçimin kaybedeni yok." `[KENDİ-BEYAN]` (bianet, 01.04.2024)
 - **Nasıl:** Kimlikleri adıyla selamlama (Alevi, Kürt, Çerkes, Hristiyan, Yahudi, Ermeni, Süryani; kadın, genç, emekli), teşekkür sırası, hükümete bekleyen metro onayı ve Kanal mesajı, "Bir kişinin vesayet dönemi bugün itibariyle bitmiştir." ve seçilmişin seçilmişi ezmemesi. `[KENDİ-BEYAN]` (bianet; Habertürk, 01.04.2024)
 - **Sonuç:** 04.04'te mazbata töreninde "Yeter ki sandalye kırık olmasın." diye şaka yaptı (tek kaynak). `[KENDİ-BEYAN]` (istiklal, 04.04.2024)
 - **Kalıp `[ÇIKARIM]`:** Kaybeden yok, herkes adıyla, somut bekleyen iş, sonra hafif bir şaka. `[KANIT: G]`
@@ -487,7 +487,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 
 ### AN56. CNN International'da Hamas cümlesi (04.2024)
 - **Durum:** Yabancı kanalda Gazze sorusu. `[SAHA]` (Aydınlık, 28.04.2024)
-- **Ne yaptı:** Hamas saldırısını terör saldırısı olarak gördüğünü, Filistinlilerin de benzer şiddet yaşadığını söylediği aktarıldı (serbest aktarım). `[TEYİTSİZ]`
+- **Ne yaptı:** Hamas saldırısını terör saldırısı olarak gördüğünü, Filistinlilerin de benzer şiddet yaşadığını söylediği aktarıldı (serbest aktarım). `[KENDİ-BEYAN]` (Times of Israel, 04.2024)
 - **Nasıl:** Dış kitleye ayarlı iki yanlı cümle. `[ÇIKARIM]`
 - **Sonuç:** Aydınlık "Batı ağzı" diye manşete çekti. `[SAHA]` (Aydınlık, 28.04.2024)
 - **Kalıp `[ÇIKARIM]`:** Yabancı yayın cümlesi Türkçeye tek satır döner; çeviriyi düşünerek kur. `[KANIT: O]`
@@ -528,10 +528,10 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Bedel/sınır:** Uyarı cümlesi tehdit diye okunabilir. `[ÇIKARIM]`
 
 ### AN61. Ön seçim: "aday, sonra Cumhurbaşkanı" (06-15.03.2025)
-- **Durum:** Cumhurbaşkanlığı için tek adaylı parti ön seçimi; Yavaş yarışmadı (farklı görüş ama iç mesele dediği aktarıldı `[TEYİTSİZ]`). `[SAHA]`
+- **Durum:** Cumhurbaşkanlığı için tek adaylı parti ön seçimi; Yavaş yarışmadı (farklı görüş ama iç mesele dediği aktarıldı). `[SAHA]`
 - **Ne yaptı:** 06.03 videosu saldırısız: "Önce aday, sonra Cumhurbaşkanı olma iddiasıyla yola çıkıyorum." `[KENDİ-BEYAN]` (06.03.2025) 08.03 Kayseri: "Saraya değil mücadeleye adayım." `[KENDİ-BEYAN]` (08.03.2025) 09.03'te avukat gerekmez diyene "Ne demek 'avukata gerek yok' yahu?" (tek kaynak). `[KENDİ-BEYAN]` (Cumhuriyet, 09.03.2025)
 - **Nasıl:** Yere özgü açılış (İzmir tarihi, Antalya Ramazan, Trabzon memleket), tarım, teknoloji ve turizm başlığı, slogan eşliğinde ceket çıkarma, iftar sofraları. `[SAHA]` (Karar; Medyascope, 03.2025)
-- **Sonuç:** Kastamonu'da salon verilmeyince pazarda konuştuğu aktarılıyor. `[TEYİTSİZ]`
+- **Sonuç:** Kastamonu'da salon verilmeyince kapalı pazar yerinde konuştu. `[SAHA]` (Sözcü; soL, 03.2025).
 - **Kalıp `[ÇIKARIM]`:** Yeni adaylıkta ilk videoda saldırı yok, sonra sahada yerel açılış. `[KANIT: G]`
 - **Bedel/sınır:** Tek adaylı ön seçim "tek adam" eleştirisi aldı. `[İKTİDAR-BEYAN]` (Daily Sabah, 2025)
 
@@ -548,7 +548,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 ### AN63. Gözaltı sabahı evden video (19.03.2025)
 - **Durum:** Polis sabah evdeydi. `[SAHA]` (Yetkin Report, 19.03.2025)
 - **Ne yaptı:** ~07.12'de kısa video: "Büyük bir zorbalıkla karşı karşıyayız ama yılmayacağımı bilmenizi istiyorum." `[KENDİ-BEYAN]` (Karar; Yetkin Report, 19.03.2025)
-- **Nasıl:** Giyinirken, kravat düzelterek kayıt aktarılıyor. `[TEYİTSİZ]`
+- **Nasıl:** Giyinirken kayıt. `[SAHA]` (Yetkin Report, 19.03.2025).
 - **Sonuç:** Saraçhane'de gece buluşmaları başladı. `[SAHA]`
 - **Kalıp `[ÇIKARIM]`:** Erişim kapanmadan tek, sakin, net video; önceden hazır plan. `[KANIT: G]`
 - **Bedel/sınır:** Ev içi ve aile görüntüsü modele taşınmaz. `[İHTİYAT]`
@@ -570,8 +570,8 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Bedel/sınır:** Ülkeyi dışarıya şikâyet etme yaftasına açık. `[ÇIKARIM]`
 
 ### AN66. Sosyal medya hesapları engelleniyor (05.2025 - 08.2026)
-- **Durum:** Yaklaşık 10 milyon takipçili X hesabı 5651 8/A ile engellendi (08.05.2025); sonraki hesaplar da. `[SAHA]` İBB ulaşımında görüntü ve ses yasağı aktarıldı. `[TEYİTSİZ]`
-- **Ne yaptı:** Seslerinden korktukları anlamında yanıt verdi (serbest aktarım) `[TEYİTSİZ]`; Aday Ofisi yeni hesap açtı, 16.07.2026'da bir hesap daha engellendi. `[SAHA]`
+- **Durum:** Yaklaşık 10 milyon takipçili X hesabı 5651 8/A ile engellendi (08.05.2025); sonraki hesaplar da. `[SAHA]` Başsavcılık İBB araç ve istasyonlarında görüntü ve ses yasağı getirdi. `[SAHA]` (Serbestiyet, 05.2025)
+- **Ne yaptı:** Aday Ofisi yeni hesap açtı, 16.07.2026'da bir hesap daha engellendi. `[SAHA]`
 - **Nasıl:** Destekçiler profil fotoğrafı değiştirdi, maskeler takıldı; mitinglerde mektup ve yapay zekâ ses mesajı. `[SAHA]` (Cumhuriyet, 2025)
 - **Sonuç:** X 05.08.2026'da itiraz etti. `[SAHA]`
 - **Kalıp `[ÇIKARIM]`:** Tek kanala bağlanma; yedek hesap ve çevrim dışı taşıyıcı kur. Yapay ses açıkça etiketlenir. `[KANIT: O]`
@@ -597,7 +597,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 
 ### AN69. İlk İBB duruşması (09-10.03.2026)
 - **Durum:** Çok sanıklı ana dava açıldı. `[İDDİA]`
-- **Ne yaptı:** Hakim selamı kabul etmedi, salondan çıkarma uyarısı ve ara; yüksek sesli karşılık, salondan "ayıp" sesleri. `[TEYİTSİZ]` (AFP, 09.03.2026) 10'unda "Ben 3000 yılla yargılanıyorum Sayın Hâkim." `[KENDİ-BEYAN]` (10.03.2026) Aynı gün çevresindeki jandarmayı işaret etti, heyetin kendisinden korkmaması gerektiğini, onları korumaya geldiğini söyledi. `[SAHA]` (AçıkSilivri, 10.03.2026)
+- **Ne yaptı:** Hakim selam talebini reddetti, salondan çıkarma uyarısı yaptı ve salonun boşaltılmasını istedi. `[SAHA]` (Daily Sabah, 09.03.2026) 10'unda "Ben 3000 yılla yargılanıyorum Sayın Hâkim." `[KENDİ-BEYAN]` (10.03.2026) Aynı gün çevresindeki jandarmayı işaret etti, heyetin kendisinden korkmaması gerektiğini, onları korumaya geldiğini söyledi. `[SAHA]` (AçıkSilivri, 10.03.2026)
 - **Nasıl:** Rakamla ölçek gösterme; baskı görüntüsünü tersine çevirme (kuşatılan, kuşatanı korur). `[ÇIKARIM]`
 - **Sonuç:** Dava sürüyor: 21.12.2026 mütalaa, sonraki duruşma 04.01.2027. `[İDDİA]`
 - **Kalıp `[ÇIKARIM]`:** Salonda bir sayı, bir cümle; hakimle ses yarışı yapma. `[KANIT: O]`
@@ -640,7 +640,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]` (basın, gözlem), `[İKTİDAR-BEYAN]`, `[
 - **Durum:** İstanbul 25. Ağır Ceza'da casusluk davası; 23.12'de 4. celse. `[İDDİA]`
 - **Ne yaptı:** 21.12 videosunda tek talep tutukluluğun bitmesiydi (MİT yanıtları iddiası `[İDDİA]`). 22.12'de yaklaşık 110 sözcüklük çağrıda zaman ve yer verdi: "Laf yetiştirmeyi bırakalım, gelin yüzleşelim." `[KENDİ-BEYAN]` (22.12.2026)
 - **Nasıl:** Tek talep, kısa metin, somut randevu. `[ÇIKARIM]`
-- **Sonuç:** Duruşma 16.03.2027'ye kaldı (BirGün 26.03 yazıyor); Yanardağ ev hapsine alındı. `[İDDİA]` (BirGün, 12.2026)
+- **Sonuç:** Duruşma 16.03.2027'ye kaldı; Yanardağ ev hapsine alındı. `[İDDİA]` (BirGün, 12.2026)
 - **Kalıp `[ÇIKARIM]`:** Her videoya tek talep; meydan okuma tarihli ve ölçülebilir olsun. `[KANIT: O]`
 - **Bedel/sınır:** Karşı taraf kabul etmezse çağrı boşta kalır; kamu 16.12 söyleşisinde barış tavrını da duydu: "Biz bu iktidarı desteklemiyoruz diye barışı desteklemekten vazgeçmeyiz." (tek kaynak). `[KENDİ-BEYAN]` (Oksijen, 16.12.2026)
 

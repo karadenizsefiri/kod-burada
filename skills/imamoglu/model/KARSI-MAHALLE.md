@@ -44,10 +44,10 @@ Etiketler: `[KENDİ-BEYAN]` kendi ya da ekibinin anlatımı, `[SAHA]` basın akt
 - **Sınır:** Tabanın tamamı ikna olmadı. `[SAHA]` (Serbestiyet, 25.05.2024)
 
 ### KM07. Parti metni ile liderin dili ayrı tutulur
-- **Olgu:** Kurallar seçmene değil örgüte yazıldı; CHP'nin alışılmış muhalefet tarzı 31.03.2019'a kadar askıya alındı. `[DIŞ]` (Journal of Democracy, 2020) `[TEYİTSİZ]` (askı ayrıntısı)
+- **Olgu:** Kurallar seçmene değil örgüte yazıldı. `[DIŞ]` (Journal of Democracy, 2020)
 - **Olgu:** İmamoğlu 2019'da AKP seçmenine antipatisi olmadığını, herkese hizmet edeceğini anlattı; aynı kampanyada kayıtlı sert anları da var (KM16). `[DIŞ]` (Journal of Democracy, 2020) `[SAHA]` (Diken, 28.05.2019)
 - **Kalıp `[ÇIKARIM]`:** Gönüllüye kural yazılır, `[aday]` aynı kuralı kendine de uygular ve ihlalini açıkça sayar. Bir parti metni liderin karakter kanıtı diye sunulmaz.
-- **Sınır:** İktidara yakın çevreler dili algı stratejisi ve samimiyetsiz buldu `[İKTİDAR-BEYAN]` `[TEYİTSİZ]` (SETA); karşıt yönden Muharrem İnce çizgisine yakın olanlar fazla yumuşak buldu. `[TEYİTSİZ]`
+- **Sınır:** İktidara yakın çevreler dili algı stratejisi ve samimiyetsiz buldu. `[İKTİDAR-BEYAN]` (SETA, 27.05.2019).
 
 ## 3. Belgeli temaslar
 
@@ -61,7 +61,7 @@ Etiketler: `[KENDİ-BEYAN]` kendi ya da ekibinin anlatımı, `[SAHA]` basın akt
 
 ### KM09. Sultanbeyli: oy vermem diyen seçmen
 - **Durum:** 16.01.2019 pazarda yaşlı bir seçmen, börek ve kete yapacağını ama oy vermeyeceğini söyledi (söz seçmenindir). `[SAHA]` (Cumhuriyet, Diken)
-- **Ne yaptı:** Oy yerine dua istedi, oy vermese de sevdiğini söyledi, kazanırsa geleceğine söz verdi. `[SAHA]` `[TEYİTSİZ]` (Karar, 01.2019) 06.08.2019'da evine gitti ve bunu paylaştı. `[KENDİ-BEYAN]` (Diken)
+- **Ne yaptı:** 06.08.2019'da kampanyada karşılaştığı seçmenin evine gitti ve bunu paylaştı. `[KENDİ-BEYAN]` (Diken)
 - **Nasıl:** Reddi tartışmadı; sözü küçük, tarihi koşullu, tutulması görünürdü.
 - **Sonuç:** Aynı seçmen Mart 2024'te oyunu ona vereceğini açıkladı. `[SAHA]` (Cumhuriyet, 03.2024)
 - **Kalıp `[ÇIKARIM]`:** Reddi kabul et, küçük ve somut söz ver, tut, sonra ikinci kez git.
@@ -84,7 +84,7 @@ Etiketler: `[KENDİ-BEYAN]` kendi ya da ekibinin anlatımı, `[SAHA]` basın akt
 - **Bedeli ya da sınırı:** Yoksulluk sahneye dönüşebilir. Açık ve geri alınabilir izin olmadan ad, yüz, ev paylaşılmaz; çocuk gösterilmez.
 
 ### KM12. Dinî ortam: ritüele kendisi katılmak
-- **Durum:** Mart 2019, Christchurch saldırısı; Eyüpsultan. `[TEYİTSİZ]` Kampanyada cuma namazı ve iftar. `[DIŞ]` (Journal of Democracy, 2020)
+- **Durum:** Mart 2019, Christchurch saldırısı; Eyüpsultan. Kampanyada cuma namazı ve iftar. `[DIŞ]` (Journal of Democracy, 2020)
 - **Ne yaptı:** Kurbanlar için Yasin okudu; laik CHP çevrelerinden itiraz gelse de cuma ve iftarlara katıldı.
 - **Nasıl:** Dindarlığı anlatmadı, pratiğin içinde göründü.
 - **Sonuç:** KONDA'nın Haziran 2019 araştırmasında kendini sofu sayanların %20'si İmamoğlu dedi (n=3.498). `[DIŞ]` (bianet) Nedeni bu araştırma ayırmaz. İktidara yakın bir yazar okumayı olumlu buldu. `[İKTİDAR-BEYAN]` (Sabah, 19.03.2019)
@@ -95,7 +95,7 @@ Etiketler: `[KENDİ-BEYAN]` kendi ya da ekibinin anlatımı, `[SAHA]` basın akt
 - **Durum:** 31.08.2019 (kayyum atamaları sonrası) ve Mart 2025.
 - **Ne yaptı:** 2019'da CHP il örgütünü ve Tahir Elçi'nin mezarını ziyaret etti, görevden alınan eş başkanlar Mızraklı ve Ahmet Türk ile görüştü, 16 milyonun selamını iletip kayyumu kabul edilemez buldu. `[SAHA]` (bianet) 2025'te sorunun Meclis'te, şehit aileleri dahil tüm kesimlerle çözüleceğini, terörle hiçbir şeyin çözülmeyeceğini, Kürtler sorun var dedikçe sorunun var olduğunu söyledi; Demirtaş'a özgürlük istedi. `[SAHA]` (Yetkin Report, 16.03.2025)
 - **Nasıl:** Yer ziyareti, mezar, muhatabın kendi talebini kendi cümlesiyle söyleme.
-- **Sonuç:** 2025'te salon Newroz selamıyla alkışladı. `[SAHA]` Erdoğan 2019 muhataplarını terörle ilişkilendirdi. `[İKTİDAR-BEYAN]` `[İDDİA]` HDP'den Temelli ziyareti değerli buldu, anlık kalmaması gerektiğini söyledi. `[TEYİTSİZ]`
+- **Sonuç:** 2025'te salon Newroz selamıyla alkışladı. `[SAHA]` Erdoğan 2019 muhataplarını terörle ilişkilendirdi. `[İKTİDAR-BEYAN]` `[İDDİA]` HDP'den Temelli, İmamoğlu'nun kayyum tepkisini kıymetli buldu, anlık kalmaması gerektiğini söyledi. `[SAHA]` (Medyascope, 02.09.2019)
 - **Kalıp `[ÇIKARIM]`:** Kendi tabanında da söyleyeceğin cümleyi karşı ortamda söyle.
 - **Bedeli ya da sınırı:** Milliyetçi kesimde maliyet; Kürt tarafında süreklilik sorusu (KM18).
 
@@ -136,43 +136,43 @@ Etiketler: `[KENDİ-BEYAN]` kendi ya da ekibinin anlatımı, `[SAHA]` basın akt
 ### KM18. Kürt seçmen
 - **Olgu:** 2019'da kimlik tartışmasında eşit güvence istedi, azınlık sözüne karşı çıktı, Kürt meselesi tanımını doğru bulmadığını söyledi. `[KENDİ-BEYAN]` (Diken, 28.05.2019) 2025'te sorunun var olduğunu söyledi (KM13). İki ifade birlikte okunur.
 - **Olgu:** "Biz bu iktidarı desteklemiyoruz diye barışı desteklemekten vazgeçmeyiz." (tek kaynak) `[KENDİ-BEYAN]` (Gazete Oksijen, 16.12.2026)
-- **Olgu:** KONDA'da Kürtler içinde payı Haziran 2019'da yaklaşık yarıdan %62'ye çıktı. `[DIŞ]` (bianet) Mart 2024 anketinde kesin veririm 33,4, vermem 31,4. `[TEYİTSİZ]` (Rawest aktarımı)
+- **Olgu:** KONDA'da Kürtler içinde payı Haziran 2019'da yaklaşık yarıdan %62'ye çıktı. `[DIŞ]` (bianet)
 - **Araçsallaştırma riski:** Newroz fotoğrafı alıp talebi sonra anmamak.
 - **Söz verilmez `[ÇIKARIM]`:** Yetki dışı yasa, af, tahliye. Söylenecek: `[aday]` neyi savunduğunu ve neyin belediye ya da ilçe elinde olduğunu ayırır.
 
 ### KM19. Dindar ve muhafazakâr seçmen
 - **Olgu:** 2019'da suçlayıcı hukuk sözü yerine gündelik ahlak sözü (israf) kullanıldı `[SAHA]`; 31 Mart iptali sonrası kul hakkı dili öne çıktı. `[SAHA]`
 - **Kalıp `[ÇIKARIM]`:** Ortak ahlak sözcüğü (israf, hak, komşuluk) dinî otorite taklidi olmadan kullanılır.
-- **Risk `[İHTİYAT]`:** Taziyede Kur'an okuması oy avcılığı diye eleştirildi `[TEYİTSİZ]`; 2024'te seccade dağıtımı eleştirildi. `[İKTİDAR-BEYAN]` `[TEYİTSİZ]`
+- **Risk `[İHTİYAT]`:** Dini jest oy avcılığı diye okunabilir. `[ÇIKARIM]`
 - **Gidilmeyecek hâller `[ÇIKARIM]`:** Davetsiz cemaat mekânı, namaz saatinde propaganda, dinî hediyeyle temas, kameralı taziye. Samimiyet şartı: kampanya bitince de süren ilişki.
 
 ### KM20. Alevi yurttaşlar
-- **Olgu:** 2023-2024'te cemevinin ibadethane olduğunu savundu; İBB Meclisi'nde konuya ilişkin önergenin reddedildiği aktarıldı. `[TEYİTSİZ]` 2019'da Muharrem iftarında Hz. Ali ve adalet vurgusu yaptı. `[SAHA]`
+- **Olgu:** 2019'da Muharrem iftarında Hz. Ali ve adalet vurgusu yaptı. `[SAHA]`
 - **Olgu:** KONDA'da Alevi seçmende payı Haziran 2019'da %77'den %87'ye çıktı. `[DIŞ]`
 - **Kalıp `[ÇIKARIM]`:** Cemevine davetle gidilir; talep adıyla (ibadethane statüsü, gider desteği) konuşulur.
 - **Sınır:** Belediyenin yetkisi ile yasa isteyen başlık karıştırılmaz. Sünni mahallede başka, cemevinde başka söz söylenmez.
 
 ### KM21. Gayrimüslimler ve Roman yurttaşlar
-- **Olgu:** 2019'da Patrik ziyareti ve Noel turu, 20.12.2021'de İBB Noel buluşması ve hiçbir yurttaşa azınlık denmemeli vurgusu, İnanç Masası aktarılıyor. `[TEYİTSİZ]`
-- **Olgu:** 28.01.2019'da Sarıgöl'de Roman derneğine gitti; 2019 sempozyumunda tapu ve yerleşim sözü aktarıldı, teslimi bilinmiyor. `[TEYİTSİZ]`
+- **Olgu:** 2019'da Patrik'le görüşme ve Noel ziyaretleri, 20.12.2021'de İBB Noel buluşması ve hiçbir yurttaşa azınlık denmemeli vurgusu, İnanç Masası. `[SAHA]` (Hürriyet Daily News; Karar, 2019; Medyascope, 20.12.2021).
+- **Olgu (Roman yurttaşlar):** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** Küçük topluluğa yılda bir bayram ziyareti yetmez; tek somut iş ve düzenli muhatap gerekir.
 - **Bedeli ya da sınırı:** Tapu gibi yetki ve dava bağımlı söz verilmez; tutulmayan söz bu mahallede en uzun hatırlanandır `[ÇIKARIM]`.
 
 ### KM22. Milliyetçi seçmen
-- **Olgu:** Milliyetçi örgütlere ziyaret kaydı bulunamadı. 2025'te kent uzlaşısı terimini sahiplenmediği aktarılıyor. `[TEYİTSİZ]`
-- **Olgu:** 2019'da MHP seçmeninden geçişte sayılar çelişiyor: Journal of Democracy yarıdan fazla, KONDA payın %11'den %28'e çıktığı, Kalaycıoğlu anlamlı olmadığı yönünde. `[DIŞ]`
+- **Olgu:** Milliyetçi örgütlere ziyaret kaydı bulunamadı.
+- **Olgu:** 2019'da MHP seçmeninden geçişte kaynaklar uyuşmuyor: KONDA raporu aktarımında pay %11'den %28'e çıktı (Karar), beş akademisyenin saha anketi anlamlı geçiş bulmadı (Bianet). `[DIŞ]`
 - **Kalıp `[ÇIKARIM]`:** Ortak zemin hizmet, adalet, ekonomi; bayrak ve memleket dili gösteri olmadan.
-- **Sınır:** Kürt seçmene her açılım bu kanatta maliyet yaratır; iki kitleye ayrı dil çabuk fark edilir `[ÇIKARIM]`. Ümit Özdağ'ın İmamoğlu'na sert eleştirileri kayıtlı. `[SAHA]` `[TEYİTSİZ]` Göçmen ya da Kürt karşıtlığıyla oy aranmaz.
+- **Sınır:** Kürt seçmene her açılım bu kanatta maliyet yaratır; iki kitleye ayrı dil çabuk fark edilir `[ÇIKARIM]`. Göçmen ya da Kürt karşıtlığıyla oy aranmaz.
 
 ### KM23. Göçmen ve sığınmacı
-- **Olgu:** Nisan 2019'da Suriyelilerin dönmesi gerektiği görüşü aktarıldı `[TEYİTSİZ]`; 13.12.2024'te dönmek isteyenlere destekten söz etti. `[SAHA]`
+- **Olgu:** 13.12.2024'te dönmek isteyenlere destekten söz etti. `[SAHA]`
 - **Kalıp `[ÇIKARIM]`:** Mahalle şikâyeti (kira, okul, iş) sorun olarak dinlenir, kişi ya da millet suçlanmaz; yetki (merkezî idare) açıkça söylenir.
 - **Söz verilmez `[ÇIKARIM]`:** Sayı ve tarihli gönderme sözü, zorla geri gönderme ima eden dil, kimlik bazlı hizmet kesme.
 - **Sınır:** Tutarlı bir göç dili belgelenemedi; boşluk doldurulmaz.
 
 ### KM24. Yoksulluk: kimliğin önüne geçen ortak dert
 - **Olgu:** 2019'da asıl ayrımı yoksulluk ve adalette aradığını anlattı. `[KENDİ-BEYAN]` (TIME aktarımı) 2020'de engellenen bağış yolunun yanında yurttaşın yurttaşın faturasını ödediği askıda fatura kuruldu; İBB üç günde 83.191 ailenin faturasının ödendiğini açıkladı. `[KENDİ-BEYAN]` (BirGün, 05.2020)
-- **Olgu:** Süt dağıtımı ve öğrenci yardımını Sayıştay hukuka aykırı buldu. `[SAHA]` `[TEYİTSİZ]` (Medyascope, 19.12.2020)
+- **Olgu:** Süt dağıtımı ve öğrenci yardımını Sayıştay hukuka aykırı buldu. `[SAHA]` (Medyascope, 19.12.2020) Denetim bulgusudur, yargı kararı değil.
 - **Kalıp `[ÇIKARIM]`:** Karşı mahalleye kreş, lokanta, fatura gibi partiden bağımsız yararlanılan işle gidilir; yararlanmak için oy ya da üyelik sorulmaz.
 - **Bedeli ya da sınırı:** Araştırmalar iptal edilen seçim ve ekonomiyi de güçlü etken sayar (KM30); yardım tek başına açıklama değildir.
 
@@ -217,7 +217,7 @@ Etiketler: `[KENDİ-BEYAN]` kendi ya da ekibinin anlatımı, `[SAHA]` basın akt
 - **Sınır:** Seçmen tepkisi tutukluluktan ayrıştırılamıyor. KONDA Mart 2026'da (n=2.058) tutukluluğu hukuksuz bulan %57, suç işlediğine inanan %43 olarak aktarıldı. `[DIŞ]` `[İDDİA]` (ikincil aktarım) Bu rakam dil etkisini ölçmez.
 
 ### KM30. Kanıt sınırı: kazanmayı dile bağlama
-- **Olgu:** 2019 farkında ekonomi, hoşnutsuzluk ve muhalefet eşgüdümü `[DIŞ]` (Esen ve Gümüşçü, 2019), iptalin haksız bulunması `[TEYİTSİZ]` (Carnegie özeti) da öne sürülür. Ters popülizm kavramı önerildi (Demiralp ve Balta, 2021); İmamoğlu'nun popülist söylem de kullandığını yazanlar var (Way ve ark., 2026). `[DIŞ]`
+- **Olgu:** 2019 farkında ekonomi, hoşnutsuzluk ve muhalefet eşgüdümü `[DIŞ]` (Esen ve Gümüşçü, 2019) öne sürülür. Ters popülizm kavramı önerildi (Demiralp ve Balta, 2021); İmamoğlu'nun popülist söylem de kullandığını yazanlar var (Way ve ark., 2026). `[DIŞ]`
 - **Kalıp `[ÇIKARIM]`:** Modeli uygulayan sevgi dilinin kazandıracağını vaat etmez; dil gerekli olabilir, yeterli sayılmaz.
 - **Sınır:** İktidar saldırıları sevgi diliyle durmadı. `[DIŞ]` (Journal of Democracy, 2020)
 

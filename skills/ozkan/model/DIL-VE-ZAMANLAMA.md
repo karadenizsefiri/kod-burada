@@ -269,6 +269,6 @@ Seçim gecesi için dört hazır durum:
 - 2019 ve 2024 kampanyalarının iç takvim belgesi.
 - Saldırılara yanıt süreleri saat düzeyinde.
 - 2024'te film yayın tarihleri ve sırası.
-- 29.03.2024 Sultanbeyli gece mitingi yalnız arama özetinde görüldü `[TEYİTSİZ]`.
+- 29.03.2024 Sultanbeyli gece mitinginde yayın ve film sırası `[DIŞ]` kaynakta yok (miting haberi: https://medyascope.tv/2024/03/29/imamoglu-kurumla-secim-calismalarina-katilan-bakanlara-seslendi-arkamda-kabine-yok-16-milyon-istanbullu-var/).
 - 2023 ve 2025 süreçlerinde Özkan'ın fiilî rolü (`K05`).
 - 2009-2011 kampanyalarında aşama tarihleri.

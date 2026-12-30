@@ -39,14 +39,14 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 
 ### GD04. Ön seçim
 - 23.03.2025'te tek adaylı CHP ön seçimi yapıldı; üye olmayanlar için dayanışma sandığı açıldı. `[SAHA]` (Diken, 23.03.2025)
-- Parti açıklaması: 1.653.000 üye oyu, 13.211.000 dayanışma oyu, toplam 14.850.000. Sonraki anlatılarda 15 ve 15,5 milyon geçiyor. Bağımsız denetim yok. `[KENDİ-BEYAN]` `[TEYİTSİZ]` (NTV, 03.2025)
+- Parti açıklaması: 1.653.000 üye oyu, 13.211.000 dayanışma oyu, toplam 14.850.000. Sonraki anlatılarda 15 ve 15,5 milyon geçiyor. Bağımsız denetim yok. `[KENDİ-BEYAN]` (NTV, 03.2025)
 
 ### GD05. Adaylık durumu
 - Kendisinin ve partisinin beyanıyla adaydır. YSK'ye yapılmış resmî adaylık yok; seçim tarihi ilan edilmedi (olağan tarih 2028). `[SAHA]`
 - Anayasa 101 yükseköğrenim şartı arar; İÜ diplomasının iptali idari yargıda kesinleşti (GD09). `[SAHA]`
 - Özel: Brüksel VUB diploması (02.07.2026) nedeniyle adaylığa engel olmadığını savunuyor. `[KENDİ-BEYAN]` (Euronews, 30.11.2026)
-- Ankara Başsavcılığının bu diploma için soruşturma açtığı aktarıldı. `[İDDİA]` `[TEYİTSİZ]`
-- İktidar cephesinden Ömer Çelik'in diploma eleştirisi aktarıldı (03.12.2026). `[İKTİDAR-BEYAN]` `[TEYİTSİZ]` AKP'nin açık bir aday olamaz açıklaması bulunamadı.
+- Ankara Başsavcılığının bu diploma için soruşturma açtığı aktarıldı. `[İDDİA]`
+- AKP'nin açık bir aday olamaz açıklaması bulunamadı.
 
 ### GD06. Yedek aday tartışması
 - Özel 24.12.2026'da, yeni aday gerekirse o gün ortaklaşa karar verileceğini, kararın yalnız kendisinin ya da MYK'nın olmayacağını, İmamoğlu engellenirse mücadele edeceklerini söyledi. `[KENDİ-BEYAN]` (Habertürk, 24.12.2026)
@@ -54,7 +54,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 
 ### GD07. İBB yönetimi
 - 26.03.2025'te meclisin üçüncü turunda Nuri Aslan (CHP) 177-125 ile başkan vekili seçildi; uzaklaştırma sürüyor. `[SAHA]` (Bianet, 26.03.2025)
-- Aslan'ın CHP'de kalacağını söylediği aktarıldı (24.12.2026). `[KENDİ-BEYAN]` `[TEYİTSİZ]`
+- Aslan'ın CHP'de kalacağını söylediği aktarıldı (24.12.2026). `[KENDİ-BEYAN]`
 
 ## 2. Dosyalar
 
@@ -79,7 +79,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - Suçlama hakarettir. `[İDDİA]`
 
 ### GD12. Ordu valisi ve başsavcıya sözler
-- Ordu valisi Seddar Yavuz dosyası: ilk derece 17.03.2021; Yargıtay 4. Ceza Dairesi 7.080 TL adlî para cezasını oy çokluğuyla onadı (haber 12.12.2025). `[SAHA]` (Cumhuriyet, 12.12.2025) Kesinleştiği ifadesi yalnız özet aktarıma dayanıyor. `[TEYİTSİZ]`
+- Ordu valisi Seddar Yavuz dosyası: ilk derece 17.03.2021; Yargıtay 4. Ceza Dairesi 7.080 TL adlî para cezasını oy çokluğuyla onadı (haber 12.12.2025). `[SAHA]` (Cumhuriyet, 12.12.2025) Onamayla karar kesinleşti. `[SAHA]` (T24)
 - Akın Gürlek dosyası: İstanbul 14. Ağır Ceza, 16.07.2025; hakaretten 1 yıl 5 ay 15 gün, tehditten 2 ay 15 gün, hedef göstermeden beraat, bir karşı oy. İstinaf sonucu bulunamadı; eldeki bilgiyle **kesin değil**. Kesinleşirse TCK 53 yasağı gündeme gelir. `[SAHA]` (Habertürk, 16.07.2025)
 
 ### GD13. Bilirkişi davası
@@ -91,7 +91,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - Suçlamalar kesinleşmiş değildir. `[İDDİA]`
 
 ### GD15. Casusluk davası
-- İstanbul 25. Ağır Ceza. Dördüncü oturum 23.12.2026. Sonraki duruşma tarihi çelişkili: CNN Türk 16.03.2027, BirGün 26.03.2027. **Hüküm yok.** `[SAHA]`
+- İstanbul 25. Ağır Ceza. Dördüncü oturum 23.12.2026. Sonraki duruşma 16.03.2027 (CNN Türk). BirGün ve Bursa Hakimiyet 26.03.2027 yazıyor; resmî kayıt görülmedi. **Hüküm yok.** `[SAHA]`
 - Sanıklar İmamoğlu, Yanardağ, Özkan, Gün; TCK 328'den 15-20 yıl isteniyor. Yanardağ ev hapsiyle tahliye edildi, diğer üçü tutuklu. `[İDDİA]`
 
 ### GD16. AYM ve AİHM
@@ -106,16 +106,16 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 |---|---|---|
 | 04.01.2027 | Ana İBB davası | GD08 |
 | 29.01.2027 | Diploma ceza davası | GD10 |
-| 12.02.2027 | Büyükçekmece makam aracı dosyası (bilirkişi davasından ayrı) `[TEYİTSİZ]` | yok |
-| 16.03.2027 ya da 26.03.2027 | Casusluk | GD15 |
+| 12.02.2027 | Büyükçekmece makam aracı dosyası (bilirkişi davasından ayrı) (soL) | yok |
+| 16.03.2027 | Casusluk | GD15 |
 | 14.04.2027 | Bilirkişi | GD13 |
-| 28.05.2027 | Kişisel veri dosyası, İstanbul 38. Asliye Ceza `[TEYİTSİZ]` (NTV) | yok |
+| 28.05.2027 | Kişisel veri dosyası, İstanbul 36. Asliye Ceza (Medyascope, 25.12.2026; NTV 38 yazıyor) | yok |
 
 | Doğrulanamayan | Durum |
 |---|---|
 | 30.12 imza teslimi ya da imhası | CHP, imzalar 30.12'ye kadar alınmazsa imha edileceğini açıkladı; YENİ Parti yöneticileri almayacaklarını söyledi. Teslim ya da imha haberi yok `[TEYİTSİZ]` |
 | İmza sayısı | YENİ Parti 25,1 milyon; CHP depoda yaklaşık 2,5 milyon; başka aktarımlar 4,8 milyon ya da toplam 4.286.000 `[İDDİA]` |
-| Şadi Yazıcı'ya hakaret kararı (11.09.2026, 2 yıl 1 ay) | Kesin değil `[İDDİA]` `[TEYİTSİZ]` |
+| Şadi Yazıcı'ya hakaret kararı (11.09.2026, 2 yıl 1 ay) | Kesin değil; istinaf başvurusu yapıldı, karar yok `[İDDİA]` |
 | Gürlek istinafı, kurultay istinafı | Sonuç ya da başvuru durumu bulunamadı `[TEYİTSİZ]` |
 | Dosya listesinin tamlığı | Tabloda olmayan dosyalar bulunabilir `[İHTİYAT]` |
 

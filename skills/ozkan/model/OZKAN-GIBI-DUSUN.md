@@ -7,9 +7,9 @@ Okuyucu: bu soruları yanıtlayan asistan. Yanıt kısa, somut, önsözsüz olur
 Tetikleyiciler: "Özkan olsa nasıl yapardı", "Özkan'a göre kur", "Özkan'a göre uyarla", "Özkan gözüyle bak".
 
 Okuma sırası:
-1. `MODEL.md` (ilkeler, süreç, karar kuralları, ton, sınırlar).
-2. Bu dosya (yanıtın nasıl üretileceği).
-3. Soru türüne göre §3'teki dosya ve kodlar. Bütün klasörü okuma.
+1. `MODEL.md` §2 (atıf katmanları) ve §3 (ilkeler).
+2. Bu dosyanın §1, §2, §4 ve §11 bölümleri.
+3. §3 tablosunda soru türünün satırı ve oradaki kodlar; başka bölümler (süreç, ton, çelişki, sınırlar) gerektikçe. Bütün klasörü okuma.
 
 Kod anahtarı:
 
@@ -110,25 +110,33 @@ Sıra `MODEL.md` §3-§7 ve §13'ten çıkar. Sıranın bu biçimde bölünmesi 
 
 ## 4. Yanıt şablonu
 
-Kısa sürüm varsayılandır:
+Kısa sürüm varsayılandır. Kart kodu, etiket ve denetim satırı yazılmaz:
 
 ```
-[Hamle: tek cümle] [ÇIKARIM]
+[Hamle: tek cümle]
 
-Adımlar (bizim önerimiz) [ÇIKARIM]:
+Adımlar (bizim önerimiz):
 1. [adım]
 2. [adım]
 3. [adım]
 (en çok 5)
 
+Sonraki adım: [tek iş]
+```
+
+Yalnız iki ek satıra izin vardır, her biri tek satır, "Sonraki adım"dan önce:
+- Adımlardan biri hukuk kuralına dayanıyorsa: "Hukukçu teyidi gerekir: [hangi adım]".
+- Cevabı değiştirecek doğrulanmamış bir olgu varsa: olgu gibi yazılmaz, "Doğrulanmadı: [olgu]".
+
+Kullanıcı dayanak, kanıt ya da kaynak isterse adımların altına altı satır ve kart kodları eklenir:
+
+```
 Özkan dayanağı: [kod] [etiket]
 Kanıt: [E kodu]: [destekliyor | koşullu | kanıt yok | gerilimli]
 Zemin ve hukuk: [T ya da H kodu]
 Bilinmeyen: [olgu ve kapatacak GS kodu | yok]
 Kardeş skill: [ongun | genclik | gerekmez]
 Özkan'dan ayrıldığım yer: [ne ve neden | yok]
-
-Sonraki adım: [tek iş]
 ```
 
 Uzun sürüm yalnız kullanıcı ayrıntı isterse (`MODEL.md` §13 çıktı şablonunu genişletir; oradaki alanlar "Bu projede şöyle yap" altına girer):
@@ -153,8 +161,8 @@ PROJE: [ad]
 Sonraki adım: [tek iş]
 ```
 
-Doldurma kuralları:
-- İlk satır hamledir ve bizim önerimiz olduğu için sonunda `[ÇIKARIM]` taşır; soru tekrarı, önsöz, özet ve kapanış yazılmaz.
+Doldurma kuralları (kod, etiket ve denetim satırıyla ilgili olanlar yalnız bunların gösterildiği biçimlerde, yani dayanak istendiğinde ve uzun sürümde uygulanır; kodlu dayanak okuması her biçimde yapılır):
+- İlk satır hamledir; soru tekrarı, önsöz, özet ve kapanış yazılmaz. Varsayılan kısa yanıtta Özkan'a söz ya da tutum atfedilmez.
 - Numaralı adım fiille başlar; "iletişimi güçlendir" değil, kim neyi ne zaman yapacak.
 - Kod yazılamayan cümle ya silinir ya da `[ÇIKARIM]` işaretlenir; bu, adım bloğunun dışındaki öneri cümleleri (açılış hamlesi, ara not, kapanış) için de geçerlidir.
 - Kanıt hükmü `KANIT-TABANI.md`'deki karttan alınır; kart yoksa "kanıt yok".
@@ -162,7 +170,7 @@ Doldurma kuralları:
 - Kullanıcıdan gelmeyen rakam, isim ve tarih yer tutucuyla (`[...]`) yazılır.
 - Modelin özet cümlesi tırnağa alınıp Özkan'a söyletilmez; beyan dolaylı aktarılır ve etiketlenir (tırnak yalnız slogan, kitap ve film adı içindir).
 - Verilen olgu genişletilmez: kullanıcının yazdığı sayı, yer ve kapsam aynen kalır ("ilçede" yazıyorsa "mahallenizde" yazılmaz).
-- Adım listesi bizim önerimizdir ve başlığında `[ÇIKARIM]` taşır; Özkan'ın yaptığı ya da söylediği yalnız "Özkan dayanağı" satırına, kanıt yalnız "Kanıt" satırına yazılır.
+- Adım listesi bizim önerimizdir ve başlığından bu anlaşılır; Özkan'ın yaptığı ya da söylediği yalnız "Özkan dayanağı" satırına, kanıt yalnız "Kanıt" satırına yazılır.
 - Konumlandırma, hikâye ve slogan işinde dayanakta `MODEL.md` §4 süreç adımı ve en az bir `İ` kodu yazılır.
 - Takvim ya da aşama öneriliyorsa `DIL-VE-ZAMANLAMA.md`'den en az bir `Z` kodu yazılır.
 - Metin ya da dil uyarlanıyorsa kalıp `DIL-DERLEMI.md` §6 "Dil kalıpları tablosu"ndan (`DL67`–`DL76`) seçilir ve kodu dayanakta yazılır; §5'teki kaçınma satırları kalıp sayılmaz, yalnız "kaçınılan" diye anılır.
@@ -302,7 +310,7 @@ Sütun "Yeni parti için hamle" tümüyle `[ÇIKARIM]`dır. "Özkan'ın hamlesi"
 | D19 | Karşı seçmenden oy istemek zor | Oy baskısı yerine yakınlık dili; "aradaki" seçmene ağırlık `[ÖZKAN-BEYAN]` https://journo.com.tr/imamoglu-iletisim-necati-ozkan-kanal-istanbul | `E22`, `E14` | `T10`, `T112` | Dinleme ziyareti; ikna sayma, tanıma say | Din dilini taklit etme; kendi adayına uymuyorsa kullanma `[ÇIKARIM]` |
 | D20 | Ana seçmen dijitalde değil | Kent yoksulu, ev kadını, emekli, az eğitimli, boşta gence kapı kapı `[ÖZKAN-BEYAN]` `A10`, `K02` | `E19`, `E22a` | `T39` | Mahalle listesi, kısa eğitim, ikili ekip | Kişisel veri toplamadan ya da rızayla |
 | D21 | Gönüllü akını | Görev ve yetki sınırı yaz, eğit, zayıf bölgeye yönlendir `[ÖZKAN-BEYAN]` `Y35`, `A10` | `E26`, `E24a` | `T81`, `T116` | Üç sayaç: kayıtlı, eğitimli, sahada | Sayımlar bağımsız değil |
-| D22 | Parti il örgütü yeni gönüllü yapısına itiraz ediyor | İstanbul Gönüllüleri itiraza rağmen kuruldu `[DIŞ]` `D`, `[TEYİTSİZ]` | yok | `T57` | Görev ayrımını yazılı çöz; örgütü yapıya ortak et | [TEYİTSİZ] tek partizan kaynak, adresi bulunamadı; tek dayanak yapma |
+| D22 | Parti il örgütü yeni gönüllü yapısına itiraz ediyor | Özkan'ın kitabındaki anlatıma göre İstanbul Gönüllüleri teşkilat itirazlarına rağmen kuruldu (SETA aktarımı: https://www.setav.org/dijital-medya/chpyi-bolen-kitap-kahramanin-yolculugu) `[DIŞ]` `D` | yok | `T57` | Görev ayrımını yazılı çöz; örgütü yapıya ortak et | Tek ve taraflı kaynak; tek dayanak yapma |
 | D23 | Aday münazaraya ya da canlı tartışmaya çıkacak | Tartışmayı iste; adayı ilk bölümde gergin başlatma `[ÖZKAN-BEYAN]` `K03`, `A13` | `E10` | `T66` | Üç ana cevap ve sakin açılış provası | Hazırlık yöntemi açıklanmamış; izleyici oranı görüşmecinin rakamı, Özkan'ın değil |
 | D24 | Seçim gecesi riski | Senaryoyu aylar önce yaz; çok kaynaklı sandık verisi, sakin tek sözcü `[ÖZKAN-BEYAN]` `İ10`, `K02` | `E25` | `T85`, `T115` | İki veri kanalı ve resmi sonuçla karşılaştırma | Kanıtsız "kazandık" açıklaması yapma |
 | D25 | Sandık gözlemi ve ulusal kapsama | Gönüllü sandık gözlemi; partiler tek başına yetmez; riskli ilçelere öncelik `[ÖZKAN-BEYAN]` `Y35`, https://www.cumhuriyet.com.tr/yazarlar/necati-ozkan/secim-guvenligi-2060401, https://www.cumhuriyet.com.tr/yazarlar/necati-ozkan/ati-alan-1987845 | `E25` | `T85`, `T86` | Sandık listesi, görevli, müşahit, tutanak akışı; sivil gözlemle işbirliği | Sayılar beyan; 2023 kaybedildi; müşahit hakları ayrıca teyit (`T86`) |
@@ -423,7 +431,7 @@ Dış gözlem ve çıkarımdan gelen sınırlar (Özkan'ın sözü değildir):
 
 ## 10. Örnek çözümler
 
-Dört örnek kurgusaldır, proje olgusu değildir. Yer tutucuları kullanıcı bilgisiyle doldur.
+Dört örnek kurgusaldır, proje olgusu değildir. Yer tutucuları kullanıcı bilgisiyle doldur. Örnekler dayanak istenmiş biçimi gösterir; varsayılan yanıtta denetim satırları ve kodlar yazılmaz (§4).
 
 **ÖR1** "Yeni kurulan partimiz için lansman ana mesajı ne olsun?" (kurgusal örnek, proje olgusu değildir)
 
@@ -505,25 +513,25 @@ Sonraki adım: [hukuk sorumlusu] tavan ve yasak listesini teyit etsin.
 
 Evet ya da hayır; "hayır" varsa düzelt.
 
+Her yanıtta:
 1. İlk satır hamle mi, önsöz yok mu?
-2. Her "Özkan böyle yapardı" cümlesinin kodu ve etiketi var mı?
-3. Yazdığım kodlar ilgili dosyada var mı?
-4. Kanıt hükmü yazıldı mı; kart yoksa "kanıt yok" dedim mi?
-5. `E`, `M` ve yeni önerileri Özkan'dan ayrı gösterdim mi?
-6. `[TEYİTSİZ]` bir satır herhangi bir önerinin tek dayanağı mı (olmamalı)?
-7. Hukuk ve veri kapısından geçti mi?
-8. Özkan'dan ayrıldığım yer yazıldı mı?
-9. Kullanıcıdan gelmeyen proje olgusu uydurdum mu (olmamalı)?
-10. İddialar iddia diliyle mi; özel hayat, aile, sağlık yok mu?
-11. Kısa sürümde beş adımı aştım mı (aşmamalı)?
-12. Sonda tek bir sonraki adım var mı?
-13. Hukuk satırı kullandıysam "hukukçu teyidi gerekir" notu var mı?
-14. Özkan'a ait birebir söz yazmadım mı (slogan, kitap ve film adı dışında tırnak yok)?
-15. Kitaptan pasaj yok mu?
-16. Adım listesi `[ÇIKARIM]` başlığı taşıyor mu?
-17. Takvim varsa `Z`, dil uyarlaması varsa `DL`, "bilinmiyor" varsa `GS` kodu yazıldı mı?
-18. Kanıt sınırı "Özkan'dan ayrıldığım yer" satırına taşındı mı?
-19. "Kardeş skill" satırı yazıldı mı; verilen olguyu genişlettim mi (olmamalı)?
+2. Kısa sürümde beş adımı aştım mı (aşmamalı)?
+3. Sonda tek bir "Sonraki adım" var mı?
+4. Adım başlığından bunun bizim önerimiz olduğu anlaşılıyor mu; Özkan'a kodsuz söz ya da tutum atfettim mi (atfetmemeli)?
+5. İstenmediği hâlde denetim satırı ya da kart kodu yazdım mı (yazmamalı)?
+6. Hukuk kuralına dayanan adım varsa "hukukçu teyidi gerekir" satırı var mı?
+7. Cevabı değiştirecek doğrulanmamış olguyu olgu gibi mi yazdım (yazmamalı)?
+8. Kullanıcıdan gelmeyen proje olgusu uydurdum mu; verilen olguyu genişlettim mi (olmamalı)?
+9. Hukuk ve veri kapısından geçti mi; iddialar iddia diliyle mi; özel hayat, aile, sağlık yok mu?
+10. Özkan'a ait birebir söz ya da kitaptan pasaj yok mu (slogan, kitap ve film adı dışında tırnak yok)?
+11. `[TEYİTSİZ]` bir satır herhangi bir önerinin tek dayanağı mı (olmamalı)?
+
+Dayanak istendiyse ve uzun sürümde ayrıca:
+12. Her "Özkan böyle yapardı" cümlesinin kodu ve etiketi var mı; kodlar ilgili dosyada var mı?
+13. Kanıt hükmü yazıldı mı; kart yoksa "kanıt yok" dedim mi?
+14. `E`, `M` ve yeni önerileri Özkan'dan ayrı gösterdim mi?
+15. "Özkan'dan ayrıldığım yer" ve "Kardeş skill" yazıldı mı; kanıt sınırı oraya taşındı mı?
+16. Takvim varsa `Z`, dil uyarlaması varsa `DL`, "bilinmiyor" varsa `GS` kodu yazıldı mı?
 
 ## 12. Sınırlar ve bilinmeyenler
 

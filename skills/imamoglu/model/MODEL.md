@@ -1,4 +1,4 @@
-# Ekrem İmamoğlu lider dili modeli v.1.1: ana dosya
+# Ekrem İmamoğlu lider dili modeli v.1.2: ana dosya
 
 Amaç: Kamuya açık söz ve davranış kayıtlarından çıkan lider iletişimi kalıplarını, bedelleriyle birlikte bir adayın sorabileceği hale getirmek.
 
@@ -87,7 +87,7 @@ Alışkanlık düzeyinde dil bulgusu yalnız 31 konuşmalık çalışmaya dayan�
 
 **L05. Önce yer, sonra söz**
 - **Ne:** Açılış mekâna ve oradaki insana göre kurulur.
-- **Örnek:** 2025 ön seçim turunda her ilde yerel bir açılış yaptı: İzmir tarihi, Antalya'da Ramazan, Trabzon'da memleket `[SAHA]` (AN61). 26.09.2019 depreminde önce AKOM'a geçtiği aktarılıyor `[TEYİTSİZ]` (KB01). Resmî ortamda ceket, sahada sıvanmış kol ayrımı bir yorumdur (SH17).
+- **Örnek:** 2025 ön seçim turunda her ilde yerel bir açılış yaptı: İzmir tarihi, Antalya'da Ramazan, Trabzon'da memleket `[SAHA]` (AN61). 26.09.2019 depreminde yoldan dönüp merkeze gittiğini anlattı `[KENDİ-BEYAN]` (KB01). Resmî ortamda ceket, sahada sıvanmış kol ayrımı bir yorumdur (SH17).
 - **Kanıt:** `[KANIT: O]` AN61, SH17, SD45.
 - **Bedeli ve sınırı:** Uydurma yakınlık bir soruda çöker (SH34). Yer yanlışsa sözün hükmü kalmaz (HE02, HE03).
 - **Adaya uyarlarken:** `[ÇIKARIM]` İlk cümle yerin adı ve oradaki iş; rakip sonra.
@@ -95,9 +95,9 @@ Alışkanlık düzeyinde dil bulgusu yalnız 31 konuşmalık çalışmaya dayan�
 
 **L06. Beden jesti bir kez, gerçek anda**
 - **Ne:** Dönüm anında tek görünür hareket, anlamı işe başlamak.
-- **Örnek:** 06.05.2019 iptal akşamında, kapanışa yakın kravatını çıkarıp gömlek kollarını sıvadı `[SAHA]` (Cumhuriyet, 13.05.2019; SH18, AN22, KB22); ceketin de çıkarıldığı `[TEYİTSİZ]`. 31.03.2024 zafer konuşmasında ceketini çıkardığı aktarıldı (AN55).
+- **Örnek:** 06.05.2019 iptal akşamında, kapanışa yakın kravatını çıkarıp gömlek kollarını sıvadı `[SAHA]` (Cumhuriyet, 13.05.2019; SH18, AN22, KB22). 31.03.2024 zafer konuşmasında ceketini çıkardığı aktarıldı (AN55).
 - **Kanıt:** `[KANIT: O]` tek güçlü olay; etkisi ayrıştırılmadı.
-- **Bedeli ve sınırı:** Planlanmış görünürse numaraya döner; sonradan jestin tek başına yetip yetmeyeceği soruldu `[TEYİTSİZ]` (SH18).
+- **Bedeli ve sınırı:** Planlanmış görünürse numaraya döner (SH18).
 - **Adaya uyarlarken:** `[ÇIKARIM]` Jest prova edilmez; sözle aynı yöne baksın.
 - **Soru:** Bu hareket olmasa cümleniz eksilir mi?
 
@@ -135,7 +135,7 @@ Alışkanlık düzeyinde dil bulgusu yalnız 31 konuşmalık çalışmaya dayan�
 
 **L11. Krizde erken, yerinde, ölçülü**
 - **Ne:** İlk saatte yer ve dört parçalı cümle; sabit aralıkla güncelleme.
-- **Örnek:** 26.09.2019 depreminde koordinasyon merkezi ve canlı yayın `[TEYİTSİZ]` (KB01). Karşı örnekler: 17.08.2019 selinde tatildeydi (KB05), 2020 Elazığ depremi sonrası kayak yaptı (KB06), 24.01.2022 kar gecesi lokantadaydı (KB09) `[SAHA]`.
+- **Örnek:** 26.09.2019 depreminde merkeze dönüş `[KENDİ-BEYAN]` (KB01). Karşı örnekler: 17.08.2019 selinde tatildeydi (KB05), 2020 Elazığ depremi sonrası kayak yaptı (KB06), 24.01.2022 kar gecesi lokantadaydı (KB09) `[SAHA]`.
 - **Kanıt:** `[KANIT: G]` karşı örnekler ve sonraki eleştiri (HE02, HE03, HE04); olumlu kalıp `[KANIT: O]` (KB02, KB03).
 - **Bedeli ve sınırı:** Sayı ve rapor yokluğu telafi etmez. Yetkisiz aday merkezdeymiş gibi görünmez (KB01).
 - **Adaya uyarlarken:** `[ÇIKARIM]` Uyarı varsa program iptal; uzaktaysan ilk cümlede dönüş saati.

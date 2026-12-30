@@ -289,7 +289,7 @@
 - **Kaynak:** Chong ve Druckman 2007, APSR 101(4):637-655 https://econpapers.repec.org/RePEc:cup:apsrev:v:101:y:2007:i:04:p:637-655_07 ; Amsalem ve Zoizner 2022, BJPolS 52(1), 138 deney https://econpapers.repec.org/RePEc:cup:bjposi:v:52:y:2022:i:1:p:221-237_12 ; Feinberg ve Willer 2015 https://www.gsb.stanford.edu/faculty-research/publications/gulf-bridge-when-do-moral-arguments-facilitate-political-influence ; Kalla, Levine, Broockman JoP saha (52 gezgin, 1.034 seçmen) https://isps.yale.edu/research/publications/isps21-27
 - **Etki büyüklüğü:** meta: tutum/duygu orta, davranış ihmal edilebilir.
 - **Sınır koşulu:** ilk duyulan olumsuz çerçeve yapışkan olabilir `[İHTİYAT]` https://pscresearch.faculty.ucdavis.edu/wp-content/uploads/sites/112/2021/01/Ledgerwood-2017.pdf ; "rakibin çerçevesini olumsuzlama" tavsiyesi (Lakoff) uygulayıcı anlatısı, deney yok `[İHTİYAT]` https://www.salon.com/2004/10/02/lakoff/ ; https://reason.com/?p=33976
-- **Türkiye'ye aktarım:** Türkiye'de çerçeve deneyi notlarda yok.
+- **Türkiye'ye aktarım:** Türkiye'de çerçeve deneyi bulunamadı.
 - **Doğrulama:** İHTİYAT.
 - **Kanıt gücü:** `[KANIT: G]`
 - **Özkan modeline etkisi:** destekler → `İ2`, `İ4`, `İ5`; sınırlar → davranışa etki az.

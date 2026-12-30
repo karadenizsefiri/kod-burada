@@ -235,7 +235,7 @@ Bu bölümde Özkan'la bağ çoğunlukla benzerliktir.
   3. Zayıflatılmış örneği ve karşı kanıtı ver.
   4. Beklenen saldırıdan 1-2 hafta önce yayımla.
   5. Tekrarla, gönüllüyle yay.
-- **Özkan bağı:** `[BAĞ: YOK]` Özkan'ın bu yöntemi adlandırdığı ya da uyguladığı notlarda yok. https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00122/full | Karşılık: `A12`, `A15` (ek).
+- **Özkan bağı:** `[BAĞ: YOK]` Özkan'ın bu yöntemi adlandırdığı ya da uyguladığına dair belge bulunamadı. https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00122/full | Karşılık: `A12`, `A15` (ek).
 - **Kanıt:** `E08`. https://doi.org/10.1080/03637751003758193 (etki yaklaşık 2 haftada zayıflıyor); https://scilit.com/publications/9ea05f33b34236d97e81c41e672bb04f ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11897321/ ; https://www.cam.ac.uk/stories/inoculateexperiment
 - **Türkiye'ye aktarım ve sınır:** Montajlı video ve sahte hesap beklenir (bkz. `M18`). Uyarı yeni bir iddia üretmemeli.
 - **Yeni kurulan parti için kullanım:**
@@ -336,7 +336,7 @@ Bu bölümde Özkan'la bağ çoğunlukla benzerliktir.
 
 ## Bölüm C: 2024-2026 yenilikleri
 
-Özkan'ın bu yenilikleri kullandığına dair belge notlarda yok. Bu bölümün tamamı yeni ektir.
+Özkan'ın bu yenilikleri kullandığına dair belge bulunamadı. Bu bölümün tamamı yeni ektir.
 
 ### `M17` Yapay zekâ sohbet botuyla ikna ve seçmen iletişimi
 
@@ -672,7 +672,7 @@ Bağlam (güncel): 21 Mayıs 2026 mutlak butlan kararı; 24 Temmuz 2026 Özel Ye
 
 ## Bilinmeyenler ve bulunamayanlar
 
-- Lakoff, Westen, Séguéla (Özkan açısından), Morris, Axelrod, Blair 1997 atfı: bulunamadı. Séguéla'nın 1991 ANAP rolü `[TEYİTSİZ]`: https://dergipark.org.tr/tr/pub/erciyesiletisim/article/421474
+- Lakoff, Westen, Séguéla (Özkan açısından), Morris, Axelrod, Blair 1997 atfı: bulunamadı. Séguéla'nın 1991 ANAP kampanyasında danışmanlık yaptığı basında aktarılır `[DIŞ]` `O`: https://www.sozcu.com.tr/reklamlari-izlediniz-wp7821968 ; Özkan'la bağı kurulmadı.
 - CHP Parti Okulu dersi: belgelenemedi.
 - Yurt dışı işlerinde aday, parti, yıl, sonuç yok. Arnavutluk, Azerbaycan, Ukrayna, Kosova, Makedonya için iz yok.
 - Dialogue International ölçek iddiası ("25 ülke, 27 ofis"): doğrulanamadı, kullanma.

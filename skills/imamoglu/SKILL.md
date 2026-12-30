@@ -3,7 +3,7 @@ name: imamoglu
 description: Ekrem İmamoğlu lider dili modeli. "İmamoğlu modeline göre kur/uyarla", "İmamoğlu olsa nasıl dururdu/konuşurdu", "lider dili" denince ya da aday nasıl dursun ve konuşsun, aday konuşması, kürsü ve miting duruşu, sokak teması, karşı mahalle, canlı yayında ya da münazarada yaftaya ve saldırıya aday yanıtı, seçim gecesi konuşması istenince ÖNCE bunu çalıştır. Basın açıklaması, tekzip ve sözcülük için ongun; kampanya stratejisi, slogan ve reklam için ozkan; partisiz sivil hareket için sirbistan.
 ---
 
-# İmamoğlu lider dili v.1.1: giriş kapısı
+# İmamoğlu lider dili v.1.2: giriş kapısı
 
 Kök: bu skill klasörü; dosya yolları ona göredir.
 

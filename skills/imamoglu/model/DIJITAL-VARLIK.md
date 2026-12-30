@@ -13,7 +13,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 ## 1. Liderin kendi sesi: 2019
 
 ### DV01. Video, tek slogan, olumlu ton
-- **Olgu:** 9 Mayıs - 22 Haziran 2019'da rakibinden az tweet attı (355'e 541) `[DIŞ]` (Çelik, Erciyes İletişim, 2020). Facebook ve Twitter etkileşiminde öndeydi, kampanyası olumluydu `[TEYİTSİZ]` (Dilekli ve ark., 2021).
+- **Olgu:** 9 Mayıs - 22 Haziran 2019'da rakibinden az tweet attı (355'e 541) `[DIŞ]` (Çelik, Erciyes İletişim, 2020).
 - **Kalıp `[ÇIKARIM]`:** Üstünlük hacimden değil video, tek slogan ve olumlu tondan okunuyor. `[KANIT: Z]`
 - **Sınır:** Etkileşim oy değildir; bu üçünün seçim sonucuna etkisi ayrıştırılmadı `[ÇIKARIM]`.
 
@@ -23,7 +23,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Sınır:** 2024'te X'te hiç etiket kullanmadı `[DIŞ]` (Canbek ve Özekmekçi, 2024). Etiket hareket kurulurken araçtır, sabit kural değildir `[ÇIKARIM]`.
 
 ### DV03. Sloganı sahadan almak
-- **Olgu:** Otobüsün ardından koşan Berkay Gezgin'in sözü kampanyanın sloganı oldu `[TEYİTSİZ]` (BirGün, 2019).
+- **Olgu:** Otobüsün ardından koşan Berkay Gezgin'in sözü kampanyanın sloganı oldu `[SAHA]` (BirGün, Sözcü, 2019).
 - **Kalıp `[ÇIKARIM]`:** Sahada duyulan cümleyi al, sahibini görünür kıl, yıllarca tekrar et.
 - **Sınır:** Sipariş edilemez. `[İHTİYAT]` Söyleyen çocuksa ad ve görüntü için veli izni ve koruma gerekir `[ÇIKARIM]`.
 
@@ -60,7 +60,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Sınır:** Takvim mesajı tek başına haber üretmeyebilir; 2025-2026 günlük paylaşım sayısı ölçülmedi.
 
 ### DV10. Gençlere görev veren sesleniş
-- **Olgu:** 2025-2026'da gençlere art arda doğrudan seslendi: mektup, video ve yazılı mesaj `[TEYİTSİZ]` (Medyascope, 01.04.2025 - 03.06.2026).
+- **Olgu:** 2025'te gençlere art arda doğrudan seslendi: mektup ve yazılı mesaj. `[SAHA]` (Cumhuriyet; Halk TV; Medyascope, 2025).
 - **Kalıp `[ÇIKARIM]`:** Genç seçmen diye değil, birlikte iş yapılan özne diye anılır; mesajda görev vardır.
 - **Sınır:** Seslenişlerin erişimi ve karşılığı ölçülmedi.
 
@@ -75,12 +75,12 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 | Fotoğraf | Sonuç anı | tek kare | DV15 |
 
 ### DV11. Sabah videosu
-- **Olgu:** 19.03.2025 sabahı, polis evdeyken, giyinirken kısa video kaydetti; yayın saati 07.00 ile 07.20 arasında farklı aktarılıyor `[SAHA]` `[TEYİTSİZ]` (Yetkin Report, 12punto, Onedio, 19.03.2025). 17 milyon X görüntülenmesi haberleştirildi, sayım yöntemi belirsiz `[TEYİTSİZ]` (Onedio, 19.03.2025).
+- **Olgu:** 19.03.2025 sabahı, gözaltı operasyonu sürerken, giyinirken kısa video kaydetti. `[SAHA]` (Yetkin Report, 19.03.2025).
 - **Kalıp `[ÇIKARIM]`:** Olduğun yerde, stüdyo beklemeden, birinci tekil; ne oluyor, ne yapacağım, kime güveniyorum. Örnek: `[aday]`: Şu an yaşanan şu; buradayım; bundan sonra şunu yapacağım.
 - **Sınır:** Videonun tam süresi ve metni doğrulanamadı. Rutin günde kullanılan kriz dili etkisini yitirir `[ÇIKARIM]`. Kriz tonu için KRIZ-VE-BASKI.md.
 
 ### DV12. Canlı yayın ve saatli görünme
-- **Olgu:** 31 Mart 2019 gecesi saat başı canlı açıklama, sabaha kadar 11 basın açıklaması `[TEYİTSİZ]` (Medyascope, 01.04.2019).
+- **Olgu:** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** Belirsizlikte bir sonraki açıklamanın saati söylenir ve tutulur.
 - **Sınır:** Ev, araç ya da geziden düzenli canlı yayın alışkanlığına dair veri yok. Söyleyecek yeni bilgi yoksa bunu açıkça söyle `[ÇIKARIM]`.
 
@@ -90,12 +90,12 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Sınır:** Aynı çalışma iki adayı da yenilikçi bulmadı `[DIŞ]`. `[İHTİYAT]` Yakın çekimde yurttaş ve çocuk izni `[ÇIKARIM]`.
 
 ### DV14. Mektup
-- **Olgu:** Cezaevinden mitinglerde okunan mektup, tutuklu gençlere mektup ve yazılı mesaj kanal oldu `[SAHA]` `[TEYİTSİZ]` (bianet; Medyascope, 07.05.2025). 22.12.2026 metni yaklaşık 110 kelime, 09.06.2026 Eurocities mektubu yaklaşık 450 kelimeydi `[KENDİ-BEYAN]` (Cumhuriyet, 22.12.2026; Eurocities, 09.06.2026).
+- **Olgu:** 22.12.2026 metni yaklaşık 110 kelime, 09.06.2026 Eurocities mektubu yaklaşık 450 kelimeydi `[KENDİ-BEYAN]` (Cumhuriyet, 22.12.2026; Eurocities, 09.06.2026).
 - **Kalıp `[ÇIKARIM]`:** Meydan mesajı kısa paragraf, kurumsal mektup uzun; ikisinde de tek ana talep.
-- **Sınır:** Mitingde okuyanın sesi liderin etkisini taşımayabilir; bazı okumalarda kişi mi yapay ses mi olduğu kaynaklarda ayrışıyor `[TEYİTSİZ]`.
+- **Sınır:** Mitingde okuyanın sesi liderin etkisini taşımayabilir `[ÇIKARIM]`.
 
 ### DV15. Tek güçlü fotoğraf
-- **Olgu:** 23.06.2019 Beylikdüzü konuşmasından bir fotoğraf 222 bin beğeni aldı `[TEYİTSİZ]` (Medyascope, 24.06.2019).
+- **Olgu:** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** Sonuç anında uzun metin yerine tek kare.
 - **Sınır:** An yoksa kare de yoktur; kalabalık görüntüsü montajlanmaz ya da yapay üretilmez.
 
@@ -107,29 +107,29 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 ## 4. Genç kitle ve mizah
 
 ### DV17. Gencin platformuna aynı gün
-- **Olgu:** 19.03.2025 sabahı TikTok'ta da video yayımlandı `[TEYİTSİZ]` (Onedio, 19.03.2025).
+- **Olgu:** 19.03.2025 sabahı TikTok hesabından da video paylaşıldı. `[SAHA]` (Onedio, 19.03.2025).
 - **Kalıp `[ÇIKARIM]`:** Kriz mesajı yalnız siyaset platformuna gitmez.
 - **Sınır:** Hesap kriz günü açılırsa takipçisi yoktur; önceden yaşatılır `[ÇIKARIM]`.
 
 ### DV18. Twitch: soruyu onlara bırakmak
 - **Olgu:** İlk yayın 19 Mayıs 2021'de, Zor Sor formatıyla, yaklaşık 24 içerik üreticisi davetli `[SAHA]` (Webtekno, 18.05.2021).
 - **Kalıp `[ÇIKARIM]`:** Simgesel gün, gencin mekânı, soruyu konuk seçer.
-- **Sınır:** Sürekli ritme dönüştüğüne dair kanıt yok, izleyici sayısı bilinmiyor `[TEYİTSİZ]`.
+- **Sınır:** Sürekli ritme dönüştüğüne dair kanıt yok, izleyici sayısı bilinmiyor.
 
 ### DV19. Gencin izlediği kişiye gitmek
-- **Olgu:** 2021'de bir içerik üreticisinin 8 Mart sorularını yanıtladı; 2025'te cezaevinden bir yayıncıya mektup yazdı `[TEYİTSİZ]` (Webtekno, 2021; Sözcü, 2025).
+- **Olgu:** 2021'de 8 Mart öncesi bir içerik üreticisinin derlediği soruları yanıtladı; 2025'te tutukluyken bir yayıncıya mektup yazdı. `[SAHA]` (Webtekno, 07.03.2021; Sözcü, 12.09.2025).
 - **Kalıp `[ÇIKARIM]`:** Kendi kanalına çağırmak yerine hazır izleyicinin yanına git.
 - **Sınır:** Sunucunun itibarı ve tartışmaları da sana yazılır. `[İHTİYAT]` Ücretli iş birliği açıkça belirtilir `[ÇIKARIM]`.
 
 ### DV20. Akıma icraatla katılmak
-- **Olgu:** Şubat 2025'te bir gençlik akımına yerel metro yatırımını anan yanıtla katıldı; on binlerce beğeni aldığı haberleştirildi `[TEYİTSİZ]` (Halk TV, 02.2025).
+- **Olgu:** TikTok'taki “erkekler ne ister” akımına Sefaköy–Beylikdüzü–TÜYAP metrosu cevabıyla katıldı. `[SAHA]` (T24; Halk TV).
 - **Kalıp `[ÇIKARIM]`:** Akım giriş kapısı, iş cümlesi içerik.
 - **Sınır:** Geç ya da zorlama katılım ters teper; ciddi olay gününde akıma girilmez `[ÇIKARIM]`.
 
 ### DV21. Mizahı üretme, onayla
-- **Olgu:** 2019 pankart mizahı ve Mart 2025'te Pikachu kostümlü göstericiden doğan mim gençlerden çıktı `[SAHA]` `[TEYİTSİZ]` (Diken, 2019; The News Minute, 2025). İmamoğlu ekibinin planlı sahiplendiğine dair kanıt yok.
+- **Olgu:** İmamoğlu ekibinin planlı sahiplendiğine dair kanıt yok.
 - **Kalıp `[ÇIKARIM]`:** Üreteni küçük bir dokunuşla onayla: yeniden paylaşım, teşekkür.
-- **Sınır:** Protestonun eğlenceleştiği eleştirisi var `[TEYİTSİZ]` (TB Mag, 2025). Aşağılayan ya da kimliğe dokunan mizah paylaşılmaz `[ÇIKARIM]`.
+- **Sınır:** Aşağılayan ya da kimliğe dokunan mizah paylaşılmaz `[ÇIKARIM]`.
 
 ## 5. Erişim engeli ve yokluk
 
@@ -149,12 +149,12 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Sınır:** Takipçi birikimi yeniden kurulur. `[İHTİYAT]` Yedek hesap açıkça kime ait olduğunu söyler; mahkeme kararı ve platform kuralı için hukukçuya danışılır.
 
 ### DV25. Sıra 3: destekçi ağı
-- **Olgu:** Kullanıcılar profil fotoğraflarını İmamoğlu yaptı, bazıları yapay zekâ avatarı kullandı; X bazı hesapları spam ya da taklit sayarak askıya aldı `[SAHA]` `[TEYİTSİZ]` (Medyascope, 08.05.2025; Turkish Minute, 09.05.2025).
+- **Olgu:** Kullanıcılar profil fotoğraflarını İmamoğlu yaptı; X bazı hesapları taklit gerekçesiyle askıya aldı; yapay zekâ ile üretilmiş İmamoğlu görselleri paylaşıldı. `[SAHA]` (bianet, 05.2025; Turkish Minute, 09.05.2025).
 - **Kalıp `[ÇIKARIM]`:** Herkesin yapabileceği tek, sayılabilir, taklide benzemeyen eylem.
-- **Sınır:** Destekçi risk alır: Mart 2025'te paylaşım gözaltıları yaşandı `[SAHA]` `[TEYİTSİZ]` (Al Jazeera, 20.03.2025). `[İHTİYAT]` Kimseden lider adıyla hesap açması istenmez.
+- **Sınır:** Destekçi risk alır: Mart 2025'te paylaşım gözaltıları yaşandı `[SAHA]` (Medyascope, 20-21.03.2025). `[İHTİYAT]` Kimseden lider adıyla hesap açması istenmez.
 
 ### DV26. Sıra 4: vekil, müttefik, İngilizce hesap
-- **Olgu:** İngilizce hesap erişilebilir kaldı `[TEYİTSİZ]`. 21.08.2025'te CHP milletvekillerine ofis paylaşımlarını çoğaltmaları için mektup yazdı `[TEYİTSİZ]` (Medyascope). Mansur Yavaş'ın hesabını İmamoğlu'na açacağını duyurduğu aktarıldı `[TEYİTSİZ]` (bianet, 05.2025).
+- **Olgu:** 21.08.2025'te CHP milletvekillerine Aday Ofisi paylaşımlarını çoğaltmaları için mektup gönderdi; 08.05.2025'te Mansur Yavaş X'teki seçim hesabını İmamoğlu'nun kullanımına verdi. `[SAHA]` (Medyascope, 21.08.2025; Diken, 08.05.2025).
 - **Kalıp `[ÇIKARIM]`:** Dağıtım tek hesaba değil adı belli insanlara bağlanır.
 - **Sınır:** Siyasi ayrışmada ağ bölünür; liste güncel tutulur.
 
@@ -164,7 +164,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Sınır:** Onay süreci kamuya açık değil. Vekil, liderin söylemediğini onun adına söylemez.
 
 ### DV28. Görsel yasağı ve sembol
-- **Olgu:** Mayıs 2025'te savcılığın İBB araç ve istasyonlarında görüntü ve ses yasağı getirdiği bildirildi; resmî metin görülmedi `[TEYİTSİZ]` (bianet, 05.2025). Gençler İmamoğlu maskesi taktı `[SAHA]` `[TEYİTSİZ]` (Cumhuriyet, 2025).
+- **Olgu:** Mayıs 2025'te Başsavcılık İBB araç ve istasyonlarında görüntü ve ses yasağı getirdi. `[SAHA]` (Serbestiyet, 05.2025)
 - **Kalıp `[ÇIKARIM]`:** Sembol, herkesin yasal yoldan üretebileceği kadar basit olur.
 - **Sınır:** Yüze bağlı sembol kişiselleşmeyi büyütür. `[İHTİYAT]` Yasağın kapsamı hukukçuya sorulur.
 
@@ -181,7 +181,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Sınır:** Yaygınlaşan sahtede susmak kabul gibi okunabilir; eşik önceden belirlenir.
 
 ### DV31. Sahte kanıtlama sırası
-- **Olgu:** Duruşmada jandarma alkışı gösteren yapay zekâ videosunu jandarma yalanladı; doğrulama kuruluşları inceledi `[TEYİTSİZ]` (Turkish Post; Doğrula).
+- **Olgu:** Duruşmada jandarma alkışı gösteren video için Jandarma Genel Komutanlığı görüntünün gerçeği yansıtmadığını, yapay zekâ ile üretildiğini açıkladı. `[DIŞ]` (Habertürk)
 - **Kalıp `[ÇIKARIM]`:** 1) Kaydet. 2) Paylaşma. 3) Özgün kaydı ya da ilgili kurumu bul. 4) Platforma bildir. 5) Hukukçuya ilet.
 - **Sınır:** Lehine olan sahte de aynı sırayla reddedilir. `[İHTİYAT]` Üreten hakkında kanıtsız suçlama ve ifşa yok.
 
@@ -207,7 +207,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 ### DV34. Canlandırılmış sahne
 - **Olgu:** 07.09.2026'da Aday Ofisi, duruşma kürsüsünde konuşuyormuş gibi gösteren yapay zekâ videosu paylaştı; haber yapay zekâ olduğunu belirtti, videoda etiket olup olmadığı görülemedi `[SAHA]` (Karar, 07.09.2026).
 - **Kalıp `[ÇIKARIM]`:** Yaşanmamış sahne, yaşanmış sanılabilir; etiket karenin içinde ve baştan sona durur.
-- **Sınır:** `[İHTİYAT]` Aynı teknikle sahteleri dolaşıyor; bu model gerçek kayıt sanılacak sahne üretmeyi önermez. Duruşma ses ve görüntüsünün paylaşımına soruşturma haberi var `[İDDİA]` `[TEYİTSİZ]` (soL).
+- **Sınır:** `[İHTİYAT]` Aynı teknikle sahteleri dolaşıyor; bu model gerçek kayıt sanılacak sahne üretmeyi önermez. Duruşma ses ve görüntüsünün paylaşımına soruşturma açıldı `[SAHA]` (Medyascope, 17.06.2025; soL).
 
 ## 8. Zayıflıklar
 

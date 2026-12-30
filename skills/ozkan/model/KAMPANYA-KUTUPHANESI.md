@@ -23,7 +23,7 @@ Durum tarihi: 25 Aralık 2026.
 
 Güven: Y (birden çok bağımsız ya da birincil kaynak), O (tek sağlam kaynak), D (tek zayıf ya da taraflı kaynak, arama özeti).
 
-Kaynak gösterimi: satır sonundaki `#3`, o kartın "Kaynaklar" alanındaki 3 numaralı adrestir. `N04` gibi kodlar araştırma notlarıdır.
+Kaynak gösterimi: satır sonundaki `#3`, o kartın "Kaynaklar" alanındaki 3 numaralı adrestir.
 
 Bağımsızlık uyarısı: MediaCat ve Kapital Medya, Özkan için tam bağımsız kaynak sayılmaz (ortaklık Özkan'ın kendi beyanıdır).
 
@@ -66,7 +66,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 | Yerel seçim | K01, K02, K03, K04, K06 |
 | Genel seçim ve cumhurbaşkanlığı | K05, K06 (2011 eleştirisi), K07 |
 | Ön seçim | K05 |
-| Referandum | Kart yok. 2017 "Hayır" kampanyasında rolü için kanıt bulunamadı (N06). |
+| Referandum | Kart yok. 2017 "Hayır" kampanyasında rolü için kanıt bulunamadı. |
 | KKTC ve yurt dışı | K08, K09 |
 | Sivil toplum | K10 |
 | Kurum ve marka | K11 |
@@ -91,27 +91,26 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Müşteri / aday:** Ekrem İmamoğlu (CHP).
 - **Özkan'ın sıfatı:**
   - Kampanyayı dışarıdan hizmet olarak yürüttüğünü söylüyor [ÖZKAN-BEYAN, O; teyit: yok] #1.
-  - İmamoğlu ile 2013'te tanıştıklarını söylüyor; bağımsız tanık bulunamadı [ÖZKAN-BEYAN, D; teyit: yok] N12: https://www.birgun.net/makale/imamoglu-nun-kampanya-direktoru-ve-siyasi-danismani-ozkan-haksizligi-anlatacagiz-ama-kenti-unutmayacagiz-256566 ; https://bianet.org/bianet/siyaset/209975-imamoglu-kitabini-2014-te-yazan-kilic-bugunlerin-gelecegini-biliyorduk.
+  - İmamoğlu ile 2013'te tanıştıklarını söylüyor; bağımsız tanık bulunamadı [ÖZKAN-BEYAN, D; teyit: yok] https://www.birgun.net/makale/imamoglu-nun-kampanya-direktoru-ve-siyasi-danismani-ozkan-haksizligi-anlatacagiz-ama-kenti-unutmayacagiz-256566 ; https://bianet.org/bianet/siyaset/209975-imamoglu-kitabini-2014-te-yazan-kilic-bugunlerin-gelecegini-biliyorduk.
 - **Başlangıç durumu:**
   - İlçe AKP'nin elindeydi; hedef ilçeyi almaktı [DIŞ, O] #2.
-  - İmamoğlu 15 Temmuz 2013'te ilçe başkanlığından ayrıldı [DIŞ, D] N04: adres notlarda yok.
+  - İmamoğlu 15 Temmuz 2013'te ilçe başkanlığından ayrıldı [DIŞ, O]: https://medyascope.tv/2023/06/23/ekrem-imamoglunun-15-yillik-siyaset-yolculugu-hedef-artik-chp-genel-baskanligi-mi/
   - Tanınırlık ve anket: bulunamadı (aranan: 2013-2014 ilçe anketi, anket şirketi adı).
 - **Hedef:** İlçeyi CHP'ye ilk kez kazandırmak [DIŞ, O] #2.
 - **Araştırma ve veri:** Bulunamadı (aranan: araştırma şirketi, yöntem, örneklem). Partide ilçe komisyonları kurulduğu aktarılıyor [DIŞ, D] #4.
 - **Strateji:**
-  - Somut projeler anlatmak, rakibe saldırmamak [DIŞ, O] N04: https://serbestiyet.com/yazarlar/mamoglunu-basariya-ne-tasidi-5085/.
+  - Somut projeler anlatmak, rakibe saldırmamak [DIŞ, O] https://serbestiyet.com/yazarlar/mamoglunu-basariya-ne-tasidi-5085/.
   - Ulusal gerilim yerine ilçe: bunu doğrudan söyleyen kaynak bulunamadı; somut proje vurgusundan çıkar [ÇIKARIM, D].
-- **Hedef kitle bölümlemesi:** Yazılı bir segmentasyon bulunamadı. Ev ziyaretleri, düğün, cenaze, dernek ve mahalle dayanışma evleri üzerinden mahalle mahalle temas aktarılıyor [DIŞ, D] N04: https://serbestiyet.com/yazarlar/mamoglunu-basariya-ne-tasidi-5085/.
+- **Hedef kitle bölümlemesi:** Yazılı bir segmentasyon bulunamadı. Ev ziyaretleri, düğün, cenaze, dernek ve mahalle dayanışma evleri üzerinden mahalle mahalle temas aktarılıyor [DIŞ, D] https://serbestiyet.com/yazarlar/mamoglunu-basariya-ne-tasidi-5085/.
 - **Ana mesaj ve mesaj hiyerarşisi:**
   - Ana mesaj: "İmamoğlu varsa çözüm var" (çözüm kişiye bağlanıyor) [DIŞ, Y] #2 #3.
-  - İkinci mesaj: İmamoğlu çalışacak, Beylikdüzü değerine kavuşacak [DIŞ, D] N04: adres notlarda yok.
 - **Sloganlar:**
   - "İmamoğlu varsa çözüm var". Ne zaman: 2014 yerel seçim. Mecra: kampanya geneli, afiş dahil; mecra dökümü bulunamadı. Nasıl doğdu: bulunamadı. Kimin kararı: kampanya (Özkan kalıbı sonradan sürdürdüğünü söylüyor) [ÖZKAN-BEYAN, O; teyit: slogan için var] #2 #5 #6.
-  - "Çare var" biçimi kullanılmamalı: doğrulanmadı (N12).
+  - "Çare var" biçimi kullanılmamalı: doğrulanmadı.
 - **Reklam filmleri ve diğer yaratıcı işler:** Bulunamadı (aranan: film adı, yayın tarihi, künye).
 - **Görsel kimlik:** Üçgen biçimli bir görsel; 2019'da kalbe dönüştüğü Özkan'ın söyleşisinde aktarılıyor [ÖZKAN-BEYAN, D; teyit: yok] #7. Renk ve yazı karakteri: bulunamadı.
 - **Mecra planı:** Bulunamadı (aranan: mecra dağılımı, açık hava adedi).
-- **Saha:** Ev ziyaretleri, toplumsal törenler, dernekler, mahalle dayanışma evleri [DIŞ, D] N04: https://serbestiyet.com/yazarlar/mamoglunu-basariya-ne-tasidi-5085/.
+- **Saha:** Ev ziyaretleri, toplumsal törenler, dernekler, mahalle dayanışma evleri [DIŞ, D] https://serbestiyet.com/yazarlar/mamoglunu-basariya-ne-tasidi-5085/.
 - **Dijital:** Bulunamadı.
 - **Bütçe ve kaynak:** Bütçe ve ajans ücreti bulunamadı. Özkan, Beylikdüzü Belediyesi'nden ihale almadığını söylüyor [ÖZKAN-BEYAN, O; teyit: yok] #1.
 - **Sonuç:** İmamoğlu %50,83; Yusuf Uzun (AKP) %39,65; MHP %4,66. Seçmen 172.949, oy 155.741, katılım %90,1 [DIŞ, Y] #8 #9.
@@ -139,7 +138,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   6. https://necatiozkan.blogspot.com/2019/05/imamoglu-nasl-kazand.html (17.05.2019)
   7. https://www.medyafaresi.com/haber/imamogluna-iki-kez-zafer-kazandiran-isim-necati-ozkan-konustu/912523
   8. https://msecim.haberturk.com/secim/secim2014/yerel-secim/ilce/beylikduzu-949
-  9. #2 ile aynı (Euronews). Notlar: N02, N04, N12.
+  9. #2 ile aynı (Euronews).
 - **Kartın genel güveni:** O. Sonuç sağlam (Y); süreç ayrıntısı zayıf (D), araştırma, bütçe ve film bilgisi yok.
 
 ---
@@ -154,8 +153,8 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   - Savunmasında: dışarıdan kampanya danışmanı, İBB çalışanı değil; faturalar CHP Genel Merkezi ve İstanbul il örgütüne. Sözleşmenin kendisi görülmedi [ÖZKAN-BEYAN, O; teyit: yok] #3 #4.
 - **Başlangıç durumu:**
   - Adaylık Aralık 2018'de açıklandı [DIŞ, Y] #5.
-  - CHP ve İYİ ittifakı; HDP aday çıkarmadı ve destek verdi. Ana rakip Binali Yıldırım [DIŞ, D] N04: adres notlarda yok.
-  - Ocak 2019 anketleri (İmamoğlu / Yıldırım): Avrasya 42/44; ORC 39,7/43,6 (5.950 yüz yüze); Gezici 40,6/45,2 [DIŞ, D] N04: https://artigercek.com/guncel/avrasya-anketi-binali-yildirim-yuzde-44-ekrem-imamoglu-yuzde-42-82763h ; https://www.ensonhaber.com/yerel-yonetimler/orcnin-istanbul-anketi ; https://www.karar.com/guncel-haberler/istanbul-secim-anketinde-binali-yildirim-mi-ekrem-imamoglu-mu-onde-2019-istanbul-anket-sonuclari-1138739.
+  - CHP ve İYİ ittifakı; HDP aday çıkarmadı ve destek verdi. Ana rakip Binali Yıldırım [DIŞ, O]: https://en.wikipedia.org/wiki/March_2019_Istanbul_mayoral_election
+  - Ocak 2019 anketleri (İmamoğlu / Yıldırım): Avrasya 42/44; ORC 39,7/43,6 (5.950 yüz yüze); Gezici 40,6/45,2 [DIŞ, D] https://artigercek.com/guncel/avrasya-anketi-binali-yildirim-yuzde-44-ekrem-imamoglu-yuzde-42-82763h ; https://www.ensonhaber.com/yerel-yonetimler/orcnin-istanbul-anketi ; https://www.karar.com/guncel-haberler/istanbul-secim-anketinde-binali-yildirim-mi-ekrem-imamoglu-mu-onde-2019-istanbul-anket-sonuclari-1138739.
   - Tanınırlık: Özkan'a göre %14,4, üç ay sonra %94, sonda %96. Anket şirketi ve tarih vermiyor [ÖZKAN-BEYAN, D; teyit: yok] #6. Euronews, adaylıktan yaklaşık bir yıl önce %14-16 aktarıyor (şirket adı yok) [DIŞ, D] #7. Başka bir şirket yöneticisinin ~%16'dan ~%90'a ifadesi yön olarak uyumlu [DIŞ, D] #8.
 - **Hedef:** İstanbul'u kazanmak; kararsızları ve karşı mahalleleri açmak [ÖZKAN-BEYAN, O; teyit: yok] #9.
 - **Araştırma ve veri:**
@@ -202,22 +201,22 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Saha:**
   - Günde 5-6 miting (son dönem), pazar ve esnaf konuşmaları [ÖZKAN-BEYAN, O; teyit: yok] #6 #9.
   - İstanbul Gönüllüleri: parti dışı ağ; il örgütünün itirazına rağmen kurulduğu yazılıyor [DIŞ: SETA, hükümete yakın, O] #20.
-  - Gönüllü sayısı: Özkan 31 Mart öncesi yaklaşık 20 bin diyor [ÖZKAN-BEYAN, D] #21. 31 Mart'ta sahadaki toplam (parti ve gönüllü) Kaftancıoğlu'na göre yaklaşık 200 bindi [ADAY-PARTİ, O] N12; bağımsız sayım değil.
+  - Gönüllü sayısı: Özkan 31 Mart öncesi yaklaşık 20 bin diyor [ÖZKAN-BEYAN, D] #21. 31 Mart'ta sahadaki toplam (parti ve gönüllü) Kaftancıoğlu'na göre yaklaşık 200 bindi [ADAY-PARTİ, O] https://www.sozcu.com.tr/2019/gundem/23-haziran-gecesi-akpye-kaybetmeyi-ogretecegiz-4842747/; bağımsız sayım değil.
   - CHP İl Başkanı Canan Kaftancıoğlu'na göre Mayıs 2019'da İstanbul Gönüllüleri 150 bin kişiydi ve 23 Haziran hedefi 250 binin üzeriydi; bağımsız bir sayım bulunamadı [ADAY-PARTİ, O] #22.
-  - Sandık: yaklaşık 31 bin sandık, her sandığa avukat, ıslak imzalı tutanak [DIŞ, D] N04: https://www.sozcu.com.tr/2019/gundem/23-haziran-gecesi-akpye-kaybetmeyi-ogretecegiz-4842747/.
+  - Sandık: yaklaşık 31 bin sandık, her sandığa avukat, ıslak imzalı tutanak [DIŞ, D] https://www.sozcu.com.tr/2019/gundem/23-haziran-gecesi-akpye-kaybetmeyi-ogretecegiz-4842747/.
 - **Dijital:**
   - Blogda ekip yapısında dijital ayrı birim [ÖZKAN-BEYAN, O] #6. Özkan 2025'te dijital kampanyanın kendi görevi olmadığını söylüyor (savunma bağlamı) [ÖZKAN-BEYAN, O] #23.
   - Akademik bulgu: İmamoğlu YouTube'da daha etkileşimli ve canlı yayın ağırlıklı [DIŞ, O] #24.
   - Seçim gecesi: Özkan, kampanya sistemine bağlı iki sandık veri kanalı, CHP iç ağı ve YSK verisinden söz ediyor. CHP yöneticisi okul bazlı parti sistemini anlatıyor. Sistemi yalnız kampanyaya atfetme [ÖZKAN-BEYAN, O; teyit: kısmen] #6 #25.
 - **Bütçe ve kaynak:**
-  - Toplam bütçe ve mecra harcaması bulunamadı. Kitapta maliyet bilgisi olmadığı aktarılıyor [DIŞ, D] N02: https://kriterdergi.com/kitaplik/bir-kampanyanin-kitabi.
-  - Ajans ücreti: doğrulanmadı. 710 bin TL'lik sözleşme [İDDİA: Takvim, D] #26; Öykü'nün CHP'ye 832.500 TL'lik dava açtığı [İDDİA: VeryansınTV, D] N02.
+  - Toplam bütçe ve mecra harcaması bulunamadı. Kitapta maliyet bilgisi olmadığı aktarılıyor [DIŞ, D] https://kriterdergi.com/kitaplik/bir-kampanyanin-kitabi.
+  - Ajans ücreti: doğrulanmadı. 710 bin TL'lik sözleşme [İDDİA: Takvim, D] #26.
 - **Sonuç:** İmamoğlu 4.169.765 (%48,77), Yıldırım 4.156.036 (%48,61), fark 13.729. Mazbata 17 Nisan; YSK 6 Mayıs'ta 7-4 oyla iptal [DIŞ, O] #27.
 - **Ödüller:**
   - 2019 İstanbul kampanyaları için 2020 Reed: 5 ödül, kurum listesinde "Oyku Dialogue International" [DIŞ, Y] #28.
   - 2020 Pollie: 5 (1 altın, 2 gümüş, 2 bronz), kurum listesi görülmedi [AJANS-İŞ, O] #29. "Bisiklet", "İstanbul Senin", "Futbol" filmleri Pollie ile anılıyor; ilk ikisi Reed ile de [AJANS-İŞ, D] #29 #30.
-  - İlişkili olduğu öne sürülen kurumlar: Polaris, Felis. Polaris'i EAPC ile Kapital Media London düzenliyor; EAPC profili ödülü Özkan'ın yarattığını yazıyor (N11). Bu ilişkiyle birlikte kişisel sitede 2019 için 14 Polaris, 5 Felis (2 Felis ve 3 Felis Başarı); teyit yok [ÖZKAN-BEYAN, D] #31.
-  - MediaCat'in "29 ödül" rakamı hatalı: kalemleri 28 ediyor [DIŞ, Y] N11, https://mediacat.com/imamoglu-secim-kampanyasina-5-odul-daha/
+  - İlişkili olduğu öne sürülen kurumlar: Polaris, Felis. Polaris'i EAPC ile Kapital Media London düzenliyor; EAPC profili ödülü Özkan'ın yarattığını yazıyor. Bu ilişkiyle birlikte kişisel sitede 2019 için 14 Polaris, 5 Felis (2 Felis ve 3 Felis Başarı); teyit yok [ÖZKAN-BEYAN, D] #31.
+  - MediaCat'in "29 ödül" rakamı hatalı: kalemleri 28 ediyor [DIŞ, Y] https://mediacat.com/imamoglu-secim-kampanyasina-5-odul-daha/
 - **Eleştiri ve geri tepen noktalar:**
   - Kaftancıoğlu (Kasım 2019): kitap kampanyacıları öne çıkarıyor, veriler yanlış ve eksik [ADAY-PARTİ, Y] #32. Eleştiri kitaba yöneliktir.
   - Aile filmine parti içinden "fazla elit" itirazı [ÖZKAN-BEYAN, O; teyit: yok] #33; toplumsal cinsiyet rolü eleştirisi [DIŞ, O] #34.
@@ -275,7 +274,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   33. https://anlatilaninotesi.com.tr/20191106/imamoglu-kitabini-yazan-necati-ozkan-canan-kaftancioglunu-severim-bir-yanlislik-varsa-ne-oldugunu-1040570906.html
   34. https://www.gazeteduvar.com.tr/kadin/2019/03/26/neden-cayi-dilek-imamoglu-dolduruyor
   35. https://www.hurriyet.com.tr/yazarlar/nedim-sener/kampanyanin-sonu-42058717
-  Notlar: N02, N04, N07, N09, N11, N12.
+
 - **Kartın genel güveni:** O. Sonuç ve Reed sağlam (Y); strateji ve saha anlatısı ağırlıkla Özkan'ın (D-O); bütçe ve anket şirketi yok.
 
 ---
@@ -287,19 +286,19 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Özkan'ın sıfatı:** K02 ile aynı: kampanya direktörü ve stratejist [AJANS-İŞ, O] #1; dışarıdan danışman [ÖZKAN-BEYAN, O; teyit: yok] #2.
 - **Başlangıç durumu:**
   - 31 Mart kazanılmış, mazbata alınmış, seçim 6 Mayıs'ta iptal edilmiş [DIŞ, O] #3.
-  - 31 Mart'ta sandığa gitmeyen yaklaşık 1,7 milyon seçmen [DIŞ, D] N04: https://en.wikipedia.org/wiki/June_2019_Istanbul_mayoral_election ; https://tr.wikipedia.org/wiki/2019_%C4%B0stanbul_ara_yerel_se%C3%A7imi.
-  - Rakip Binali Yıldırım; HDP'nin gayriresmî desteği; Öcalan'ın 20 Haziran tarafsızlık çağrısı [DIŞ, D] N04: https://en.wikipedia.org/wiki/June_2019_Istanbul_mayoral_election ; https://tr.wikipedia.org/wiki/2019_%C4%B0stanbul_ara_yerel_se%C3%A7imi.
+  - 31 Mart'ta sandığa gitmeyen yaklaşık 1,7 milyon seçmen [DIŞ, D] https://en.wikipedia.org/wiki/June_2019_Istanbul_mayoral_election ; https://tr.wikipedia.org/wiki/2019_%C4%B0stanbul_ara_yerel_se%C3%A7imi.
+  - Rakip Binali Yıldırım; HDP'nin gayriresmî desteği; Öcalan'ın 20 Haziran tarafsızlık çağrısı [DIŞ, D] https://en.wikipedia.org/wiki/June_2019_Istanbul_mayoral_election ; https://tr.wikipedia.org/wiki/2019_%C4%B0stanbul_ara_yerel_se%C3%A7imi.
 - **Hedef:** Farkı büyütmek; sandığa gitmeyenleri ve haksızlık duygusuyla hareket edenleri taşımak [ÇIKARIM, O].
 - **Araştırma ve veri:**
   - Konda (15-16 Haziran, 157 mahalle, 3.498 kişi): 54/45; 18-32 yaş 58/30; üniversiteli 64/23; lise altı 39/49; ev kadınları 35/51; Kürtler 62/27. Bu bağımsız bir yayındır, kampanyanın kendi araştırması değildir [DIŞ, O] #4.
-  - Özkan: farklı şirketlerden birden çok anket kullanıldı, ad vermiyor [ÖZKAN-BEYAN, D; teyit: yok] N07: https://necatiozkan.blogspot.com/2019/05/imamoglu-nasl-kazand.html.
+  - Özkan: farklı şirketlerden birden çok anket kullanıldı, ad vermiyor [ÖZKAN-BEYAN, D; teyit: yok] https://necatiozkan.blogspot.com/2019/05/imamoglu-nasl-kazand.html.
   - Özkan: araştırmaya göre "oy çalındı" söylemi etkisizdi, o dili kullanmadılar [ÖZKAN-BEYAN, O; teyit: yok] #5.
 - **Strateji:**
   - Haksızlığa karşı net duruş, ama yerel kalma [ÖZKAN-BEYAN, O; teyit: kısmen] #6.
-  - Yalnız mağduriyet yetmez, yanına güç eklenir (kitaptan aktarım) [ÖZKAN-BEYAN, D] N02: https://www.medyafaresi.com/haber/imamogluna-iki-kez-zafer-kazandiran-isim-necati-ozkan-konustu/912523.
-  - Parti adı anmadan "israf düzeni" [ÖZKAN-BEYAN, D] N02: https://www.medyafaresi.com/haber/imamogluna-iki-kez-zafer-kazandiran-isim-necati-ozkan-konustu/912523.
+  - Yalnız mağduriyet yetmez, yanına güç eklenir (kitaptan aktarım) [ÖZKAN-BEYAN, D] https://www.medyafaresi.com/haber/imamogluna-iki-kez-zafer-kazandiran-isim-necati-ozkan-konustu/912523.
+  - Parti adı anmadan "israf düzeni" [ÖZKAN-BEYAN, D] https://www.medyafaresi.com/haber/imamogluna-iki-kez-zafer-kazandiran-isim-necati-ozkan-konustu/912523.
   - Rakibin helalleşme çağrısını reddetmek; Pontus suçlamasında adayın doğrudan savunmaya geçmemesi, yanıtı Karadenizlilerin vermesi [ÖZKAN-BEYAN, O] #6. Basında adayın ironik yanıtı da aktarılıyor [DIŞ, D] #7.
-- **Hedef kitle bölümlemesi:** 31 Mart'ta gitmeyenler, karşı mahalleler, gençler; "komşunu sandığa götür" [ÖZKAN-BEYAN, D] N04: https://en.wikipedia.org/wiki/June_2019_Istanbul_mayoral_election ; https://tr.wikipedia.org/wiki/2019_%C4%B0stanbul_ara_yerel_se%C3%A7imi.
+- **Hedef kitle bölümlemesi:** 31 Mart'ta gitmeyenler, karşı mahalleler, gençler; "komşunu sandığa götür" [ÖZKAN-BEYAN, D] https://en.wikipedia.org/wiki/June_2019_Istanbul_mayoral_election ; https://tr.wikipedia.org/wiki/2019_%C4%B0stanbul_ara_yerel_se%C3%A7imi.
 - **Ana mesaj ve mesaj hiyerarşisi:**
   1. Umut: "Her şey çok güzel olacak" (sokaktan).
   2. Kişi: "İmamoğlu varsa umut var".
@@ -316,25 +315,25 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   - Rakibin "Her şey daha güzel olacak" kopyası Özkan'a göre ciddi hataydı; kampanyaya yaradığını söylüyor [ÖZKAN-BEYAN, O] #10.
 - **Reklam filmleri ve diğer yaratıcı işler:**
   - Film konuları: açılış, YSK, ekonomi, istihdam, kentsel dönüşüm, mutfak, ulaşım, çevre, gençler, futbol, bisiklet, "Karşı Karşıya Değil Omuz Omuza" [AJANS-İŞ, Y] #13.
-  - Kitapta ayrıca "10 Maddede 31 Mart", "Mazbatayı Ver" ve "Çaldılar" iddiasına karşı kampanya anılıyor [ÖZKAN-BEYAN, D] N02: https://necatiozkan.com.tr/kitap/kahramanin-yolculugu/.
-  - "Bisiklet" ve "Futbol": içerik, tur ve yönetmen doğrulanmadı (N12).
+  - Kitapta ayrıca "10 Maddede 31 Mart", "Mazbatayı Ver" ve "Çaldılar" iddiasına karşı kampanya anılıyor [ÖZKAN-BEYAN, D] https://necatiozkan.com.tr/kitap/kahramanin-yolculugu/.
+  - "Bisiklet" ve "Futbol": içerik, tur ve yönetmen doğrulanmadı.
   - Video: https://www.youtube.com/watch?v=_vljTI1ROsE (içerik doğrulanmadı).
   - Künye: K02 ile aynı ajans ekibi; iş bazında künye bulunamadı.
 - **Görsel kimlik:** Bileklik, şapka, tişört, kalp el hareketi; sokaktaki dövizler [DIŞ, O] #14.
 - **Mecra planı:**
   - 7 Nisan basın toplantısını CNN Türk ve Habertürk yayımlamadı, NTV kesti; aday canlı yayın yaptı [DIŞ, Y] #15.
-  - Yaklaşık 3 haftalık aktif kampanya [ÖZKAN-BEYAN, D] N04: https://mediacat.com/2019un-en-etkili-6-kampanyasi/2/.
+  - Yaklaşık 3 haftalık aktif kampanya [ÖZKAN-BEYAN, D] https://mediacat.com/2019un-en-etkili-6-kampanyasi/2/.
   - Harcama ve GRP: bulunamadı.
 - **Saha:**
-  - Yaklaşık 31 bin sandık, sandık başına avukat, ıslak imzalı tutanak [DIŞ, D] N04: https://www.sozcu.com.tr/2019/gundem/23-haziran-gecesi-akpye-kaybetmeyi-ogretecegiz-4842747/.
-  - Gönüllü: Özkan ikinci tur için 225 bin diyor [ÖZKAN-BEYAN, D; teyit: yok] N12; İmamoğlu'ndan aktarım 100 bin, bir tez 180 bin [DIŞ, D] N02. CHP İl Başkanı Kaftancıoğlu'na göre Mayıs'ta 150 bin, hedef 250 binin üzeri; bağımsız sayım yok [ADAY-PARTİ, O] #16.
+  - Yaklaşık 31 bin sandık, sandık başına avukat, ıslak imzalı tutanak [DIŞ, D] https://www.sozcu.com.tr/2019/gundem/23-haziran-gecesi-akpye-kaybetmeyi-ogretecegiz-4842747/.
+  - Gönüllü: Özkan ikinci tur için 225 bin diyor [ÖZKAN-BEYAN, D; teyit: yok]; CHP İl Başkanı Kaftancıoğlu'na göre Mayıs'ta 150 bin, hedef 250 binin üzeri; bağımsız sayım yok [ADAY-PARTİ, O] #16. 225 bin aktarımı: https://artigercek.com/politika/imamoglu-kampanyasini-yuruten-necati-ozkan-anlati-istanbulu-kazandiran-249681h
 - **Dijital:**
   - Canlı yayın ana mecranın yerini tuttu (7 Nisan örneği) [ÇIKARIM, O] #15.
   - Akademik inceleme: son 10 günün 31 konuşmasında aday kahraman, rakip olumsuz çizilmiş [DIŞ, O] #17. Bu bulgu "rakibi konuşmama" anlatısıyla tam örtüşmez.
   - Tweet analizi çalışmaları var [DIŞ, D] #18.
 - **Bütçe ve kaynak:**
-  - Bağış kampanyasını CHP açtı (9 Mayıs), 20 TL öneri, üst sınır 54.566 TL; ilk gün yaklaşık 5 milyon TL, ilk hafta 10 milyon üzeri, 26 Mayıs'ta 15 milyon üzeri. Bağışçı sayısı kaynaklarda 250-600 bin arasında değişiyor [ADAY-PARTİ, D] N04: https://www.sozcu.com.tr/2019/gundem/son-dakika-chp-imamoglu-icin-kampanya-baslatti-4734422/ ; https://t24.com.tr/haber/imamoglu-na-15-milyonluk-bagis,823060 ; https://sozcu.com.tr/2019/gundem/imamoglu-kampanyasina-katilim-yarim-milyonu-gecti-4917076.
-  - Nihai toplam açıklanmadı; bu bir eleştiri konusu oldu [İDDİA: Sabah 2020, D] N04: https://m.sabah.com.tr/gundem/2020/06/29/yine-chp-yine-verilen-soz-hice-sayildi-seffaf-sekilde-aciklayacagiz-demesinin-uzerinden-1-yil-gecti/amp.
+  - Bağış kampanyasını CHP açtı (9 Mayıs), 20 TL öneri, üst sınır 54.566 TL; ilk gün yaklaşık 5 milyon TL, ilk hafta 10 milyon üzeri, 26 Mayıs'ta 15 milyon üzeri. Bağışçı sayısı kaynaklarda 250-600 bin arasında değişiyor [ADAY-PARTİ, D] https://www.sozcu.com.tr/2019/gundem/son-dakika-chp-imamoglu-icin-kampanya-baslatti-4734422/ ; https://t24.com.tr/haber/imamoglu-na-15-milyonluk-bagis,823060 ; https://sozcu.com.tr/2019/gundem/imamoglu-kampanyasina-katilim-yarim-milyonu-gecti-4917076.
+  - Nihai toplam açıklanmadı; bu bir eleştiri konusu oldu [İDDİA: Sabah 2020, D] https://m.sabah.com.tr/gundem/2020/06/29/yine-chp-yine-verilen-soz-hice-sayildi-seffaf-sekilde-aciklayacagiz-demesinin-uzerinden-1-yil-gecti/amp.
   - Ajans ücreti: bulunamadı.
 - **Sonuç:** İmamoğlu 4.742.082 (%54,22), Yıldırım 3.936.068 (%45,00), fark 806.014; geçerli 8.746.566, kullanılan 8.925.166, kayıtlı 10.560.963 [DIŞ, Y] #19 #20. Katılım %84,51, 39 ilçenin 28'i [DIŞ, O] #3.
 - **Ödüller:** K02 ile aynı havuz (2020 Reed ve Pollie, 2019 İstanbul kampanyaları birlikte). Ayrı döküm bulunamadı.
@@ -379,7 +378,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   19. https://www.karar.com/ysk-tekrarlanan-secimlerin-kesin-sonuclarini-acikladi-1265585
   20. https://bianet.org/english/politics/210332-istanbul-repeat-election-results-on-official-gazette-imamoglu-wins-54-percent-of-votes
   21. https://www.haberturk.com/ekrem-imamoglu-ismail-kucukkaya-gorusmesi-tartisma-yaratti-2495674
-  Notlar: N02, N04, N07, N09, N12.
+
 - **Kartın genel güveni:** O. Sonuç, sloganın kökeni ve vaatler sağlam (Y); strateji anlatısı ağırlıkla Özkan'ın; bütçe ve tartışma hazırlığı yöntemi yok.
 
 ---
@@ -390,7 +389,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Müşteri / aday:** Ekrem İmamoğlu (CHP).
 - **Özkan'ın sıfatı:**
   - Dışarıdan profesyonel: iletişim stratejisine karar veriyor ve sapmayı önlüyor; rutin iletişim belediye personelinde [ÖZKAN-BEYAN, O; teyit: yok] #1.
-  - Mahkemede İmamoğlu için müşteri değil dost ifadesini kullandığı aktarılıyor [ÖZKAN-BEYAN, D] N05: https://10haber.net/siyaset/ibb-davasinda-19-gun-bir-yildir-incelenen-o-cep-telefonu-yuzunden-bir-insanin-kaderiyle-oynandi-693796/.
+  - Mahkemede İmamoğlu için müşteri değil dost ifadesini kullandığı aktarılıyor [ÖZKAN-BEYAN, D] https://10haber.net/siyaset/ibb-davasinda-19-gun-bir-yildir-incelenen-o-cep-telefonu-yuzunden-bir-insanin-kaderiyle-oynandi-693796/.
 - **Başlangıç durumu:**
   - 2019 ittifakı yok: İYİ adayı Buğra Kavuncu, DEM adayı Meral Danış Beştaş (Murat Çepni ile), Cumhur İttifakı adayı Murat Kurum [DIŞ, Y] #2.
   - Aday tanınıyor, görevde.
@@ -402,15 +401,15 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   - Gerçek zamanlı sosyal dinlemeyi 3-4 firmadan satın aldığını, OSINT ya da karanlık ağ kullanmadığını söylüyor [ÖZKAN-BEYAN, O] #7.
   - Anket şirketi, örneklem, yöntem: bulunamadı.
 - **Strateji:**
-  - İkinci evrede geleceğe dönük vizyon; rakibin kentsel dönüşüm odağına karşı [DIŞ, D] N05: https://medyascope.tv/2024/04/06/rusen-cakirin-konugu-necati-ozkan-chp-tsunamisinin-nedenleri-ve-sonuclari/.
-  - Sicil: 4,5 yıl ile önceki 25 yılın kıyası; metroda yılda 13 km, 4 kat [ADAY-PARTİ, D] N05: https://10haber.net/siyaset/imamoglu-tam-yol-ileri-sloganiyla-yola-cikti-yeniden-kazanacagiz-330708/ . Sayılar kampanya iddiasıdır, doğrulanmadı.
-  - İttifak yerine seçmene doğrudan çağrı: "liyakate göre" oy [ADAY-PARTİ, D] N05: https://www.sozcu.com.tr/imamoglu-secim-maratonuna-basladi-p13218.
+  - İkinci evrede geleceğe dönük vizyon; rakibin kentsel dönüşüm odağına karşı [DIŞ, D] https://medyascope.tv/2024/04/06/rusen-cakirin-konugu-necati-ozkan-chp-tsunamisinin-nedenleri-ve-sonuclari/.
+  - Sicil: 4,5 yıl ile önceki 25 yılın kıyası; metroda yılda 13 km, 4 kat [ADAY-PARTİ, D] https://10haber.net/siyaset/imamoglu-tam-yol-ileri-sloganiyla-yola-cikti-yeniden-kazanacagiz-330708/ . Sayılar kampanya iddiasıdır, doğrulanmadı.
+  - İttifak yerine seçmene doğrudan çağrı: "liyakate göre" oy [ADAY-PARTİ, D] https://www.sozcu.com.tr/imamoglu-secim-maratonuna-basladi-p13218.
 - **Hedef kitle bölümlemesi:** Parti üstü seçmen (ittifaksız partilerin tabanı) [ÇIKARIM, O]; 94 segment beyanı (yukarıda). Segment tanımları bulunamadı.
 - **Ana mesaj ve mesaj hiyerarşisi:**
   1. Vizyon: "İstanbul'a hizmette tam yol ileri".
   2. Sicil: israfı bitirdik, hizmeti getirdik.
   3. Güven: İstanbul emin ellerde.
-  4. Model: "İstanbul Modeli", adil, yeşil, özgür, erişilebilir, dayanıklı, girişimci; beş alan: ulaşım, altyapı, sosyal yardım, çevre, afet hazırlığı [ADAY-PARTİ, O] N05: https://www.sozcu.com.tr/imamoglu-secim-maratonuna-basladi-p13218.
+  4. Model: "İstanbul Modeli", adil, yeşil, özgür, erişilebilir, dayanıklı, girişimci; beş alan: ulaşım, altyapı, sosyal yardım, çevre, afet hazırlığı [ADAY-PARTİ, O] https://www.sozcu.com.tr/imamoglu-secim-maratonuna-basladi-p13218.
   - Numaralı sıra [ÇIKARIM, D].
 - **Sloganlar:**
 
@@ -426,21 +425,21 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Reklam filmleri ve diğer yaratıcı işler:**
   - Video: https://www.youtube.com/watch?v=_5sXsTO0r78 (içerik ve künye doğrulanmadı).
   - Şarkı: "Ben derim Ekrem sen de İmamoğlu", tek kaynak, besteci adı yok [DIŞ, D] #9. Video: https://www.youtube.com/watch?v=nIQToUOXvOY (sahipliği bilinmiyor).
-  - "Beş yılın hikâyesi" afişleri [DIŞ, D] N05: https://www.voaturkce.com/a/seci%CC%87m-afisleri-imamoglu-bes-yilin-hikayesi-kurum-liderinin-yuzu-karsitlik-mesjiyla-geldi/7489003.html.
+  - "Beş yılın hikâyesi" afişleri [DIŞ, D] https://www.voaturkce.com/a/seci%CC%87m-afisleri-imamoglu-bes-yilin-hikayesi-kurum-liderinin-yuzu-karsitlik-mesjiyla-geldi/7489003.html.
   - Ödüllü iş kategorileri (Pollie): dijital yaratıcı tam set (altın), TV ve dijital reklam, sosyal medya, seçmen hedefleme, saha [AJANS-İŞ, D] #10. İş adları ve künye bulunamadı.
 - **Görsel kimlik:** Ayrıntı bulunamadı (aranan: logo, renk, tipografi).
 - **Mecra planı:**
-  - Açık hava, TV, çevrim içi video, sosyal medya [DIŞ, O] N05: https://ankahaber.net/haber/detay/imamoglunun_secim_kampanyasina_pollie_awardstan_12_odul_241490 ; https://campaignsandelections.com/awards/reed-awards/2025-reed-award-winners/.
-  - Halk TV ve Flash TV lansmanı RTÜK nedeniyle tam yayımlayamadı [DIŞ, D] N05: https://10haber.net/siyaset/imamoglu-tam-yol-ileri-sloganiyla-yola-cikti-yeniden-kazanacagiz-330708/.
+  - Açık hava, TV, çevrim içi video, sosyal medya [DIŞ, O] https://ankahaber.net/haber/detay/imamoglunun_secim_kampanyasina_pollie_awardstan_12_odul_241490 ; https://campaignsandelections.com/awards/reed-awards/2025-reed-award-winners/.
+  - Halk TV ve Flash TV lansmanı RTÜK nedeniyle tam yayımlayamadı [DIŞ, D] https://10haber.net/siyaset/imamoglu-tam-yol-ileri-sloganiyla-yola-cikti-yeniden-kazanacagiz-330708/.
   - Meta (Facebook, Instagram) harcaması, ölçüme ve döneme göre: 1.628.799 TL (yaklaşık 14.03'te son 30 gün; Kurum 5.478.391) #11; 3.136.337 TL (28.03'te son 30 gün, Facebook sayfası; Kurum 3.465.192) #12; kişisel hesaplarda tüm kampanya için yaklaşık 5,3 milyon TL, dönem belirsiz (Kurum yaklaşık 5,1 milyon) #13 [DIŞ, O]. Bu üç rakamı toplama.
 - **Saha:**
-  - 30 Mart Beşiktaş İskele Meydanı final mitingi [DIŞ, Y] #14. Konuşma çizgisi: 25 yılda yapılanı 5 yılda yaptık [ADAY-PARTİ, D] N05.
-  - Sultanbeyli gece mitingi [DIŞ, D] N05: adres notlarda yok.
+  - 30 Mart Beşiktaş İskele Meydanı final mitingi [DIŞ, Y] #14. Konuşma çizgisi: 25 yılda yapılanı 5 yılda yaptık [ADAY-PARTİ, D].
+  - Sultanbeyli gece mitingi [DIŞ, O]: https://medyascope.tv/2024/03/29/imamoglu-kurumla-secim-calismalarina-katilan-bakanlara-seslendi-arkamda-kabine-yok-16-milyon-istanbullu-var/
   - Gönüllü sayısı 2024: bulunamadı.
 - **Dijital:** Meta harcaması (yukarıda); 94 segment beyanı; sosyal dinleme satın alımı. Platform bazında strateji belgesi bulunamadı.
 - **Bütçe ve kaynak:**
   - Toplam bütçe ve ajans ücreti bulunamadı.
-  - Özkan: BDDK raporunda Öykü ile İBB arasında para hareketi yok [ÖZKAN-BEYAN, D; teyit: çelişiyor] N05. Hükümete yakın basın "israfı bitirdik" reklamlarına 175 milyon TL harcandığını ileri sürdü [İDDİA: Yeni Asır, D] #15. Ayrıntı K12 ve hukuki süreçte.
+  - Özkan: BDDK raporunda Öykü ile İBB arasında para hareketi yok [ÖZKAN-BEYAN, D; teyit: çelişiyor] https://necatiozkan.com.tr/necati-ozkan-savunma-metni/. Hükümete yakın basın "israfı bitirdik" reklamlarına 175 milyon TL harcandığını ileri sürdü [İDDİA: Yeni Asır, D] #15. Ayrıntı K12 ve hukuki süreçte.
 - **Sonuç:**
   - İmamoğlu 4.438.727 (%51,21), Kurum 3.431.871 (%39,59); katılım %79,28 (8.970.377 / 11.314.534) [DIŞ, Y] #16.
   - İlçe: CHP 26, AKP 13 [DIŞ, O] #16. İBB Meclisi: CHP 185, AK Parti 129, MHP 2 (itirazlar sonrası, 12.04.2024) [DIŞ, Y] #17.
@@ -455,8 +454,8 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   - Özkan: strateji ve sapma kontrolü (beyan); seçim sonucunu "tsunami" diye niteledi [ÖZKAN-BEYAN, O] #3.
   - Belediye personeli: rutin iletişim.
   - Aday: miting konuşmaları, sicil çerçevesi.
-  - Başka ajans: "İstanbul Senin" anlatısının bir bölümü [DIŞ, D] N05: https://www.gazetepencere.com/gundem/iste-necati-ozkanin-savunmasinin-tam-metni-696308h.
-  - CHP ulusal kampanyası ("İşimiz gücümüz Türkiye"): sahibi belirsiz, Öykü'ye bağlanmıyor [ÇIKARIM, O] N05.
+  - Başka ajans: "İstanbul Senin" anlatısının bir bölümü [DIŞ, D] https://www.gazetepencere.com/gundem/iste-necati-ozkanin-savunmasinin-tam-metni-696308h.
+  - CHP ulusal kampanyası ("İşimiz gücümüz Türkiye"): sahibi belirsiz, Öykü'ye bağlanmıyor [ÇIKARIM, O] https://gazeteoksijen.com/secim-2024/chpnin-secim-slogani-ve-sarkisi-belli-oldu-isimiz-gucumuz-turkiye-203158.
 - **Aktarılabilir dersler:**
   1. [ÇIKARIM] Görevdeyken iki evre kur: önce sicil, sonra gelecek (Strateji).
   2. [ÇIKARIM] "Çalışmıyor" gibi tek bir olumsuz algıyı ölç ve sicil sayılarıyla yanıtla (Araştırma).
@@ -487,7 +486,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   18. https://campaignsandelections.com/awards/reed-awards/2025-reed-award-winners/
   19. https://ankahaber.net/haber/detay/imamoglunun_secim_kampanyasina_pollie_awardstan_12_odul_241490
   20. https://www.sabah.com.tr/gundem/2024/03/04/ak-partiden-imamogluna-bomba-gonderme-31-martta-algi-belediyeciligine-son
-  Notlar: N05, N09, N10, N11, N12.
+
 - **Kartın genel güveni:** O. Sonuç, meclis, Reed ve lansman sağlam (Y); araştırma, bütçe, künye zayıf ya da yok.
 
 ---
@@ -499,8 +498,8 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Özkan'ın sıfatı:**
   - 2023 cumhurbaşkanlığı kampanyasında rolü doğrulanmadı. "Seçim makinesi" haberi Tuncay Özkan ve Akan Abdula hakkındadır; Necati Özkan yorum yazmıştır [DIŞ, O] #1.
   - Kasım 2024'te İmamoğlu'nun adaylığını açıkça savundu [ÖZKAN-BEYAN, O] #2.
-  - Cumhurbaşkanlığı kampanyası hazırlığına başladığını ve işin yarım kaldığını söylüyor [ÖZKAN-BEYAN, D; teyit: yok] N05: https://gazeteoksijen.com/turkiye/imamoglunun-danismani-necati-ozkan-ibb-davasinda-savunma-yapti-sanik-haline-getirilmemin-nedeni-isimi-hakkiyla-yapmam-271724 ; https://aciksilivri.org/profile/necati-ozkan.
-  - Ön seçim (23 Mart 2025) ve Aday Ofisi'ne belgeli katkısı yok; 19 Mart 2025'te gözaltında [DIŞ, Y] N05, N11: https://necatiozkan.com.tr/biyografi ; https://campaignsandelections.com/industry-news/one-year-after-arrest-turkish-political-consultant-remains-jaile/ ; https://12punto.com.tr/gundem/iapcden-necati-ozkan-icin-tahliye-cagrisi-134216.
+  - Cumhurbaşkanlığı kampanyası hazırlığına başladığını ve işin yarım kaldığını söylüyor [ÖZKAN-BEYAN, D; teyit: yok] https://gazeteoksijen.com/turkiye/imamoglunun-danismani-necati-ozkan-ibb-davasinda-savunma-yapti-sanik-haline-getirilmemin-nedeni-isimi-hakkiyla-yapmam-271724 ; https://aciksilivri.org/profile/necati-ozkan.
+  - Ön seçim (23 Mart 2025) ve Aday Ofisi'ne belgeli katkısı yok; 19 Mart 2025'te gözaltında [DIŞ, Y] https://necatiozkan.com.tr/biyografi ; https://campaignsandelections.com/industry-news/one-year-after-arrest-turkish-political-consultant-remains-jaile/ ; https://12punto.com.tr/gundem/iapcden-necati-ozkan-icin-tahliye-cagrisi-134216.
 - **Başlangıç durumu:**
   - 2023 yenilgisi sonrası Özkan Cumhuriyet'te yenilgi üzerine yazdı [ÖZKAN-BEYAN, D] #3 #4.
   - Ön seçim başvurusu 17 Şubat 2025; tek aday [DIŞ, Y] #5.
@@ -512,7 +511,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   - Helalleşme konusunda vurgu değişimi: 20.06.2022 yazısı ile 01.05.2023 yazısı arasında [ÖZKAN-BEYAN, O] #9 #8.
   - 13 Mayıs 2023'te "seçim makinesi" modeli ve Türkiye Gönüllüleri; sandıkların %85'i iddiası [ÖZKAN-BEYAN, D; teyit: yok] #10.
   - 2025 ön seçimi ve Aday Ofisi: parti kararı [ADAY-PARTİ, O].
-- **Hedef kitle bölümlemesi:** 2022-23 için Özkan yaklaşık 12 milyon kararsız ya da sandığa gitmeyen ve 7 milyondan fazla yeni seçmen vurgusu yapıyor [ÖZKAN-BEYAN, D] N07. Ön seçimde: üye olmayanlar için "dayanışma sandığı" [ADAY-PARTİ, Y] #11.
+- **Hedef kitle bölümlemesi:** 2022-23 için Özkan yaklaşık 12 milyon kararsız ya da sandığa gitmeyen ve 7 milyondan fazla yeni seçmen vurgusu yapıyor [ÖZKAN-BEYAN, D] https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/helallesme-ve-hesaplasma-1949089. Ön seçimde: üye olmayanlar için "dayanışma sandığı" [ADAY-PARTİ, Y] #11.
 - **Ana mesaj ve mesaj hiyerarşisi:**
   - Adalet ve irade: "Herkes için, her yerde, önce adalet, önce hürriyet" [ADAY-PARTİ, O] #12.
   - Özkan'a ait mesaj hiyerarşisi bulunamadı.
@@ -520,27 +519,26 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 
 | Slogan | Ne zaman, mecra | Nasıl doğdu, kimin kararı |
 |---|---|---|
-| "Kurtuluş yok tek başına..." | Mart 2025, meydanlar | Anonim sokak sloganı [DIŞ, D] N05: adres notlarda yok |
-| "Millet İradesine Sahip Çıkıyor" | 2025 ön seçim | Parti [ADAY-PARTİ, D] N05: https://halktv.com.tr/gundem/6-mayis-2019dan-bugune-ayni-meydan-ayni-slogan-millet-iradesine-sahip-cikiyor-930349h |
-| "Adayımı yanımda, sandığı önümde istiyorum" | 2025 | Parti [ADAY-PARTİ, D] N05: https://ulusalgundem.com/2025/08/14/chpden-dijital-imza-kampanyasi-adayimi-yanimda-sandigi-onumde-istiyorum/ |
+| "Millet İradesine Sahip Çıkıyor" | 2025 ön seçim | Parti [ADAY-PARTİ, D] https://halktv.com.tr/gundem/6-mayis-2019dan-bugune-ayni-meydan-ayni-slogan-millet-iradesine-sahip-cikiyor-930349h |
+| "Adayımı yanımda, sandığı önümde istiyorum" | 2025 | Parti [ADAY-PARTİ, D] https://ulusalgundem.com/2025/08/14/chpden-dijital-imza-kampanyasi-adayimi-yanimda-sandigi-onumde-istiyorum/ |
 | "Herkes için, her yerde, önce adalet, önce hürriyet" | Aday Ofisi, 2025 | Parti [ADAY-PARTİ, O] #12 |
 
   Hiçbiri Özkan'a bağlanmıyor.
-- **Reklam filmleri ve diğer yaratıcı işler:** Yaklaşık 6 Mart 2025 tarihli adaylık videosu; künye ve yapım sahibi bulunamadı [DIŞ, D] N05: https://munzurpress.com/ekrem-imamoglundan-adaylik-videosu-zorlu-bir-mucadeleye-adayim/.
+- **Reklam filmleri ve diğer yaratıcı işler:** Yaklaşık 6 Mart 2025 tarihli adaylık videosu; künye ve yapım sahibi bulunamadı [DIŞ, D] https://munzurpress.com/ekrem-imamoglundan-adaylik-videosu-zorlu-bir-mucadeleye-adayim/.
 - **Görsel kimlik:** Bulunamadı.
-- **Mecra planı:** Bulunamadı. Aylık "Hakikat Mektupları" (parti ve ofis iletişimi) [ADAY-PARTİ, D] N05: https://gazeteoksijen.com/turkiye/necati-ozkandan-6-hakikat-mektubu-devlet-orantisizca-zulmediyor-280860.
+- **Mecra planı:** Bulunamadı. Aylık "Hakikat Mektupları" (parti ve ofis iletişimi) [ADAY-PARTİ, D] https://gazeteoksijen.com/turkiye/necati-ozkandan-6-hakikat-mektubu-devlet-orantisizca-zulmediyor-280860.
 - **Saha:**
-  - Ön seçim: 81 il, 973 ilçe, 5.600 sandık [ADAY-PARTİ, D] N05: https://www.gazetepencere.com/gundem/chp-cumhurbaskani-adayi-on-secimi-81-ilde-973-ilcede-5-bin-600-sandik-kuracak-655217h.
-  - "Özgürlük" imza kampanyası: hedef 27,7 milyon, 10 milyon açıklandı [ADAY-PARTİ, D] N05: https://medyascope.tv/2025/03/29/ekrem-imamoglu-icin-ozgurluk-kampanyasi-basladi/.
+  - Ön seçim: 81 il, 973 ilçe, 5.600 sandık [ADAY-PARTİ, D] https://www.gazetepencere.com/gundem/chp-cumhurbaskani-adayi-on-secimi-81-ilde-973-ilcede-5-bin-600-sandik-kuracak-655217h.
+  - "Özgürlük" imza kampanyası: hedef 27,7 milyon, 10 milyon açıklandı [ADAY-PARTİ, D] https://medyascope.tv/2025/03/29/ekrem-imamoglu-icin-ozgurluk-kampanyasi-basladi/.
 - **Dijital:** Bulunamadı.
-- **Bütçe ve kaynak:** Bulunamadı. Dayanışma oyu ve bağış toplamları için güvenilir kaynak notlarda yok.
+- **Bütçe ve kaynak:** Bulunamadı. Dayanışma oyu ve bağış toplamları için güvenilir kaynak bulunamadı.
 - **Sonuç:**
   - Ön seçim: parti üyesi 1.653.887 + dayanışma 13.844.070 = 15.497.957; üye katılımı %94,5 (parti verisi; ilk duyuru 14,8 milyon). Bağımsız doğrulama yok [ADAY-PARTİ, O] #11.
   - Aday Ofisi 26 Temmuz 2025'te Ankara'da açıldı (Böke, Tezcan, Özcan); yönetim değişikliği sonrası Mayıs 2026'da kapatıldı, 24 personel işten çıkarıldı [DIŞ, O] #13.
   - YENİ Parti (24 Temmuz 2026 kuruluşu) içinde Özkan ya da Öykü rolü yok [DIŞ, D] #14.
 - **Ödüller:** Bulunamadı.
 - **Eleştiri ve geri tepen noktalar:**
-  - Hükümete yakın basının 2023'e ilişkin "sen kazanamazsın" operasyonu iddiası [İDDİA: Takvim, D] N05: https://www.takvim.com.tr/guncel/2023/01/29/il-il-gezip-adaylik-kovalayan-imamoglundan-kilicdarogluna-sen-kazanamazsin-operasyonu-danismani-necati-ozkani-devreye-soktu.
+  - Hükümete yakın basının 2023'e ilişkin "sen kazanamazsın" operasyonu iddiası [İDDİA: Takvim, D] https://www.takvim.com.tr/guncel/2023/01/29/il-il-gezip-adaylik-kovalayan-imamoglundan-kilicdarogluna-sen-kazanamazsin-operasyonu-danismani-necati-ozkani-devreye-soktu.
   - Aday ve danışmanın aynı anda tutuklanması süreci başsız bıraktı [ÇIKARIM, O].
 - **Atıf ayrımı:**
   - Parti: ön seçim, dayanışma sandığı, sloganlar, Aday Ofisi.
@@ -570,7 +568,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   13. https://www.karar.com/guncel-haberler/imamoglunun-cumhurbaskanligi-aday-ofisi-kapatildi-2050637
   14. https://tr.wikipedia.org/wiki/Yeni_Parti_(2026)
   15. https://yetkinreport.com/2026/02/14/is-gorusmesinden-casusluk-icat-ediliyor-necati-ozkandan-mektup-var/
-  Notlar: N05, N07, N10, N11, N12.
+
 - **Kartın genel güveni:** D. Parti olayları O-Y; Özkan'ın rolü büyük ölçüde beyan ya da yok.
 
 ---
@@ -610,7 +608,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Sonuç:**
   - 2009 İstanbul: Topbaş yaklaşık %44,7, Kılıçdaroğlu yaklaşık %37 (başka kaynakta 44,20 / 37,00). Kaybedildi [DIŞ, O] #6.
   - 2011: CHP %25,9 (Özkan'ın çekildiği yarış) [ÖZKAN-BEYAN, O] #8.
-  - 2014 yerel: oy oranı için %31,05 ve %26,45 gibi farklı sayım tanımları var (belirsiz); Ankara ve İstanbul kaybedildi [DIŞ, D] N06: https://necatiozkan.com.tr/ticarette-gecer-akce-paraysa-siyasette-oydur/.
+  - 2014 yerel: oy oranı için %31,05 ve %26,45 gibi farklı sayım tanımları var (belirsiz); Ankara ve İstanbul kaybedildi [DIŞ, D] https://necatiozkan.com.tr/ticarette-gecer-akce-paraysa-siyasette-oydur/.
 - **Ödüller:**
   - 2009 işi için ABD sektör dergisinden takdir ifadesi: beyan [ÖZKAN-BEYAN, D] #10.
   - Kişisel sitede 2009 için 2 Silver Adrian (hangi işe belirsiz) ve 2015 Pollie 2 altın, 2 gümüş, 3 bronz (hangi iş belirsiz) [ÖZKAN-BEYAN, D] #11.
@@ -640,7 +638,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   9. https://mediacat.com/chpli-baskan-adaylari-ayni-reklam-filminde-bulustu/
   10. https://biyografiler.com/kisi/necati-ozkan
   11. https://necatiozkan.com.tr/oduller/
-  Notlar: N06, N12.
+
 - **Kartın genel güveni:** D. 2009'un yürütülmesi ve sonucu O; strateji ve iş ayrıntısı tek taraflı beyan ya da yok.
 
 ---
@@ -650,14 +648,14 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Tür:** Genel ve yerel seçim işleri (tür ayrıntısı bulunamadı).
 - **Müşteri / aday:** Halkçı Parti adayları (1983), SODEP ve SHP (1983, 1987, 1991), CHP (1995).
 - **Özkan'ın sıfatı:** Rolü belirtilmemiş; 1983'te iki Halkçı Parti adayı için çalıştığı aktarılıyor [ÖZKAN-BEYAN, D; teyit: yok] #1 #2.
-- **Başlangıç durumu:** Bulunamadı. Arka plan: 1983'te ordudan ayrıldı (Özkan ihraç edildiğini, 2012'de itibarının iade edildiğini söylüyor; Wikipedia zorunlu emeklilik yazıyor) [ÖZKAN-BEYAN, O; teyit: çelişiyor] N11. Öykü 1985'te Ankara'da kuruldu; İstanbul'a 2001'de taşındı [ÖZKAN-BEYAN, O] #3.
+- **Başlangıç durumu:** Bulunamadı. Arka plan: 1983'te ordudan ayrıldı (Özkan ihraç edildiğini, 2012'de itibarının iade edildiğini söylüyor; Wikipedia zorunlu emeklilik yazıyor) [ÖZKAN-BEYAN, O; teyit: çelişiyor] https://www.biyografiler.com/kimdir/necati-ozkan. Öykü 1985'te Ankara'da kuruldu; İstanbul'a 2001'de taşındı [ÖZKAN-BEYAN, O] #3.
 - **Hedef:** Bulunamadı.
 - **Araştırma ve veri:** Bulunamadı.
 - **Strateji:** Bulunamadı.
 - **Hedef kitle bölümlemesi:** Bulunamadı.
 - **Ana mesaj ve mesaj hiyerarşisi:** Bulunamadı.
 - **Sloganlar:** Bulunamadı (aranan: parti ve yıl bazında slogan).
-- **Reklam filmleri ve diğer yaratıcı işler:** Bulunamadı. SHP 1991 matruşka filmi Özkan'ın değil [DIŞ, D] N06: adres notlarda yok.
+- **Reklam filmleri ve diğer yaratıcı işler:** Bulunamadı.
 - **Görsel kimlik:** Bulunamadı.
 - **Mecra planı:** Bulunamadı.
 - **Saha:** Bulunamadı.
@@ -677,7 +675,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   2. https://en.wikipedia.org/wiki/Necati_%C3%96zkan
   3. https://www.cumhuriyet.com.tr/turkiye/imamoglu-nun-kampanya-danismani-necati-ozkan-cumhuriyet-e-konustu-en-izdirap-verici-karar-2562922
   4. https://necatiozkan.com.tr/oduller/
-  Notlar: N01, N06, N11.
+
 - **Kartın genel güveni:** D. Tek taraflı ve ayrıntısız.
 
 ---
@@ -715,7 +713,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   1. https://necatiozkan.com.tr/meslektasim-rakibim-ve-arkadasim-erol-olcok/
   2. https://biyografiler.com/kisi/necati-ozkan
   3. https://www.hurriyet.com.tr/gundem/erdoganin-reklamcisi-eroglu-icin-calisiyor-187779
-  Notlar: N06.
+
 - **Kartın genel güveni:** D. Parti, yıl ve sonuç yok.
 
 ---
@@ -754,7 +752,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   4. https://balkaninsight.com/2026/01/05/turkish-campaigner-blames-jailing-on-helping-imamoglu-win-elections/
   5. https://www.ilerigazetesi.com.tr/necati-ozkan-kimdir-nereli-kac-yasinda-savunmasi-ne
   6. https://www.eapc.eu/?p=864
-  Notlar: N06, N11.
+
 - **Kartın genel güveni:** D. İş kanıtı yok.
 
 ---
@@ -765,12 +763,12 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Müşteri / aday:** KA.DER.
 - **Özkan'ın sıfatı:** Ajansın başında; 2009 künyesinde strateji ve metinde adı var (strateji N. Özkan; kreatif direktör Özer Özbey; metin N. Özkan, Ahmet Okan; grafik Erkan Kocaoğlu; müşteri ilişkileri Mutlu Çağ; yapım Postpro) [AJANS-İŞ, O] #1.
 - **Başlangıç durumu:**
-  - 2009: yerel yönetimlerde kadın oranı yaklaşık %1 [AJANS-İŞ, O] N06: https://necatiozkan.com.tr/ucumuz-de-ayni-fikirdeyiz/.
+  - 2009: yerel yönetimlerde kadın oranı yaklaşık %1 [AJANS-İŞ, O] https://necatiozkan.com.tr/ucumuz-de-ayni-fikirdeyiz/.
   - 2011: hedef Meclisin yarısı (550'nin yarısı); seçim 12 Haziran [AJANS-İŞ, O] #2.
 - **Hedef:** Kadın temsili; 2011'de "daha çok" değil eşitlik [AJANS-İŞ, O] #2.
-- **Araştırma ve veri:** Anket ve yöntem bulunamadı. Brief olarak: "daha çok kadın değil, eşitlik iste" [AJANS-İŞ, O] N07: https://necatiozkan.com.tr/275-kadin-kampanyasinin-oykusu/.
+- **Araştırma ve veri:** Anket ve yöntem bulunamadı. Brief olarak: "daha çok kadın değil, eşitlik iste" [AJANS-İŞ, O] https://necatiozkan.com.tr/275-kadin-kampanyasinin-oykusu/.
 - **Strateji:**
-  - 2009: MHP, CHP, AKP liderlerini kadın aday fikrine dahil etme [AJANS-İŞ, D] N06: https://necatiozkan.com.tr/ucumuz-de-ayni-fikirdeyiz/.
+  - 2009: MHP, CHP, AKP liderlerini kadın aday fikrine dahil etme [AJANS-İŞ, D] https://necatiozkan.com.tr/ucumuz-de-ayni-fikirdeyiz/.
   - 2011: üç risk düzeyli fikir (şok; daha yumuşak olumlu; güvenli iş ilanı); müşteri yaklaşık 2 haftada güvenliyi seçti; ünlülerle geliştirildi; ilan biçimi bırakıldı [AJANS-İŞ, O] #2.
 - **Hedef kitle bölümlemesi:** Parti liderleri, seçmen ve medya; yazılı segment bulunamadı.
 - **Ana mesaj ve mesaj hiyerarşisi:** 2009: "Üçümüz de aynı fikirdeyiz". 2011: eşit temsil (yarı yarıya). 2015: "Biz ne diyoruz, siz ne anlıyorsunuz".
@@ -792,8 +790,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 - **Dijital:** 2011 viral yayılım: Özkan'ın blogu, MediaCat, NTV, Milliyet, Habertürk, sosyal medya; ilk 12 saatte 4.000'den fazla okuma [ÖZKAN-BEYAN, D; teyit: yok] #3.
 - **Bütçe ve kaynak:** Bulunamadı. Pro bono olup olmadığı bilgisi yok.
 - **Sonuç:**
-  - 2009: 50'den fazla TV programı, yaklaşık 200 basın haberi [AJANS-İŞ, D] N06: https://necatiozkan.com.tr/ucumuz-de-ayni-fikirdeyiz/.
-  - 2015 sonrası kadın milletvekili yaklaşık %18 (98); kampanyanın etkisi kanıtlanamaz [DIŞ, D] N06: adres notlarda yok.
+  - 2009: 50'den fazla TV programı, yaklaşık 200 basın haberi [AJANS-İŞ, D] https://necatiozkan.com.tr/ucumuz-de-ayni-fikirdeyiz/.
 - **Ödüller:**
   - 2016 Reed: 3 ödül (en iyi uluslararası kampanya; en iyi uluslararası açık hava ve Avrupa açık hava), 9 kategoride finalist, 18 Şubat 2016 Charleston [DIŞ, Y] #5 #4 #6.
 - **Eleştiri ve geri tepen noktalar:** Bulunamadı.
@@ -816,7 +813,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   4. https://bianet.org/haber/biz-ne-diyoruz-siz-ne-anliyorsunuz-kampanyasina-3-odul-172448
   5. https://campaignsandelections.com/awards/reed-awards/2016-reed-award-winners/
   6. https://mediacat.com/reed-awardsta-ka-dere-3-odul-birden/
-  Notlar: N06, N07, N11.
+
 - **Kartın genel güveni:** O. Ödül sağlam (Y); süreç ajans beyanı.
 
 ---
@@ -869,7 +866,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   - 2013'te Yeni Asır, ajansın Gezi'yi sosyal medyadan örgütlediğini ileri sürdü [İDDİA: Yeni Asır, D] #10.
 - **Atıf ayrımı:**
   - Ajans: konsept, strateji; yapım şirketi: sahne tasarımı (Özkan'ın açıklaması); Halkbank ve Bakanlık: onay ve sözleşme.
-  - Banvit ve TSKB Öykü'nün işi değil [ÇIKARIM, O] N06.
+  - Banvit ve TSKB Öykü'nün işi değil [ÇIKARIM, O].
 - **Aktarılabilir dersler:**
   1. [ÇIKARIM] Yapım şirketine serbestlik veriyorsan yayın öncesi benzerlik taraması zorunlu (Eleştiri).
   2. [ÇIKARIM] Kamu ve kamuya bağlı müşteri, siyasi risk taşır: gelir yoğunlaşmasını sınırla (Sonuç).
@@ -889,7 +886,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   8. https://www.turkiyeturizm.com/mobi/tanitim-ihalesini-kazananlar-15684h.htm
   9. https://www.hurriyet.com.tr/ekonomi/halkbank-reklaminda-buyuk-benzerlik-22080365
   10. https://www.yeniasir.com.tr/gundem/2013/06/17/gezi-expodan-cikti
-  Notlar: N06, N10.
+
 - **Kartın genel güveni:** O. Paraf ve 2012 turizm sağlam; diğerleri beyan.
 
 ---
@@ -915,7 +912,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 | İntihal iddiası (15.11.2019) | Kitabın çalıntı olduğu ileri sürüldü #12 | [İDDİA: Sabah, D], inceleme yok | Kitapta alıntı ve kaynak listesi eksiksiz olsun |
 | Nisan 2024 jakuzi iddiası | Özkan eski AKP'li Sancaktepe başkanı Şeyma Döğücü'nün makama jakuzi koyduğunu ileri sürdü. Döğücü, yeni CHP'li başkan Alper Yeğin (Döğücü döneminde tadilat yok; lüks banyo daha eski AKP'li İsmail Erdem dönemi) ve AKP ilçe başkanı yalanladı. Özkan ifadeyi "banyo teşkilatı" diye değiştirdi; geri çekme bulunamadı #13 | [DIŞ, Y] | Rakip hakkında doğrulanmamış iddiayı paylaşma; kendi tarafın da yalanlayabilir |
 | Ödül yapısı | Ödül veren yapılarla ilişki iddiası: Kapital Medya ortaklığı (beyan), "kendi kendine ödül" iddiası (A Haber) #14 | [İDDİA: A Haber, D] | Danışmanla bağlı ödülü bağımsız başarı diye sunma |
-| Bağış toplamının açıklanmaması | 2019 nihai toplamı açıklanmadı | [İDDİA: Sabah 2020, D] adres notlarda yok | Kapanış raporu yayımla |
+| Bağış toplamının açıklanmaması | 2019 nihai toplamı açıklanmadı | [İDDİA: Sabah 2020, D] açık adres yok | Kapanış raporu yayımla |
 
 - **Hedef kitle bölümlemesi:** Uygulanmaz (çapraz kart); bulunamadı.
 - **Ana mesaj ve mesaj hiyerarşisi:** Uygulanmaz.
@@ -987,7 +984,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
   27. https://gazeteoksijen.com/turkiye/ibb-davasinda-tutuklu-bulunan-necati-ozkan-duyurdu-41-yillik-oyku-ajans-kapaniyor-297596
   28. https://www.iapc.org/democracymedal
   29. https://12punto.com.tr/gundem/iapcden-necati-ozkan-icin-tahliye-cagrisi-134216
-  Notlar: N06, N10, N11, N12.
+
 - **Kartın genel güveni:** O. Kayıplar ve jakuzi sağlam; yargı iddiaları iddia olarak, hüküm yok.
 
 ---
@@ -1014,7 +1011,7 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 |---|---|---|
 | Önce araştırma; araştırmasız kampanya planlanmaz | Özkan yazısı [ÖZKAN-BEYAN, O] https://necatiozkan.com.tr/secmen-kime-neden-oy-veriyor/ | O |
 | Dört soru (neredeyiz, nereye, nasıl, ne söyleyeceğiz), SWOT | Üsküdar 28.04.2016 [ÖZKAN-BEYAN, O] https://uskudar.edu.tr/tr/icerik/1414/siyasal-iletisim-uzmani-necati-ozkan-uskudar-universitesinde-iletisimcilerle-bulustu | O |
-| Sade mesaj, kısa film, hareketli seçmene odak | AdAge söyleşisi 2014 (not N07, adres notta yok); K02 | D |
+| Sade mesaj, kısa film, hareketli seçmene odak | AdAge söyleşisi 2014 (açık adres yok); K02 | D |
 | Kişi adını çözümle bağlayan slogan kalıbı | K01, K02, K03, K04 | Y (slogan); kalıbın bilinçliliği D |
 | İşe yarayan mesajı durana kadar kullan | Cumhuriyet 10.04.2023 [ÖZKAN-BEYAN, O] https://www.cumhuriyet.com.tr/yazarlar/necati-ozkan/adaylara-tavsiyeler-2069836 | O |
 | Kampanya iyi hikâyeyle kazanılır (hikâye, dinleyen, değerler, hedef) | 2019 [ÖZKAN-BEYAN, O] https://mediacat.com/reklamci-duygu-taciridir/ | O |
@@ -1049,14 +1046,13 @@ Araçlar: `A1` Brief, `A2` Durum analizi ve araştırma planı, `A3` Strateji be
 
 **Çelişkiler**
 
-1. Instagram analizinde post sayısı: bir notta 452, diğerinde 261 (N09, N04).
-2. 2009 sonucu %44,71/%36,98 ile %44,20/%37,00.
-3. 2014 CHP oy oranı %31,05 ile %26,45 (sayım tanımı belirsiz).
-4. 2019 Felis sayısı 3, 4 ya da 2 artı 3 başarı (Cumhuriyet, MediaCat, kişisel site).
-5. MediaCat "29 ödül": kalemleri 28.
-6. 1983 ordudan ayrılış: ihraç (Özkan) ile zorunlu emeklilik (Wikipedia).
-7. Dijital kampanya: 2019 blogunda ayrı birim, 2025 savunmasında dijital kendi görevi değildi.
-8. Ödeme anlatımı: Özkan "İBB'den para yok", pro-hükümet basını LookMedya üzerinden aktarım iddiası; hüküm yok.
+1. 2009 sonucu %44,71/%36,98 ile %44,20/%37,00.
+2. 2014 CHP oy oranı %31,05 ile %26,45 (sayım tanımı belirsiz).
+3. 2019 Felis sayısı 3, 4 ya da 2 artı 3 başarı (Cumhuriyet, MediaCat, kişisel site).
+4. MediaCat "29 ödül": kalemleri 28.
+5. 1983 ordudan ayrılış: ihraç (Özkan) ile zorunlu emeklilik (Wikipedia).
+6. Dijital kampanya: 2019 blogunda ayrı birim, 2025 savunmasında dijital kendi görevi değildi.
+7. Ödeme anlatımı: Özkan "İBB'den para yok", pro-hükümet basını LookMedya üzerinden aktarım iddiası; hüküm yok.
 
 **Bulunamayanlar (arandı, yok)**
 

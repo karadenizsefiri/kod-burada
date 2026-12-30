@@ -69,7 +69,7 @@ Seçim zemini: erken seçim 25.10.2026'da yapıldı; Studentska lista 140, "Ujed
 
 ### KI04. Yabancı istihbarat ve para
 - **Tanıma:** para ya da istihbarat iddiası belge gösterilmeden tekrarlanıyor `[ÇIKARIM]`.
-- **Kullanım:** Vučić, STK paralarını üç gün incelediğini söyledi `[İKTİDAR-BEYAN]` `[İDDİA]` (Danas, 2025). Eylül 2025'te Rus istihbaratı SVR'ye teşekkür ettiği aktarıldı `[TEYİTSİZ]`.
+- **Kullanım:** Vučić, STK paralarını üç gün incelediğini söyledi `[İKTİDAR-BEYAN]` `[İDDİA]` (Danas, 2025). Eylül 2025'te Rus istihbaratı SVR'ye teşekkür etti `[İKTİDAR-BEYAN]` (BTA; Novaya Gazeta Europe, Eylül 2025).
 - **Yanıt:** Muhalefet kanıt istedi ve alaya aldı `[TEYİTSİZ]`.
 - **Sonuç:** Kanıt istemek, iddia sahibine yükü geri verir `[ÇIKARIM]`. Etki ölçülmedi. `[KANIT: Z]`
 
@@ -81,7 +81,7 @@ Seçim zemini: erken seçim 25.10.2026'da yapıldı; Studentska lista 140, "Ujed
 
 ### KI06. Seçim sonrası "öğrenci blokaj listesi"
 - **Tanıma:** liste resmi adı yerine eylem adıyla anılıyor `[ÇIKARIM]`.
-- **Kullanım:** Vučić'in seçimden sonra da listeyi "student blockade list" diye andığı aktarıldı `[İKTİDAR-BEYAN]` `[TEYİTSİZ]` (Meduza, 26.10.2026).
+- **Kullanım:** Vučić'in seçimden sonra da listeyi "student blockade list" diye andığı aktarıldı `[İKTİDAR-BEYAN]` (EUobserver, Ekim 2026).
 - **Yanıt:** Liste resmi adını kullanmayı sürdürdü `[ÇIKARIM]`.
 - **Sonuç:** Rakibin adlandırması seçim sonucuyla bitmez; kendi adını tekrar eden kazanır `[ÇIKARIM]`. `[KANIT: Z]`
 
@@ -173,7 +173,7 @@ Seçim zemini: erken seçim 25.10.2026'da yapıldı; Studentska lista 140, "Ujed
 
 ### KI21. Başbakan ve kabine değişimi
 - **Tanıma:** yeni yüz aynı gündemi yeni adla sunuyor `[ÇIKARIM]`.
-- **Kullanım:** 16.04.2025'te Macut hükümeti 153-46 oyla kuruldu `[TEYİTSİZ]`. Macut ekranlarda neredeyse görünmedi `[DIŞ]` (BIRODI).
+- **Kullanım:** 16.04.2025'te Macut hükümeti 153-46 oyla kuruldu `[SAHA]` (srbija.gov.rs; Tanjug, 16.04.2025). Macut ekranlarda neredeyse görünmedi `[DIŞ]` (BIRODI).
 - **Yanıt:** Talep listesi ve erken seçim talebi değişmedi `[ÇIKARIM]`.
 - **Sonuç:** Yeni yüz gündemi devralamadı `[ÇIKARIM]`. `[KANIT: Z]`
 
@@ -221,7 +221,7 @@ Seçim zemini: erken seçim 25.10.2026'da yapıldı; Studentska lista 140, "Ujed
 
 ### KI29. Miting öncesi gözaltı
 - **Tanıma:** büyük eylemden saatler ya da günler önce gözaltı açıklanıyor `[ÇIKARIM]`.
-- **Kullanım:** 27.06.2025'te miting öncesi altı kişi gözaltında; altı hükümet yanlısı kanal bir toplantı kaydı yayımladı, şüpheliler suçlamayı reddetti `[İDDİA]` (Balkan Insight, 27.06.2025). 29.06'da yasa dışı dinlenen plenum sonrası sekiz öğrenci gözaltı, suçlamanın düşmesi `[TEYİTSİZ]`.
+- **Kullanım:** 27.06.2025'te miting öncesi altı kişi gözaltında; altı hükümet yanlısı kanal bir toplantı kaydı yayımladı, şüpheliler suçlamayı reddetti `[İDDİA]` (Balkan Insight, 27.06.2025). 28.06.2025 protestosu sonrası açılan ve dinlemeyle elde edilen delile dayanan dosyada, mahkemenin delili hukuka aykırı sayması üzerine Belgrad yüksek savcılığı dokuz öğrenci hakkındaki suçlamaları geri çekti `[DIŞ]` (N1, 09.11.2026).
 - **Yanıt:** Miting sürdürüldü `[SAHA]`; hukuk ekibi `[ÇIKARIM]`.
 - **Sonuç:** Kalıp: miting öncesi gözaltı, kayıt, "darbe" etiketi `[ÇIKARIM]`. `[KANIT: O]`
 
@@ -263,7 +263,7 @@ Seçim zemini: erken seçim 25.10.2026'da yapıldı; Studentska lista 140, "Ujed
 
 ### KI36. Sahte görsel, sahte belge, özel hayat karalaması
 - **Tanıma:** kampanyanın son döneminde kaynağı belirsiz görsel ya da senet `[ÇIKARIM]`.
-- **Kullanım:** Liste başının yapay zekâyla değiştirilmiş fotoğrafları ve sahte senet aktarıldı `[TEYİTSİZ]`; özel hayat karalaması `[İDDİA]`. Vučević rakiplerini yapay zekâ sahtesiyle suçladı `[İKTİDAR-BEYAN]` `[İDDİA]` (OECD.ai, 10.10.2026).
+- **Kullanım:** Bu seçimde harekete karşı doğrulanmış bir örnek bu dosyada yok; ters yönde iddia var: Vučević rakiplerini yapay zekâ sahtesiyle suçladı `[İKTİDAR-BEYAN]` `[İDDİA]` (OECD.ai, 10.10.2026).
 - **Yanıt:** Asılı tekrar etmeden "sahte" etiketi, orijinal kaynak ve şikayet `[ÇIKARIM]`.
 - **Sonuç:** Ölçülmüş etki yok. `[KANIT: Z]`
 
@@ -313,7 +313,7 @@ Seçim zemini: erken seçim 25.10.2026'da yapıldı; Studentska lista 140, "Ujed
 - **Bedeli:** Sayım senin beklentinden düşük çıkabilir.
 
 ### KI45. Hakareti sahiplenme ve mizah
-- **Ne yapıldı:** 22.01.2025'te Novi Sad'da "Ćaci u školu" yazısı çıktı; iktidar partisi tezgâh dedi, Vučić'in "Ben ćaciyim" yazılı tişört giydiği aktarıldı `[TEYİTSİZ]`. Ćacilend adı yerleşti; "Nisi nadležan" ve "Pumpaj!" yayıldı `[DIŞ]` (Vreme, 2025).
+- **Ne yapıldı:** 22.01.2025'te Novi Sad'da "Ćaci u školu" yazısı çıktı; iktidar partisi tezgâh dedi, Vučić'in "Ben ćaciyim" yazılı tişört giydiği 04.04.2025'te haberleştirildi `[DIŞ]` (Vreme). Ćacilend adı yerleşti; "Nisi nadležan" ve "Pumpaj!" yayıldı `[DIŞ]` (Vreme, 2025).
 - **Koşul:** Etiket saçma ve gülünçleştirilebilirse; insanları aşağılamadan `[ÇIKARIM]`.
 - **Bedeli:** İktidar da kelimeyi kullanabilir `[TEYİTSİZ]`; akran mizahı ülke çapında işlemeyebilir `[DIŞ]` (Radar).
 

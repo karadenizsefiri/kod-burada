@@ -69,11 +69,11 @@ Kart düzeni: Durum / Ne yaptı / İskelet ve örnek `[ÇIKARIM]` / Kötü sür�
 - **`[aday]`:** Beni bu çarşı tanır. Kimsenin kökeni de suç değildir; gelin kirayı konuşalım.
 - **Kötü sürümü:** soy kütüğü savunması; imalanan kimliği hakaret gibi reddetmek.
 - **Sus ya da sözcü:** küçük hesaptan gelen imaya lider yanıt vermez.
-- **Sınır:** 2019'da saldıranın geri adım atmaya zorlandığı aktarımları var `[TEYİTSİZ]`; her bağlamda böyle sonuç beklenmez.
+- **Sınır:** Saldırganın geri adım atması her bağlamda beklenmez.
 
 ### YR07. Din üzerinden yafta
 - **Durum:** inancın sahte ya da gösteriş olduğu söyleniyor; biri dinî sembolle karşına çıkıyor.
-- **Ne yaptı:** 16.03.2024 metro açılışında Kur'an gösteren kadın için aldatılmış dedi ve töreni sürdürdü. (Cumhuriyet, 16.03.2024; başka yayında sözcük farklı) `[SAHA]` Christchurch için Kur'an okuması eleştirildi; 24.12.2020'de okuduğunu ve okuyacağını söyledi, aynı gün bir gazetecinin sorusunu yanıtlamayı reddettiği aktarıldı. (medyascope, 2020) `[TEYİTSİZ]`
+- **Ne yaptı:** 16.03.2024 metro açılışında Kur'an gösteren kadın için aldatılmış dedi ve töreni sürdürdü. (Cumhuriyet, 16.03.2024; başka yayında sözcük farklı) `[SAHA]`
 - **İskelet:** inancını tartışmaya açma, herkesin inancına saygı, işe dön.
 - **`[aday]`:** İnanç herkesin kendi gönlündedir; ben kimseninkini ölçmem. Buraya bu hizmeti konuşmaya geldik.
 - **Kötü sürümü:** karşıdakinin kendi iradesini yok sayan kandırılmış nitelemesi; dinî gösteriyle yarışmak.
@@ -136,7 +136,7 @@ Kart düzeni: Durum / Ne yaptı / İskelet ve örnek `[ÇIKARIM]` / Kötü sür�
 
 ### YR14. Kendi partinden eleştiri
 - **Durum:** yol arkadaşın takvimi, yöntemi ya da adaylığı eleştiriyor.
-- **Ne yaptı:** Şubat 2025'te Mansur Yavaş ön seçim takvimini eleştirince görüş farkı olabileceğini, partinin önemli olduğunu belirtti (aktarım). (soL, Şubat 2025) `[TEYİTSİZ]` 07.06.2023'te parti içi değişim talebini açıkça sürdürdü. (NTV, 07.06.2023) `[KENDİ-BEYAN]` Aralık 2026'da eski parti yönetimine cezaevinden çok sert dil kullandı. (Cumhuriyet, 20.12.2026) `[KENDİ-BEYAN]` `[İDDİA]`
+- **Ne yaptı:** Şubat 2025'te Mansur Yavaş ön seçim takvimini eleştirince görüş farkı olabileceğini, partinin önemli olduğunu belirtti (aktarım). (Cumhuriyet, soL, Şubat 2025) 07.06.2023'te parti içi değişim talebini açıkça sürdürdü. (NTV, 07.06.2023) `[KENDİ-BEYAN]` Aralık 2026'da eski parti yönetimine cezaevinden çok sert dil kullandı. (Cumhuriyet, 20.12.2026) `[KENDİ-BEYAN]` `[İDDİA]`
 - **İskelet:** eleştiri hakkını tanı, ortak hedefi söyle, yöntemi içeride çöz.
 - **`[aday]`:** Arkadaşımın itirazı değerli. Takvimi kurulda konuşacağız; ortak işimiz `[hedef]`.
 - **Kötü sürümü:** eleştireni niyetle suçlamak; kopuşta benzetmeyle aşağılamak.
@@ -154,7 +154,7 @@ Kart düzeni: Durum / Ne yaptı / İskelet ve örnek `[ÇIKARIM]` / Kötü sür�
 
 ### YR16. Hiçbir şey yapmadın
 - **Durum:** icraat inkâr ediliyor.
-- **Ne yaptı:** 2024'te rakibin tutulmayan vaat listesine (Haber7, 2024) `[İKTİDAR-BEYAN]` karşı yapılanları anlatıp engellemeleri gösterdi (BirGün, 2024) `[SAHA]`; çivi bile çakmadı eleştirisine hizmet dökümü ve ironiyle yanıt verdiği aktarıldı `[TEYİTSİZ]`.
+- **Ne yaptı:** 2024'te rakibin tutulmayan vaat listesine (Haber7, 2024) `[İKTİDAR-BEYAN]` karşı yapılanları anlatıp engellemeleri gösterdi (BirGün, 2024) `[SAHA]`.
 - **İskelet:** üç somut iş, yeri ve tarihi; bir yapılamayan ve nedeni.
 - **`[aday]`:** `[Park]`, `[hat]`, `[kreş]`: gidip görün. `[İş]` bitmedi; nedeni ve yeni tarihi şu.
 - **Kötü sürümü:** yalnız rakibin harcamasını anlatmak; engellendik demekle yetinmek.
@@ -172,7 +172,7 @@ Kart düzeni: Durum / Ne yaptı / İskelet ve örnek `[ÇIKARIM]` / Kötü sür�
 
 ### YR18. Rakibin övgüsü ya da rakibi övme
 - **Durum:** rakip iyi konuştu, doğru iş yaptı ya da seni övdü.
-- **Ne yaptı:** 05.06.2024 Belediyeler Birliği başkanlığı günü rakibinin konuşmasını övdüğü aktarıldı `[TEYİTSİZ]`; aynı gün görevde partizanlığa yer olmadığını söyledi. (bianet, 05.06.2024) `[KENDİ-BEYAN]` 04.04.2024'te Cumhurbaşkanı'na görüşme çağrısını nükteyle yaptı. (İstiklal, 04.04.2024) `[SAHA]`
+- **Ne yaptı:** 05.06.2024 Belediyeler Birliği başkanlığı günü görevde partizanlığa yer olmadığını söyledi. (bianet, 05.06.2024) `[KENDİ-BEYAN]` 04.04.2024'te Cumhurbaşkanı'na görüşme çağrısını nükteyle yaptı. (İstiklal, 04.04.2024) `[SAHA]`
 - **İskelet:** somut bir şeyi öv, ayrıştığın yeri saklama.
 - **`[aday]`:** O öneri doğru, desteklerim. `[Konu]`da ise ayrılıyoruz.
 - **Kötü sürümü:** övgüyü kinayeye çevirmek.
@@ -217,7 +217,7 @@ Kart düzeni: Durum / Ne yaptı / İskelet ve örnek `[ÇIKARIM]` / Kötü sür�
 
 ### YR23. Vatandaş yüz yüze çıkışıyor
 - **Durum:** pazarda, sokakta itiraz.
-- **Ne yaptı:** 14.05.2019 pazarında atışmayı nükteyle çevirdi (SD08). Büyükada'da bir protestocuyu sahneden çok kaba diye eleştirdi; başka bir anda seni seviyorum diyen rakip seçmene sarıldığı aktarıldı. `[TEYİTSİZ]`
+- **Ne yaptı:** 14.05.2019 pazarında atışmayı nükteyle çevirdi (SD08).
 - **İskelet:** dinle, kişiyi yakın say, tek yanıt, sorumlu yeri göster.
 - **`[aday]`:** Kızgınlığınızı duydum. Bu konuda yetki bende, şunu yapacağım; cevabı size de ulaştıralım.
 - **Kötü sürümü:** mikrofondan kişiyle atışmak; sesini ya da görünüşünü alaya almak.
@@ -235,7 +235,7 @@ Kart düzeni: Durum / Ne yaptı / İskelet ve örnek `[ÇIKARIM]` / Kötü sür�
 
 ### YR25. Rakibin alayı
 - **Durum:** lakap ya da küçümseme.
-- **Ne yaptı:** rakibin köfteci göndermesini kendi gençlik emeği hikâyesine çevirdiği aktarıldı `[TEYİTSİZ]` (SD21). 2023-2024'te iktidarın ilgisini lehine okuyan iğneli yanıtlar verdi. (BirGün, 29.11.2023) `[KENDİ-BEYAN]`
+- **Ne yaptı:** 2023-2024'te iktidarın ilgisini lehine okuyan iğneli yanıtlar verdi. (BirGün, 29.11.2023) `[KENDİ-BEYAN]`
 - **İskelet:** gül, kendi hikâyene bağla, işe dön.
 - **`[aday]`:** Evet, o işte çalıştım; hesabı kuruşuna tutmayı orada öğrendim.
 - **Kötü sürümü:** karşı lakap; rakibin mesleğini küçültmek.

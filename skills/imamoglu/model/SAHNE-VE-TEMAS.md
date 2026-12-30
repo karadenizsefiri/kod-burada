@@ -34,12 +34,12 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 ### SH04. İtirazla karşılaşınca: kurgulu bilgi
 - **Durum:** Arnavutköy'de genç bir esnaf, kesilmiş bir yayın videosunu sordu (28.05.2019).
 - **Ne yaptı:** Tamamını izletmek istedi, esnaf yanaşmadı; iftira atılamayacağını söyledi: "Bana da atamaz". Sonra konuşmanın tamamını sosyal medyada yayımladı `[SAHA]` `[KENDİ-BEYAN]` (Diken, 28.05.2019).
-- **Sonuç:** An iknayla değil gerilimle bitti; iktidara yakın medya ve Bakan Soylu tokat attığını öne sürdü `[İKTİDAR-BEYAN]` `[İDDİA]`. Temasın yönü yayınlarda çelişiyor `[TEYİTSİZ]`.
+- **Sonuç:** An iknayla değil gerilimle bitti; iktidara yakın medya ve Bakan Soylu tokat attığını öne sürdü `[İKTİDAR-BEYAN]` `[İDDİA]`. Temasın yönü yayınlarda çelişiyor (BirGün; Diken).
 - **Kalıp `[ÇIKARIM]`:** `[aday]`: Tamamını birlikte izleyelim. İstemiyorsa bırak, kaydı yayımla.
 - **Bedeli:** Sertleşen ton ve fiziksel temas kamerada her yöne çekilir. Bu yan kopyalanmaz.
 
 ### SH05. Söz verme
-- **Olgu:** Sultanbeyli pazarında oy vermeyeceğini söyleyen yaşlı bir seçmenden oy yerine dua istedi, kazanınca geleceğine söz verdi (16.01.2019) `[SAHA]` `[TEYİTSİZ]` (Karar, 01.2019). 06.08.2019'da evine gitti ve bunu paylaştı `[KENDİ-BEYAN]` (Diken, 06.08.2019).
+- **Olgu:** 06.08.2019'da kampanyada karşılaştığı bir seçmenin evine gitti ve bunu paylaştı. `[KENDİ-BEYAN]` (Diken, 06.08.2019)
 - **Kalıp `[ÇIKARIM]`:** Sözü küçük, tarihli ve kendi elinde olan bir şeye ver; yaz, tut, göster. Örnek: `[aday]`: Çözeceğime söz veremem; cuma günü ne öğrendiğimi size söyleyeceğim.
 - **Sınır:** Tutulmayan küçük söz büyük vaatten daha çabuk hatırlanır. `[İHTİYAT]` Oy karşılığı menfaat vaadi ve dağıtımı yapılmaz (HUKUKI-CERCEVE.md).
 
@@ -49,14 +49,14 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 - **Sınır:** Kalabalık çekiyor diye cümle ortasında dönmek önceki beş dakikayı siler.
 
 ### SH07. Reddeden seçmen: uzatılmayan el, "oy vermem"
-- **Olgu:** Elini sıkmayı reddeden, AKP'li görünen bir kişi karşısında sakin kaldığı aktarıldı `[TEYİTSİZ]` (France24, 19.06.2019).
+- **Olgu:** Doğrulanmış kayıt yok.
 - **Kalıp `[ÇIKARIM]`:** Eli geri çek; ısrar, ikna turu, iğneli söz yok. Oyu isteme listesinden çıkar, insanı selam listesinde tut. Örnek: `[aday]`: Anlıyorum. Yine de kolay gelsin; bir derdiniz olursa dinlerim.
 - **Sınır:** Reddeden kişi yakın çekime alınmaz, paylaşılmaz. Kazanma hikâyesine çevirmek için peşinden gidilmez.
 
 ## 2. Ev, esnaf, pazar, durak, genç, yaşlı, rakip standı
 
 ### SH08. Ev ziyareti
-- **Olgu:** Okulu bırakmış seyyar satıcı bir genci ikinci kampanya açılışında anlattı; utandığını söyledi, ekibi diploma için yardım etti, aileye iftara gitti `[DIŞ]` (Journal of Democracy, 04.2020). Piyangodan metrobüs hayali kuran bir yurttaşla metrobüse bindi, evinde iftara katıldı `[TEYİTSİZ]` (Euronews TR, 01.01.2019).
+- **Olgu:** Okulu bırakmış seyyar satıcı bir genci ikinci kampanya açılışında anlattı; utandığını söyledi, ekibi diploma için yardım etti, aileye iftara gitti `[DIŞ]` (Journal of Democracy, 04.2020).
 - **Kalıp `[ÇIKARIM]`:** Tek kişi, kişisel sorumluluk cümlesi, ev ziyareti, takip.
 - **Sınır:** Davetsiz kameralı giriş yok. `[İHTİYAT]` İsim, yoksulluk ve ev içi görüntüsü yazılı izin ister; yardım seçim malzemesi ve oy karşılığı yapılmaz (HUKUKI-CERCEVE.md).
 
@@ -72,7 +72,7 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 - **Sınır:** Yalnız şakaya şakayla. Öfkeyle gelen suçlamaya kelime oyunu alay gibi duyulur.
 
 ### SH11. Pazar: tezgâh ve iş yapmak
-- **Olgu:** Önlük takıp tezgâhta satış yaptığı haberleştirildi `[TEYİTSİZ]` (Karar, tarih görülmedi). Bir pazarda yurttaşların yardım çağrısıyla karşılandı `[TEYİTSİZ]` (Cumhuriyet, tarih görülmedi).
+- **Olgu:** Zeytinburnu'nda semt pazarında önlük takıp tezgâha geçti. Fatih Karagümrük pazarında yurttaşların yardım çağrısıyla karşılandı. `[SAHA]` (Karar, 01.03.2022; BirGün, 18.07.2022).
 - **Kalıp `[ÇIKARIM]`:** Bir iş yapacaksan sohbet de sürsün; tezgâh sahibinin müşterisini engelleme.
 - **Sınır:** Tek kare için takılan önlük kostüm olur. Pazarlıkla, tartıyla, hijyenle dalga geçilmez.
 
@@ -82,7 +82,7 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 - **Sınır:** Kaçamayan kişiye uzun konuşma baskıdır.
 
 ### SH13. Genç ve çocuk
-- **Olgu:** Konya'da bir kafede gençlerle eğitim konuştu `[TEYİTSİZ]` (Halk TV). Otobüste sloganı söyleyen çocuğu kısa bir onayla karşıladığı aktarıldı `[TEYİTSİZ]` (BirGün). Eğilme ya da soruya soruyla dönme alışkanlığı için gözlem yoktur.
+- **Olgu:** Doğrulanmış kayıt yok. Eğilme ya da soruya soruyla dönme alışkanlığı için gözlem yoktur.
 - **Kalıp `[ÇIKARIM]`:** Gence önce sor, öğüt verme. Çocukla göz hizasına in; sözünü düzeltme, büyütme.
 - **Sınır:** `[İHTİYAT]` Veli izni olmadan yakın plan, ad ve kucağa alma yok.
 
@@ -97,7 +97,7 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 - **Sınır:** Kalabalıkla gidilirse baskın gibi görünür: en çok iki kişiyle. Stand istemiyorsa selam verip geç.
 
 ### SH16. İbadet yeri
-- **Olgu:** Christchurch saldırısı kurbanları için Eyüpsultan'da Yasin okudu (03.2019); eleştiri aldı `[TEYİTSİZ]` (Memurlar, 03.2019). Alibeyköy Cemevi'nde Muharrem iftarında Hz. Ali'ye atfederek "Devletin dini adalettir" sözünü aktardı `[KENDİ-BEYAN]` (Diken, 02.09.2019; tek kaynak). Cuma namazı ve mahalle iftarlarına katıldı `[DIŞ]` (Journal of Democracy, 04.2020).
+- **Olgu:** Christchurch saldırısı kurbanları için Eyüpsultan'da Yasin okudu (03.2019) (Memurlar, 03.2019). Alibeyköy Cemevi'nde Muharrem iftarında Hz. Ali'ye atfederek "Devletin dini adalettir" sözünü aktardı `[KENDİ-BEYAN]` (Diken, 02.09.2019; tek kaynak). Cuma namazı ve mahalle iftarlarına katıldı `[DIŞ]` (Journal of Democracy, 04.2020).
 - **Kalıp `[ÇIKARIM]`:** Yalnız gerçekten yaptığın ibadeti yap; kamera uzakta, siyasi söz kapıdan sonra; farklı inanç mekânına hak diliyle gir.
 - **Sınır:** `[İHTİYAT]` Seçimde bir kez görünmek samimiyet sorusu doğurur; dinî kimlik araca çevrilmez. Taziye ve düğün davranışına dair güvenilir kayıt yoktur.
 
@@ -105,23 +105,23 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 
 ### SH17. Giriş: resmiyetten sahaya
 - **Kalıp `[ÇIKARIM]`:** Resmî ortam ve yayında ceket ve kravat; sahada gömlek, sıvanmış kol. İlk cümle yerin adı ve oradaki insanlar; rakip sonra.
-- **Olgu:** 29.10.2019 kutlamasında sahne önünde kalabalıkla durduğu aktarıldı `[TEYİTSİZ]` (İndigo, 10.2019).
+- **Olgu:** Doğrulanmış kayıt yok.
 - **Sınır:** Miting girişinin yürüyüşü, müziği, ilk cümlesi için sistematik kayıt yoktur `[TEYİTSİZ]`.
 
 ### SH18. Kravat ve kol anı
 - **Durum:** 06.05.2019, Beylikdüzü, iptal akşamı.
-- **Ne yaptı:** Kapanıştan hemen önce kravatı çıkardı, gömlek kollarını sıvadı, hafif gülümsedi `[SAHA]` (Cumhuriyet, 13.05.2019). Ceketin de çıkarıldığı anlatılır; ayrıntı yayınlarda ayrışıyor `[TEYİTSİZ]`.
-- **Sonuç:** Hareket anın simgesi oldu; yıllar sonra aynı yerde yinelendi `[TEYİTSİZ]` (Gazete Birlik).
+- **Ne yaptı:** Kapanıştan hemen önce kravatı çıkardı, gömlek kollarını sıvadı, hafif gülümsedi `[SAHA]` (Cumhuriyet, 13.05.2019).
+- **Sonuç:** Beş yıl sonra aynı yerde hareketi yineledi. `[SAHA]` (Gazete Birlik, 2024).
 - **Kalıp `[ÇIKARIM]`:** Gerçek dönüm anında, tek, görünür hareket; anlamı yas değil işe başlamak.
-- **Sınır:** Sipariş üzerine yapılırsa numaraya döner. 2023'te kalabalık ceket için tezahürat yaptı `[TEYİTSİZ]` (Medyascope, 23.06.2023); jestin tek başına yetip yetmeyeceği de soruldu `[TEYİTSİZ]` (Medyascope, 07.01.2024).
+- **Sınır:** Sipariş üzerine yapılırsa numaraya döner. `[ÇIKARIM]`
 
 ### SH19. Otobüs üstü ve eldeki yükselti
-- **Olgu:** 2022 Doğu Karadeniz turunda ilçe ilçe durup otobüs üstünden konuştu; Fındıklı'da kalabalık miting boyutuna ulaştı `[SAHA]` (Alçı, Habertürk, 05.05.2022). Kuzguncuk'taki izdihamda bir çiçekliğin üstüne çıkıp konuştu `[TEYİTSİZ]` (Diken, tarih görülmedi).
+- **Olgu:** 2022 Doğu Karadeniz turunda ilçe ilçe durup otobüs üstünden konuştu; Fındıklı'da kalabalık miting boyutuna ulaştı `[SAHA]` (Alçı, Habertürk, 05.05.2022).
 - **Kalıp `[ÇIKARIM]`:** Sahne yoksa güvenli bir yükselti, kısa konuşma, inince yine tek kişiyle temas.
 - **Sınır:** `[İHTİYAT]` Sağlam olmayan yükselti, trafik ve ezilme riski konuşmadan önce gelir; izin ve toplantı kuralları (HUKUKI-CERCEVE.md).
 
 ### SH20. Kalabalıkla etkileşim
-- **Olgu:** Mitingde yanına çağırdığı gençlerle göz teması kurdu `[DIŞ]` (Kılıçeri, bianet, 30.06.2019). Koşarak gelen bir genç için otobüsü durdurduğu, sonra onu kalabalıkta tanıdığı gencin kendisince anlatıldı `[DIŞ]` `[TEYİTSİZ]` (BirGün, 25.06.2019). Gencin sözü kampanya sloganına dönüştü `[SAHA]` (Gerçek Gündem, 25.06.2019).
+- **Olgu:** Mitingde yanına çağırdığı gençlerle göz teması kurdu `[DIŞ]` (Kılıçeri, bianet, 30.06.2019). Otobüsün ardından koşan genç o anı kendisi anlattı `[DIŞ]` (BirGün, 25.06.2019). Gencin sözü kampanya sloganına dönüştü `[SAHA]` (Gerçek Gündem, 25.06.2019).
 - **Kalıp `[ÇIKARIM]`:** Kalabalığın içinden bir sesi duy, adıyla an (izinle), cümlesini geri ver.
 - **Sınır:** Sahneye çıkan yurttaş dekor değildir; hikâyesi ya da talebi olsun. Önceden ayarlanmış "kendiliğinden" an yapılmaz.
 
@@ -172,19 +172,19 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 ### SH27. Kesilen ya da biten yayın
 - **Olgu:** CNN Türk'te iki ayrı olay var: 13.03.2019'da yanıtı sürerken yayın Erdoğan'ın konuşmasına bağlandı; 20.05.2019'da israf rakamlarını anlatırken program yarım saat erken bitirildi, kanal süre karşılaştırmasıyla yanıt verdi `[SAHA]` (bianet, 03.2019; Diken ve BirGün, 05.2019). Rakamlar İmamoğlu'nun iddiasıdır `[İDDİA]`.
 - **Kalıp `[ÇIKARIM]`:** En güçlü bilgiyi ilk dakikalarda söyle; tek kapanış cümlesi cebinde dursun.
-- **Sınır:** Kesintiye hakaretle karşılık haberi kesintiden koparır. Dost kanalda da rahatlık sert cümle çıkarabilir (Halk TV yayını, 12.2020: iktidara yakın basın hakaret diye verdi `[İKTİDAR-BEYAN]` `[TEYİTSİZ]`).
+- **Sınır:** Kesintiye hakaretle karşılık haberi kesintiden koparır. Dost kanalda da rahatlık sert cümle çıkarabilir `[ÇIKARIM]`.
 
 ## 5. Gerilim ve saldırı anı
 
 ### SH28. Erzurum, 07.05.2023: güvenlik önce, sonra söz
-- **Durum:** Otobüs üstünde konuşurken taş atıldı `[TEYİTSİZ]` (Medyascope, 07.05.2023).
-- **Ne yaptı:** Korumalar içeri aldı, konuşmayı içeriden sürdürdü; kalabalık taşlandığı için kısa sürede kestiğini söyledi, polisi hareketsizlikle suçladı `[KENDİ-BEYAN]` `[İDDİA]` `[TEYİTSİZ]` (Sözcü, 05.2023).
-- **Sonuç:** Yaralı sayısı yayınlarda farklı. Valilik ve hükümet tarafı tahrik ve "tiyatro" nitelemeleriyle karşı anlatı kurdu `[İKTİDAR-BEYAN]` `[TEYİTSİZ]` (bianet, 05.2023).
+- **Durum:** Otobüs üstünde konuşurken taş atıldı `[SAHA]` (Medyascope, Cumhuriyet, 07.05.2023).
+- **Ne yaptı:** Korumalar içeri aldı, konuşmayı içeriden sürdürdü; kalabalık taşlandığı için kısa sürede kestiğini söyledi, polisi hareketsizlikle suçladı `[KENDİ-BEYAN]` `[İDDİA]` (Sözcü, 05.2023).
+- **Sonuç:** Yaralı sayısı yayınlarda farklı. Hükümet tarafı sorumluluğu İmamoğlu'na yükleyen karşı anlatı kurdu `[İKTİDAR-BEYAN]` (bianet, 05.2023).
 - **Kalıp `[ÇIKARIM]`:** 1) Geri çekil. 2) Kalabalığa sakin ol ve çıkış yönü söyle. 3) Yaralıyı ve sağlık ekibini sor. 4) Sorumlu kurumu adıyla göreve çağır. 5) Bitir.
 - **Bedeli:** Devam etmek cesaret görünür, yaralanma sorumluluğu doğurur. Karşı kalabalığa slogan attırılmaz.
 
 ### SH29. Sahada tartışma ve koruma davranışı
-- **Olgu:** Korumaların bir yurttaşı darp ettiği iddiası çıktı `[İKTİDAR-BEYAN]` `[İDDİA]` `[TEYİTSİZ]` (Ensonhaber). Bir çocuğu tokatladığı iddiasına (İçişleri Bakanı Soylu) 29.05.2019'da Zeytinburnu pazarında verdiği yanıt: "Bazı insanların görme bozukluğu olabilir." `[KENDİ-BEYAN]` (Diken, 05.2019).
+- **Olgu:** Bir çocuğu tokatladığı iddiasına (İçişleri Bakanı Soylu) 29.05.2019'da Zeytinburnu pazarında verdiği yanıt: "Bazı insanların görme bozukluğu olabilir." `[KENDİ-BEYAN]` (Diken, 05.2019).
 - **Kalıp `[ÇIKARIM]`:** Koruma ve gönüllüye yazılı temas kuralı; itişme olursa aynı gün aday arar, tam kaydı saklar.
 - **Sınır:** İğneli yanıt destekçiyi güldürür, olaydaki kişiyi ve tereddütlü izleyiciyi uzaklaştırabilir.
 
@@ -207,7 +207,7 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 - **Sınır:** Gözlük, renk ve ayakkabı için kaynaklı analiz yoktur `[TEYİTSİZ]`. Kriz yerinde "kahraman" kıyafeti tartışma doğurur.
 
 ### SH32. Eşlik, kadraj, ekip
-- **Olgu:** İlçe adayıyla yan yana gezme ve yurttaşın cümlesini kendi ağzından kameraya geçirme için sistematik kayıt yoktur. 2019'da halk buluşması videoları ilçe ilçe temasın belgesi oldu `[TEYİTSİZ]` (Serbestiyet).
+- **Olgu:** İlçe adayıyla yan yana gezme ve yurttaşın cümlesini kendi ağzından kameraya geçirme için sistematik kayıt yoktur.
 - **Kalıp `[ÇIKARIM]`:** Üç görevli yeter: güvenlik ve yol, not alan, çeken. Yerel sorumlu tanıştırır, araya girmez. Kadraj göz hizasında; koruma duvarı görünmez. Kadın kadro sahnede ve sahada konuşan olsun.
 - **Sınır:** `[İHTİYAT]` Not defterindeki telefon ve şikâyet kişisel veridir; izin ve saklama kuralı gerekir (HUKUKI-CERCEVE.md).
 
@@ -246,7 +246,7 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 - **Sınır:** Kalabalığın hoşuna giden söz karşı mahallede kalır.
 
 ### SH38. Soranı sorgulamak ve etiketlemek
-- **Olgu:** Balık yemeğini soran bir gence karşı tarafın diliyle konuşmamasını söylediği aktarıldı (01.2022) `[TEYİTSİZ]` (kaynak adresi yok).
+- **Olgu:** Doğrulanmış kayıt yok.
 - **Yapma `[ÇIKARIM]`:** "Seni kim gönderdi" ya da parti etiketi. Soruyu yanıtla; bilmiyorsan döneceğin günü söyle.
 - **Sınır:** Kışkırtma gerçekten olabilir; yine de yanıt kameradaki herkes içindir.
 
@@ -255,6 +255,6 @@ Aşağıdaki altı adım modelin dizgisidir `[ÇIKARIM]`. Açılış cümlesi, i
 - **Sınır:** Çekim tümden yasaklanırsa temas duyulmaz; izinli ve az çekim yeter.
 
 ### SH40. Kriz anında yanlış yerde görünmek
-- **Olgu:** 01.2020'de deprem bölgesi ziyaretinden sonra kayak tatili görüntüleri tepki aldı; planlı olduğunu savundu: "Biz burada bir eğlence, kutlama yapmıyoruz." `[KENDİ-BEYAN]` (Diken, 30.01.2020; tek kaynak). 24.01.2022 kar krizinde büyükelçiyle balık yemeği görüntüsü çıktı; bilgi parça parça doğrulandı `[SAHA]` `[TEYİTSİZ]` (Serbestiyet, 01.2022), mağdurlardan özür diledi `[KENDİ-BEYAN]` `[TEYİTSİZ]` (Sözcü, 01.2022).
+- **Olgu:** 01.2020'de deprem bölgesi ziyaretinden sonra kayak tatili görüntüleri tepki aldı; planlı olduğunu savundu: "Biz burada bir eğlence, kutlama yapmıyoruz." `[KENDİ-BEYAN]` (Diken, 30.01.2020; tek kaynak). 24.01.2022 kar krizinde büyükelçiyle balık yemeği görüntüsü çıktı; bilgi parça parça doğrulandı `[SAHA]` (Sözcü, 01.2022), mağdurlardan özür diledi `[KENDİ-BEYAN]` (Sözcü, 01.2022).
 - **Yapma `[ÇIKARIM]`:** Kriz sürerken tatil ve davet yok. Sorulunca neredeydim, ne yapıldı, hatam ne: tek seferde. "Hata yok" savunması olayı uzatır.
 - **Sınır:** Sahaya gitmek kurtarmayı engelliyorsa koordinasyon yerinde görün ve gerekçeyi söyle. Kriz tonu için KRIZ-VE-BASKI.md.

@@ -23,7 +23,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 ### HE02. Sel sırasında tatil: 2019 ve 2022
 - **Ne oldu:** 17.08.2019'da Bodrum'da, Temmuz 2022 selinde şehir dışında tatildeydi.
 - **Kim, ne dedi:** Erdoğan 2019'da alay etti `[İKTİDAR-BEYAN]`; Kübra Par 2022'deki iletişim hatalarını sıraladı (Diken, 13.07.2022).
-- **Yanıtı:** 2019'da meteoroloji uyarılarını gösterdiği aktarıldı, özür bulunamadı `[TEYİTSİZ]`; 2022'de ekipleri yönettiğini anlattı: "Üç yıldır altyapı çalışması yaptığımız hiçbir noktada sorun yaşanmadı." (Diken, 10.07.2022). 3 yılda 4 tatil, 20 gün olduğunu savundu (BirGün).
+- **Yanıtı:** 2019 için özür bulunamadı; 2022'de ekipleri yönettiğini anlattı: "Üç yıldır altyapı çalışması yaptığımız hiçbir noktada sorun yaşanmadı." (Diken, 10.07.2022). 3 yılda 4 tatil, 20 gün olduğunu savundu (BirGün).
 - **Bedeli:** Aynı eleştiri tekrarlandı; oy etkisi ölçülmedi.
 - **Taklit:** Hayır. **Düzeltilmiş `[ÇIKARIM]`:** Uyarı günü yerinde ol; değilsen dönüş saatini söyle, savunmayı tatil hakkından kurma (KB05).
 - **Erken belirti `[ÇIKARIM]`:** Meteoroloji uyarısı yayımlanmış, program değişmemiş, vekil adı belli değil. *[aday]: Geç kaldım, özür dilerim. Dönüyorum, saat sekizde koordinasyon noktasındayım.*
@@ -47,7 +47,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 ### HE05. Karadeniz otobüsü, Mayıs 2022
 - **Ne oldu:** Gezide iktidara yakın gazeteciler (Nagehan Alçı, Ertuğrul Özkök) ağırlandı; kendi seçmeninden tepki geldi.
 - **Kim, ne dedi:** Seçmen ve gazeteciler davetli seçimini eleştirdi. Masrafı kimin ödediği çelişkili: mecliste kamu parası harcanmadığı söylendi; gazeteci Özlem Gürses İBB ödedi dedi `[İDDİA]`.
-- **Yanıtı:** 6.05'te eleştirenlere "Ama bu kardeşiniz için vız gelir tırıs gider" (Cumhuriyet, 6.05.2022); 7.05'te yalnız bu cümle için özür: "O yanlış kurduğum laflar için özür diliyorum altını çizeyim." (bianet, 7.05.2022). Parmak sallama aktarımı `[TEYİTSİZ]`.
+- **Yanıtı:** 6.05'te eleştirenlere "Ama bu kardeşiniz için vız gelir tırıs gider" (Cumhuriyet, 6.05.2022); 7.05'te yalnız bu cümle için özür: "O yanlış kurduğum laflar için özür diliyorum altını çizeyim." (bianet, 7.05.2022).
 - **Bedeli:** Ölçülmedi.
 - **Taklit:** Hayır (üslup); şartlı evet (ertesi gün özür). **Düzeltilmiş `[ÇIKARIM]`:** Davetli ve ödeme bilgisi geziden önce açıklanır; kendi seçmeninin itirazına soru olarak yanıt verilir.
 - **Erken belirti `[ÇIKARIM]`:** Eleştiri kendi seçmeninden geliyor ve ilk tepki savunma. *[aday]: Kırdığınız nokta bu, haklı olduğunuz yeri söylüyorum.*
@@ -61,7 +61,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Erken belirti `[ÇIKARIM]`:** Heyet büyüyor, amaç tek cümlede anlatılamıyor. *[aday]: Listede kim var, kim ödüyor, işte burada.*
 
 ### HE07. Meclis ve yurttaşa sert karşılık
-- **Ne oldu:** Kasım 2024 mecliste bir üyeye "Bağırma oradan!" dedi (gazetebirlik, 26.11.2024) (tek kaynak); aynı kayıtta hakaret sözleri doğrulanmadı `[TEYİTSİZ]`. Ses tonu üzerine yurttaşa yanıtı ve Portakal eleştirisi `[TEYİTSİZ]`. Şubat 2020'de bir üyeye küfrettiği AKP iddiasıdır `[İDDİA]`.
+- **Ne oldu:** Kasım 2024 mecliste bir üyeye "Bağırma oradan!" dedi (gazetebirlik, 26.11.2024) (tek kaynak); aynı kayıtta hakaret sözleri doğrulanmadı. Şubat 2020'de bir üyeye küfrettiği AKP iddiasıdır `[İDDİA]`.
 - **Kim, ne dedi:** AKP sözcüsü tahammülsüz ve saldırgan dedi `[İKTİDAR-BEYAN]`.
 - **Yanıtı:** Olay bazında doğrulanmış özür bulunamadı.
 - **Bedeli:** Ölçülmedi.
@@ -101,7 +101,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Erken belirti `[ÇIKARIM]`:** Yanıtta ikinci ve üçüncü bir konu açılıyor. Süre sınırı konur.
 
 ### HE12. İşten çıkarmalar
-- **Ne oldu:** 2019'da İBB'de binlerce kişi işten çıkarıldı (kendi tarafı yaklaşık 2.000+, işçiler daha yüksek) `[TEYİTSİZ]`, oturma eylemi oldu; 2021-22 güvenlik soruşturması kaynaklı çıkarmalar; 28.07.2022 eyleminde hukuki destek sözü verilip terk edildiği söylendi `[İDDİA]`.
+- **Ne oldu:** 2019'da İBB'de işten çıkarmalar eleştirildi, oturma eylemi oldu `[İDDİA]`; 2021-22 güvenlik soruşturması kaynaklı çıkarmalar; 28.07.2022 eyleminde hukuki destek sözü verilip terk edildiği söylendi `[İDDİA]`.
 - **Kim, ne dedi:** İşçiler ve sendikal çevreler; İktidar tarafı kadrolaşma ve 557 iddiasını öne sürdü `[İKTİDAR-BEYAN]`.
 - **Yanıtı:** Ekibinden Şahan yasal zorunluluk dedi `[KENDİ-BEYAN]`.
 - **Bedeli:** Ölçülmedi.
@@ -156,7 +156,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 
 ### HE18. Erken üstünlük duyurusu, 14 Mayıs 2023
 - **Ne oldu:** Yavaş'la AA'ya karşı önde olunduğu açıklandı, sonuç ikinci tura kaldı (KB23).
-- **Kim, ne dedi:** İktidar ve basın eleştirdi `[İKTİDAR-BEYAN]`; özeleştiri bulunamadı. 11.05 mitingindeki aşırı güvenli dil aktarımı `[TEYİTSİZ]`.
+- **Kim, ne dedi:** İktidar ve basın eleştirdi `[İKTİDAR-BEYAN]`; özeleştiri bulunamadı.
 - **Yanıtı:** İftiralar ve AA'ya işaret.
 - **Bedeli:** Güven kaybı ölçülmedi.
 - **Taklit:** Hayır. **Düzeltilmiş `[ÇIKARIM]`:** Sandık oranı ve kaynak olmadan üstünlük yok; yanılınca ertesi gün sayıyla düzelt.
@@ -173,7 +173,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 ### Akademiden
 
 ### HE20. Popülist oyun kitabı okuması
-- **Ne oldu:** Kalelioğlu (Turkish Studies, 2026) başarıyı Erdoğan'ın popülist yöntemini taklide bağladı `[DIŞ]` `[TEYİTSİZ]` (yalnız özet).
+- **Ne oldu:** Kalelioğlu (Turkish Studies, 2026) başarıyı Erdoğan'ın popülist yöntemini seçerek taklit etmeye ve “halk”, “adalet” gibi kavramlara yeni anlam yüklemeye bağlıyor `[DIŞ]` (yalnız özet).
 - **Kim, ne dedi:** Aynı kaynak. Karşıt: Wuthrich ve Ingleby (JoD, 2020) radikal sevgi dilini olumlu okudu `[DIŞ]`.
 - **Yanıtı:** Yok.
 - **Bedeli:** Akademik tartışma.
@@ -181,7 +181,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Erken belirti `[ÇIKARIM]`:** Kalabalık dili güçlü, kurumsal taahhüt (denetim, hesap, yetki paylaşımı) yok.
 
 ### HE21. İki katmanlı dil
-- **Ne oldu:** Way, McLoughlin, İnceoğlu (JLP, 2025/2026) popülizm ile otoriter popülizmi ayırdı `[DIŞ]` `[TEYİTSİZ]` (özet). İBB döneminde 16 milyon dili ile dar bir azınlık dili arasında gerilim görülebilir `[ÇIKARIM]`.
+- **Ne oldu:** İBB döneminde 16 milyon dili ile dar bir azınlık dili arasında gerilim görülebilir `[ÇIKARIM]`.
 - **Yanıtı:** Yok.
 - **Bedeli:** Ölçülmedi.
 - **Taklit:** Şartlı. **Düzeltilmiş `[ÇIKARIM]`:** Karşı tarafı eleştirirken karar vericiyi hedefle, seçmenini değil.
@@ -233,7 +233,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Erken belirti:** Gazeteci ya da seçmen aynı soruyu ikinci kez soruyor: tam olarak ne yapacaksınız?
 
 ### HE30. Çift kamu gerilimi
-- **Dayanak:** Kürt ve milliyetçi seçmen aynı cümleyi farklı okur: Rawest aktarımında İstanbul Kürtlerinde kesin oy %33,4, asla %31,4 (tarih Kasım 2023 ya da Mart 2024 `[TEYİTSİZ]`, KN08); Yeni Yaşam barış söyleşisi (16.12.2026). Doğrudan muğlaklık eleştirisi bulunamadı.
+- **Dayanak:** Kürt ve milliyetçi seçmen aynı cümleyi farklı okur `[ÇIKARIM]`; Yeni Yaşam barış söyleşisi (16.12.2026). Doğrudan muğlaklık eleştirisi bulunamadı.
 - **Koşul:** İki kitleye iki ayrı söz verilmez; tek ilke, örnekle anlatılır.
 - **Erken belirti:** Aynı gün iki kitleye verilen mesajlar yan yana konunca çelişiyor.
 

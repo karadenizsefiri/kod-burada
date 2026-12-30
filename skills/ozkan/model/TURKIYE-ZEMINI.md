@@ -46,7 +46,7 @@ Veri kesim tarihi: 25 Aralık 2026. Model: `MODEL.md` (İ, A, K kodları oradan)
 | T06 | En uzak parti olarak HDP %40 (2015 %55, 2017 %53), AKP %23, CHP %14, MHP %8; en yakın AKP %34, CHP %22 | TurkuazLab (Erdoğan, Uyan-Semerci) 2020, n=4.006 yüz yüze, https://bianet.org/haber/demokrasiye-en-buyuk-tehdit-duygusal-siyasal-kutuplasma-236430 | O | Ret tavanı olan partiyle görünürlük maliyeti hesaplanır |
 | T07 | Konu ayrışması: Ayasofya AKP %86, MHP %82, CHP %34; anadilde eğitim HDP %91, AKP/CHP/İYİ %30, MHP %21 | Aynı 2020 araştırması, https://bianet.org/haber/demokrasiye-en-buyuk-tehdit-duygusal-siyasal-kutuplasma-236430 | O | Bu başlıklar koalisyonu böler; gündemi geçim ve hizmette tut (İ4) |
 | T08 | Muhafazakârlık seçmen tercihinde yapısal etken [İHTİYAT] [TEYİTSİZ] | Çarkoğlu, Kalaycıoğlu 2009, https://research.sabanciuniv.edu/11638 | D | Dine ve aileye saygı dili; taklit değil güvence |
-| T09 | Liste deneyinde seçmenin üçte birinden fazlası oy satın alma hedefi olduğunu ima etti (yasa dışı; kampanya aracı değil) | Çarkoğlu, Aytaç 2015, EPSR 7(4):547-566, saha 2011; tam adres notta yok | O | Rakipte görülürse hukuki süreç; kendin asla (A15) |
+| T09 | Liste deneyinde seçmenin üçte birinden fazlası oy satın alma hedefi olduğunu ima etti (yasa dışı; kampanya aracı değil) | Çarkoğlu, Aytaç 2015, EPSR 7(4):547-566, saha 2011; açık adres yok | O | Rakipte görülürse hukuki süreç; kendin asla (A15) |
 | T10 | İstanbul yenileme öncesi: 2018 AKP seçmeninin %6,25'i 31 Mart'ta İmamoğlu'na, CHP seçmeninin %2'si Yıldırım'a oy verdiğini söyledi; MHP'den anlamlı geçiş yok | Saha 7-18.06.2019, 37 ilçe, n=1.019, beş akademisyen, https://bianet.org/haber/kuskun-secmen-23-haziran-da-umutla-sandiga-gitti-215417 | O | Geniş tabanlı kazanmada küçük geçiş yeter; hedef sayısını gerçekçi koy |
 | T11 | Aynı saha: gündem ekonomi %31, işsizlik %15, pahalılık %8; İstanbul için trafik %35, göç %13; "en iyi çözer" CHP %38, AKP %32; en belirleyici etken partizanlık | https://bianet.org/haber/kuskun-secmen-23-haziran-da-umutla-sandiga-gitti-215417 | O | Yerel yarışta yerel sorun sahipliği (İ4) |
 | T12 | KONDA: 18-32 yaşta İmamoğlu %37'den %58'e, Yıldırım %36'dan %30'a; üniversite mezununda %48'den %64'e; MHP seçmeninde Yıldırım yaklaşık yarıdan üçte bire | https://indigodergisi.com/2019/07/imamoglu-ile-yildirim-oy-dagilimi-konda | O | Genç ve eğitimli kesimde hareket alanı; A2'de ayrı segment |
@@ -73,7 +73,7 @@ Ağırlık sırası `[ÇIKARIM]` (D): kimlik ve parti bağlılığı, sonra kutu
 | T22 | 31.03.2024 yerel | CHP %37,77, AKP %35,49 (NTV gayriresmî %98,49 sandık: 37,64 / 35,57) | O | https://bianet.org/haber/secimin-kazanani-chp-oldu-293679 |
 | T23 | 31.03.2024 katılım [TEYİTSİZ] | Bianet %78,55; NTV %78,32; resmî belediye başkanlığı yaklaşık %78,11, il genel meclisi %80,09 (arama özeti) | D | https://www.ntv.com.tr/turkiye/turkiye-genelinde-partilerin-oy-orani-31-mart-yerel-secimlerinde-hangi-parti-yuzde-kac-oy-aldi,bRawimS8LEahZorXTVCNHA |
 | T24 | 2024 seçmen sayısı [İHTİYAT] | 61,43 milyon kayıtlı, 47,71 milyon oy; 20 yılın en düşük katılımı | D | https://www.haberturk.com/secimlerde-son-20-yilin-en-dusuk-katilim-orani-3674230 |
-| T25 | 2023 AGİT/ODIHR [İHTİYAT] [TEYİTSİZ] | Gerçek seçenek ve yüksek katılım; taraflı medya dahil görevdekine haksız avantaj | D | https://www.osce.org/odihr/elections/turkiye/553963 |
+| T25 | 2023 AGİT/ODIHR | Gerçek seçenek ve yüksek katılım; taraflı medya dahil görevdekine haksız avantaj | O | https://www.osce.org/odihr/elections/turkiye/553963 |
 
 ### 4.2 Kararsızlar ve parti oyu (Aralık 2026 anketleri)
 
@@ -91,11 +91,11 @@ Ağırlık sırası `[ÇIKARIM]` (D): kimlik ve parti bağlılığı, sonra kutu
 
 | Kod | Ölçüm (saha) | Bulgu | Güven | Kaynak |
 |---|---|---|---|---|
-| T31 | Arayüz, 18-30, telefon, n=1.255, 27-31.07.2026 [TEYİTSİZ] | %40 geçinemiyor; siyasetle ilgili %22 + kısmen %34; %74 oy kullanmayı düşünüyor | D | https://www.nefes.com.tr/oy-verecekleri-2-parti-bunu-bilmeli-genclerin-anketi-aciklandi-154765 |
-| T32 | Aynı Arayüz [TEYİTSİZ] | Güven: TBMM %43, yargı %32, STK %32, belediye %29, medya %26, parti %23; hiçbiri %37 | D | https://www.nefes.com.tr/oy-verecekleri-2-parti-bunu-bilmeli-genclerin-anketi-aciklandi-154765 |
-| T33 | Aynı Arayüz [TEYİTSİZ] | "Sorunlarım gündemde değil" %65; ekonomi düzelse de AKP'ye vermem %45; senaryo: İmamoğlu %43,4, Erdoğan %29,5, kararsız %27 | D | https://www.nefes.com.tr/oy-verecekleri-2-parti-bunu-bilmeli-genclerin-anketi-aciklandi-154765 |
+| T31 | Arayüz, 18-30, telefon, n=1.255, 27-31.07.2026 | %40 geçinemiyor; siyasetle ilgili %22 + kısmen %34; %74 oy kullanmayı düşünüyor | D | https://www.nefes.com.tr/oy-verecekleri-2-parti-bunu-bilmeli-genclerin-anketi-aciklandi-154765 |
+| T32 | Aynı Arayüz | Güven: TBMM %43, yargı %32, STK %32, belediye %29, medya %26, parti %23; hiçbiri %37 | D | https://www.nefes.com.tr/oy-verecekleri-2-parti-bunu-bilmeli-genclerin-anketi-aciklandi-154765 |
+| T33 | Aynı Arayüz | "Sorunlarım gündemde değil" %65; ekonomi düzelse de AKP'ye vermem %45; senaryo: İmamoğlu %43,4, Erdoğan %29,5, kararsız %27 | D | https://www.nefes.com.tr/oy-verecekleri-2-parti-bunu-bilmeli-genclerin-anketi-aciklandi-154765 |
 | T34 | GoFor, Hakikat Adalet Hafıza Merkezi, 18-35, n=1.741, 47 il, Aralık 2025 | Barış mümkün %70,7, kaygılı %52,2, süreci destekliyor %50,7, dahil hissediyor %35,8; resmî dil Kürtçe %36 (ana dili Kürtçe olanlarda %76) | O | https://bianet.org/haber/gencler-baris-mumkun-ama-surecin-disinda-birakiliyoruz-320660 |
-| T35 | İlk kez oy kullanan [TEYİTSİZ] | Mayıs 2023: 4.904.672 (+277.646) ya da yaklaşık 7 milyon (tanım farkı); Mart 2024: 1.032.610 / 61.441.882; 2028 resmî sayı yok | D | turkiyegazetesi.com.tr haber 1028265 (arama özeti; tam adres notta yok) |
+| T35 | İlk kez oy kullanan [TEYİTSİZ] | Mayıs 2023: 4.904.672 (+277.646) ya da yaklaşık 7 milyon (tanım farkı); Mart 2024: 1.032.610 / 61.441.882; 2028 resmî sayı yok | D | turkiyegazetesi.com.tr haber 1028265 (arama özeti; açık adres yok) |
 
 Kürt, milliyetçi ve muhafazakâr seçmene dair ayrıntılı geçiş ölçümü yok; aktarım `[ÇIKARIM]`. Yavaş'ın MHP geçmişi ve DEM seçmeninin İstanbul davranışı için T15 satırındaki Carnegie kaynağı.
 
@@ -130,7 +130,7 @@ Kürt, milliyetçi ve muhafazakâr seçmene dair ayrıntılı geçiş ölçümü
 | T46 | 04-31.05.2018 | TRT Haber ana haber: Erdoğan 105 dk (%65), İnce 37, Akşener 14, Karamollaoğlu 5, Perinçek 2, Demirtaş 18 sn | Şeffaflık Derneği | O | https://bianet.org/haber/trt-erdogan-a-105-dakika-demirtas-a-18-saniye-ayirdi-197774 | Ana haberde eşit süre beklemeden plan yap |
 | T47 | 14-24.05.2018 | TRT1, TRT Haber, TRT 6: Erdoğan ve ittifakı yaklaşık 28 sa 28 dk, İnce/CHP 2 sa 51 dk | RTÜK verisi, CHP üyeleri derlemesi | O | https://www.evrensel.net/haber/353491/televizyonda-tek-adam-donemi | Muhalefet derlemesi olarak atıf ver |
 | T48 | 01.04-01.05.2023 | TRT Haber canlı: Erdoğan 32 sa 42 dk, Kılıçdaroğlu 32 dk 23 sn | CHP kontenjanı RTÜK üyeleri | O | https://www.karar.com/guncel-haberler/rtuk-uyeleri-inceledi-trt-haberde-erdogana-32-saat-kilicdarogluna-32-1748155 | Kendi kanalı, yerel yayın ve saha birinci plan |
-| T49 | 2023 | TRT-1 ve TRT Haber siyasal içeriğin %45'i Erdoğan ve Cumhur'a (ikincil aktarım) [İHTİYAT] [TEYİTSİZ] | ODIHR nihai rapor aktarımı | D | https://turkishminute.com/2023/10/02/turkeys-legal-framework-inadequate-for-fair-election-osce-report/amp/ | Rapor metninden teyit etmeden rakam verme |
+| T49 | 2023 | TRT-1 siyasal içeriğin %44'ünü, TRT Haber %45'ini Erdoğan ve Cumhur İttifakı'na ayırdı | ODIHR nihai raporu (metin okundu) | Y | https://cdn.osce.org/sites/default/files/f/documents/1/f/553966.pdf | Kamu yayıncısından eşit süre bekleme; kendi kanalını kur |
 | T50 | 17.04.2023 | CHP, TRT'nin Kılıçdaroğlu reklam filmini yayımlama talebine yanıt vermediğini öne sürüp suç duyurusu yaptı (iddia) | Diken | O | https://www.diken.com.tr/?p=1298922 | Ücretli reklam için de yedek mecra planı |
 | T51 | 2017 sonrası | YSK, KHK ile seçim döneminde yayınlara yaptırım yetkisinin kalktığını bildirdi | Diken | Y | https://www.diken.com.tr/?p=575194 | Dengesizliğe seçim döneminde hızlı yaptırım bekleme |
 
@@ -276,7 +276,7 @@ Bu tablonun kaynakları, atıf verilen `T` satırlarındaki adreslerdir.
 | Kod | Konu | Durum |
 |---|---|---|
 | T125 | 2024 katılımı | %78,11 / %78,32 / %78,55 / il genel meclisi %80,09; bir yazı "%90'dan %76'ya" diyor (https://journalofdemocracy.org/online-exclusive/how-turkeys-opposition-won-big). Resmî YSK tablosu görülmedi |
-| T126 | MHP'den İmamoğlu'na geçiş (2019) | Saha anketi "anlamlı geçiş yok" (bianet); karar/diken aktarımı %11'den %28'e [TEYİTSİZ]; Wuthrich ve Ingleby "MHP destekçilerinin yarıdan fazlası" (araç özeti, D) |
+| T126 | MHP'den İmamoğlu'na geçiş (2019) | Saha anketi "anlamlı geçiş yok" (bianet); Wuthrich ve Ingleby "MHP destekçilerinin yarıdan fazlası" (araç özeti, D) |
 | T127 | 2019'u ne açıklıyor | Kapsayıcı kampanya, ekonomi ve koordinasyon, partizanlık sürdü; hiçbiri kampanyanın payını ayırmıyor (Demirel-Pegg, Dusso denetlenmedi [TEYİTSİZ]: https://scholarworks.indianapolis.iu.edu/items/92483dd4-3316-477b-9e76-771ada7722e2) |
 | T128 | Lider etkisi | Ölçen çalışma bulunamadı |
 | T129 | Saha, TV reklamı, sandık ağının oy etkisi | Özkan'ın kampanyaları için yayımlanmış nedensel ölçüm yok; Türkiye'de sınırlı sayıda saha deneyi var (`E22`); yurt dışı bulguları aktarımda temkin |

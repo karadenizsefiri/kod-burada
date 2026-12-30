@@ -193,7 +193,7 @@ Bu dosya bağımsız analizdir: Otpor, CANVAS, öğrenci hareketi ya da adı ge�
 - Ders: Eğitimin etkisini vakanın diğer koşullarından ayrı ölçemezsin. `[ÇIKARIM]`
 
 ### KY22. Ukrayna, 2004 (Pora; düzey A/B)
-- Aktarılan: Otpor aktivisti Aleksandar Marić ziyaret etti; devrimin ithal edilemeyeceğini savundu. Sırbistan merkezli merkezin yardım ettiği haberi `[TEYİTSİZ]`. `[HAREKET-BEYAN]`
+- Aktarılan: Otpor aktivisti Aleksandar Marić ziyaret etti; devrimin ithal edilemeyeceğini savundu. (RFE/RL, Aralık 2004) `[HAREKET-BEYAN]`
 - Tuttu: Turuncu Devrim ve seçimin tekrarı; Nikolayenko, Pora'nın baskıya karşı koyduğunu aktarır. `[DIŞ]`
 - Tutmadı: Yöntemin katkısını ayrıştıran veri yok. `[ÇIKARIM]`
 - Ders: Yerel sahiplik olmadan dışarıdan reçete işlemez. `[ÇIKARIM]`
@@ -232,7 +232,7 @@ Bu dosya bağımsız analizdir: Otpor, CANVAS, öğrenci hareketi ya da adı ge�
 ### KY28. Zimbabve, 2002 sonrası (düzey A)
 - Aktarılan: CANVAS kuruluş kararının Zimbabvelilerle çalışırken alındığı anlatılır; Zvakwana ve Sokwanele 2002'den sonra "Yeter" dilini kullandı. `[HAREKET-BEYAN]` `[DIŞ]`
 - Tutmadı: Mayıs 2019'da Maldivler'deki atölyeden dönen yedi aktivist Harare havaalanında gözaltına alındı, devirme planı suçlamasıyla (20 yıla kadar ceza). `[İDDİA]` CANVAS reddetti `[HAREKET-BEYAN]`; hükümete yakın The Herald "yıkıcılık" çerçevesi kurdu `[İKTİDAR-BEYAN]`.
-- Sonuç: Davanın sonu bilinmiyor `[TEYİTSİZ]`; 2017 yönetim değişimi bu eğitimlere bağlanamaz. `[ÇIKARIM]`
+- Sonuç: Dava düştü, sanıklar mahkûm edilmedi `[DIŞ]` (ZimLive; NewsDay); 2017 yönetim değişimi bu eğitimlere bağlanamaz. `[ÇIKARIM]`
 - Ders: Yurt dışı eğitimi katılımcıya hukuki risk yükleyebilir; açık ve yasal yapılmalı. `[İHTİYAT]` `[ÇIKARIM]`
 
 ### KY29. Burma (Myanmar), 2000'ler (düzey A)
@@ -271,7 +271,7 @@ Bu dosya bağımsız analizdir: Otpor, CANVAS, öğrenci hareketi ya da adı ge�
 # III. Eleştiriler ve tartışmalar
 
 ### KY35. Finansman ve şeffaflık
-- Beyan: Atölyelerin ücretsiz olduğu, giderin yaklaşık yarısını Đinović'in karşıladığı ve devlet fonu alınmadığı aktarılır (Wikipedia). `[TEYİTSİZ]`
+- Beyan: Giderin yaklaşık yarısını Đinović'in karşıladığı ve hükümetlerden fon kabul edilmediği aktarılır (Wikipedia). `[HAREKET-BEYAN]`
 - Karşı bilgi: CANVAS, Gürcistan'da East-West Management Institute ile USAID fonlu bir sivil toplum programında yaklaşık iki yıl çalıştığını kendisi yazdı (02.10.2023); 17 milyon dolar programın toplamıdır, CANVAS payı değil. `[HAREKET-BEYAN]`
 - Sınır: Resmî sitede finansman ayrıntısı yok, bağış düğmesi var. `[SAHA]`
 - Ders: Destek, fon ve ortaklıkları baştan yayımla. `[ÇIKARIM]`

@@ -245,7 +245,7 @@ Etiketler: `[HAREKET-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA
 - **Risk:** Yasa dışı gizlenme yöntemi arama; yasal korunma ve avukat.
 
 ### DJ37. Gözetim iddialarını iddia diliyle anlat
-- **Nerede:** Amnesty, BIA görüşmeleri sırasında telefonlara casus yazılım bulaştığını raporladı `[İDDİA]` (Aralık 2024). Citizen Lab iki kişide Pegasus bildirdi, yalanlandı `[İDDİA]` `[TEYİTSİZ]` (19.10.2026).
+- **Nerede:** Amnesty, BIA görüşmeleri sırasında telefonlara casus yazılım bulaştığını raporladı `[İDDİA]` (Aralık 2024). Citizen Lab ve Share Foundation, Rektör Vladan Đokić'in telefonunda Pegasus tespit ettiğini bildirdi; ikinci bir kişiye Apple uyarısı geldi, bulaşma doğrulanmadı `[DIŞ]` (Al-Monitor; Times of Israel, Ekim 2026).
 - **Neden işler:** Korkuyu abartmadan hazırlık sağlar `[ÇIKARIM]`.
 - **Küçük ekip:** Güncel cihaz, uzman kuruluşa başvuru, "kesin" deme `[ÇIKARIM]`.
 - **Risk:** Belgesiz iddia güven kaybettirir.

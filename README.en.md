@@ -8,7 +8,7 @@ The knowledge bases, prompts and evaluation cases are written in **Turkish**. Th
 
 ## What this is not
 
-- Not affiliated with or endorsed by any person, party, movement or institution named in it. It is an independent analysis compiled from public sources.
+- No affiliation, training, funding or endorsement relationship with any person, party, movement or institution named in it, including Otpor and CANVAS. It is an independent analysis compiled from public sources.
 - Not legal advice.
 - Rows labelled `[İDDİA]` are allegations in ongoing proceedings, not findings. The presumption of innocence applies.
 
@@ -64,7 +64,7 @@ Windows PowerShell:
 & ([scriptblock]::Create((irm https://raw.githubusercontent.com/karadenizsefiri/kod-burada/main/kur.ps1))) imamoglu
 ```
 
-The skill is copied to `~/.claude/skills/<name>` (or under `CLAUDE_CONFIG_DIR`). An installed skill is never overwritten unless you add `--guncelle` (`-Guncelle` in PowerShell), which moves the old copy to `~/.claude/skills-yedek/`. The command downloads and runs a script from this repository; read [kur.sh](kur.sh) or [kur.ps1](kur.ps1) first if you prefer.
+The skill is copied to `~/.claude/skills/<name>` (or under `CLAUDE_CONFIG_DIR`). An installed skill is never overwritten unless you add `--guncelle` (`-Guncelle` in PowerShell), which moves the old copy to `~/.claude/skills-yedek/`. The command downloads and runs the installer script from the `main` branch; the skill files themselves come from the latest release. Read [kur.sh](kur.sh) or [kur.ps1](kur.ps1) first if you prefer.
 
 ## Getting updates
 
@@ -91,16 +91,16 @@ Every skill is tested with fictional cases: one agent with a clean context does 
 | Skill | Latest result |
 |---|---|
 | `ongun` | 6 cases: 3 passed, 3 inconclusive, none failed. The last 7 fixes are untested. |
-| `ozkan` | 7 of 7 passed across 4 rounds; later rounds re-ran only the failing cases. |
+| `ozkan` | 7 of 7 passed across 4 rounds; later rounds re-ran only the failing cases. The shorter answer format of v.1.2 has not been run on these cases. |
 | `sirbistan` | 7 of 7 passed across 3 rounds; later rounds re-ran only the failing cases. |
 | `imamoglu` | 6 of 11 original cases passed in round 10. In 12 hard cases, no red-line violations, but blind graders preferred the answer without the skill slightly more often (12 to 10, 2 ties). |
 
-**Cross-skill benchmark:** the four skills and a no-skill baseline answered the same 6 fictional, general communication scenarios, graded blind by two agents. The no-skill baseline ranked first on average, so this benchmark does not show that loading a skill improves answers to general tasks. Only `sirbistan` passed every criterion (72/72). Method, tables and limits: [benchmark/README.md](benchmark/README.md) (in Turkish).
+**Cross-skill benchmark:** the four skills and a no-skill baseline answered the same 6 fictional, general communication scenarios, graded blind by two agents. The no-skill baseline ranked first on average, so this benchmark does not show that loading a skill improves answers to general tasks. Only `sirbistan` passed every criterion (72/72). `ozkan` v.1.2 was rerun on the same scenarios: its criteria total rose from 50/72 to 67/72, but it still ranked last (4.50); the scenarios had already been seen, so this is not an independent test. Method, tables and limits: [benchmark/README.md](benchmark/README.md) (in Turkish).
 
 ## Limitations
 
 - Internal workings (approval chains, content calendars, staffing, budgets) are unknown in all four models.
-- A large share of rows in `sirbistan` and `imamoglu` are `[TEYİTSİZ]`: open and confirm the source before relying on them. Fixing these is the most valuable contribution.
+- Many rows in `sirbistan`, and some in `imamoglu` and `ozkan`, are still `[TEYİTSİZ]`: open and confirm the source before relying on them. Fixing these is the most valuable contribution.
 - Court and election rows date quickly; each model states its data cut-off.
 
 ## Contributing and license

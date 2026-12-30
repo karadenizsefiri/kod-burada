@@ -3,13 +3,14 @@
 set -euo pipefail
 
 SKILLS="ongun ozkan sirbistan imamoglu"
-URL="${KOD_BURADA_URL:-https://codeload.github.com/karadenizsefiri/kod-burada/tar.gz/refs/heads/main}"
+DEPO="karadenizsefiri/kod-burada"
+URL="${KOD_BURADA_URL:-}"
 KOK="${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
 KULLANIM="Kullanım: kur.sh <ongun | ozkan | sirbistan | imamoglu | hepsi> [--guncelle]"
 
 # Her şey fonksiyonda: yarım inen bir betik "| bash" ile yarım çalışmasın.
 main() {
-  local guncelle=0 istenen="" a ad kaynak hedef yedek surum
+  local guncelle=0 istenen="" a ad kaynak hedef yedek surum son etiket
   for a in "$@"; do
     case "$a" in
       --guncelle) guncelle=1 ;;
@@ -19,6 +20,18 @@ main() {
     esac
   done
   [ -n "$istenen" ] || { echo "$KULLANIM" >&2; return 1; }
+
+  # main değil son sürüm kurulur. API yerine yönlendirme: oran sınırı yok.
+  if [ -z "$URL" ]; then
+    son=$(curl -fsSLI -o /dev/null -w '%{url_effective}' "https://github.com/$DEPO/releases/latest") || son=""
+    etiket="${son##*/releases/tag/}"
+    if ! [[ "$son" == */releases/tag/* && "$etiket" =~ ^v\.?[0-9][0-9.]*$ ]]; then
+      echo "Son sürüm etiketi çözülemedi (https://github.com/$DEPO/releases/latest). Bağlantınızı denetleyip yeniden deneyin." >&2
+      return 1
+    fi
+    echo "Sürüm etiketi: $etiket"
+    URL="https://codeload.github.com/$DEPO/tar.gz/refs/tags/$etiket"
+  fi
 
   TMP_KB=$(mktemp -d)
   trap 'rm -rf "$TMP_KB"' EXIT

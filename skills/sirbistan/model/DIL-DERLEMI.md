@@ -264,7 +264,7 @@ Etiketler: [HAREKET-BEYAN], [SAHA], [İKTİDAR-BEYAN], [DIŞ], [İDDİA], [ÇIKA
 - Uyarlama: "Bu dosya sizin yetkinizde değil; [kurum] yanıtlasın." `[ÇIKARIM]`
 
 ### DL48 | (talep kalıbı) | Belgeleri yayımlayın, sorumluları belirleyin
-- Hareket/dönem: 17.01.2025 dört talebin ilki. [DIŞ] (OSW, 21.05.2025) Sırpça özgün metin notlarda yok.
+- Hareket/dönem: 17.01.2025 dört talebin ilki. [DIŞ] (OSW, 21.05.2025) Sırpça özgün metne ulaşılamadı.
 - Mekanizma: fiil artı nesne artı sonuç; ölçülebilir.
 - Uyarlama: "[Belge]'yi yayımlayın, sorumluyu açıklayın." `[ÇIKARIM]`
 

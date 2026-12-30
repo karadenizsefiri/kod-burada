@@ -13,7 +13,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 ## 1. İlk 24 saat
 
 ### KB01. Saat 0-1: görünmeden önce yer
-- **Olgu:** 26.09.2019 İstanbul depreminde ilk siyasi açıklamayı yaptı, AKOM'a geçti, gece boyu canlı yayınlandı `[TEYİTSİZ]` (bianet, 2019).
+- **Olgu:** 26.09.2019 İstanbul depreminde yoldan dönüp merkeze gittiğini anlattı. `[KENDİ-BEYAN]` (Diken, 2019)
 - **Kalıp `[ÇIKARIM]`:** İlk saatte koordinasyon merkezi ya da saha. İlk cümle dört parça: ne oldu, ne biliyoruz, ne bilmiyoruz, sonraki bilgi saati. *[aday]: Bildiğimiz bu, bilmediğimiz bu; saat ikide yeniden buradayım.*
 - **Sınır:** Yetkisi olmayan aday koordinasyon merkezindeymiş gibi görünmez; kendi yerinden resmi kanala yönlendirir. `[İHTİYAT]`
 
@@ -35,7 +35,7 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Sınır:** Uzun sessizlik boşluğu başkasının anlatısına bırakır; susulan şey söylenir (*henüz doğrulanmadı*).
 
 ### KB05. 2019 seli: tatildeyken afet
-- **Olgu:** 17.08.2019 selinde Bodrum'da tatildeydi; Erdoğan tatilde olmasıyla alay etti `[İKTİDAR-BEYAN]`. Meteoroloji uyarılarına işaret ettiği aktarıldı; 2019 için özür bulunamadı `[TEYİTSİZ]`. Kısa süre dönüp yeniden gittiği aktarımı `[TEYİTSİZ]`.
+- **Olgu:** 17.08.2019 selinde Bodrum'da tatildeydi; Erdoğan tatilde olmasıyla alay etti `[İKTİDAR-BEYAN]`. 2019 için özür bulunamadı.
 - **Kalıp `[ÇIKARIM]`:** Uyarı varsa tatil ertelenir; uzaktaysan dönüş saatini ilk cümlede söyle.
 - **Bedeli ya da sınırı:** Yer sorusu olayın önüne geçti; Temmuz 2022'de tekrarlandı (HE02).
 - **Aday için `[ÇIKARIM]`:** Tatil ya da program sorusu geldiğinde savunma hakkından değil dönüş saatinden konuş. *[aday]: Uyarı varken uzaktaydım, özür dilerim; bu akşam buradayım.*
@@ -63,12 +63,12 @@ Etiketler: `[KENDİ-BEYAN]`, `[SAHA]`, `[İKTİDAR-BEYAN]`, `[DIŞ]`, `[İDDİA]
 - **Aday için `[ÇIKARIM]`:** Özür metni kısa tutulur: kimden, neyin için, şimdi ne yapılıyor. Gerekçe ve karşı iddia aynı metne konmaz.
 
 ### KB10. 6 Şubat 2023: koordinasyon
-- **Olgu:** 04.17 depreminden sonra 05.00'te AKOM'da olduğunu söyledi; ertesi gün bölgeye gitti; AFAD İBB'yi Hatay ile eşleştirdi, Antakya'da koordinasyon merkezi kuruldu `[TEYİTSİZ]` (soL, 2023).
+- **Olgu:** Depremden sonra bölgeye gitti; AFAD İBB'yi Hatay ile eşleştirdi, Antakya'da koordinasyon merkezi kuruldu. `[SAHA]` (Cumhuriyet, Sözcü, 2023)
 - **Kalıp `[ÇIKARIM]`:** Tek bölgeyi üstlen, merkez kur, günlük iş raporla.
 - **Sınır:** Belediye imkânı gerektirir; parti örgütü bunun yerine tek toplama noktası ve resmi kurum eşgüdümü kurar.
 
 ### KB11. Yas, yardım, sonra soru
-- **Olgu:** 12.02.2023'te Hatay'dan önce başsağlığı, sonra yardım hesabı, ardından felaket mi ihmal mi sorusunu sordu `[KENDİ-BEYAN]` (Cumhuriyet, 2023). Yardımın oya bağlanmaması gerektiği sözü `[TEYİTSİZ]`. Mart 2023 dolayında seferberlik çağrısı yaptı: işbirliği, imar affına anayasal yasak, Marmara Deprem Konseyi.
+- **Olgu:** 12.02.2023'te Hatay'dan önce başsağlığı, sonra yardım hesabı, ardından felaket mi ihmal mi sorusunu sordu `[KENDİ-BEYAN]` (Cumhuriyet, 2023). Mart 2023 dolayında seferberlik çağrısı yaptı: işbirliği, imar affına anayasal yasak, Marmara Deprem Konseyi.
 - **Kalıp `[ÇIKARIM]`:** Sıra: yas, somut yardım adresi, sonra hesap sorusu, en son kalıcı öneri.
 - **Bedeli ya da sınırı:** Soru erken gelirse yas üzerinden siyaset diye okunur; yardım kanalı doğrulanmadan paylaşılmaz. `[İHTİYAT]`
 
@@ -185,7 +185,7 @@ Yalnız aşama ve tarih; dava hakkında yorum yoktur.
 - **Aday için `[ÇIKARIM]`:** Hazır metin ve video için kimin, hangi hesaptan, ne zaman yayımlayacağı önceden belirlenir.
 
 ### KB30. Tutukluluk ve aynı gün sandık
-- **Olgu:** 23.03.2025'te tutuklandı ve görevden uzaklaştırıldı; suçlamalar yargılama konusudur `[İDDİA]`. Parti aynı gün ön seçimi dayanışma sandığıyla yaptı: parti beyanı 1.653.000 üye, 13.211.000 dayanışma, toplam 14.850.000 `[KENDİ-BEYAN]`; bağımsız denetim yok, sonraki 15 ve 15,5 milyon `[TEYİTSİZ]`; kayıtlar Aralık 2026'da tartışmalı. 26.03'te Nuri Aslan 177-125 ile başkan vekili seçildi.
+- **Olgu:** 23.03.2025'te tutuklandı ve görevden uzaklaştırıldı; suçlamalar yargılama konusudur `[İDDİA]`. Parti aynı gün ön seçimi dayanışma sandığıyla yaptı: parti beyanı 1.653.000 üye, 13.211.000 dayanışma, toplam 14.850.000 `[KENDİ-BEYAN]`; bağımsız denetim yok, sonraki anlatılarda 15 ve 15,5 milyon geçiyor; kayıtlar Aralık 2026'da tartışmalı. 26.03'te Nuri Aslan 177-125 ile başkan vekili seçildi.
 - **Kalıp `[ÇIKARIM]`:** Protesto yanında sayılabilir, yasal bir eylem: herkesin katılabileceği bir sandık ya da imza.
 - **Bedeli ya da sınırı:** Sayım denetlenemezse rakam sonradan yük olur.
 
@@ -196,7 +196,7 @@ Yalnız aşama ve tarih; dava hakkında yorum yoktur.
 - **Aday için `[ÇIKARIM]`:** Kanal listesinde her satırın yedeği bulunur: biri kapanırsa aynı metin hangi yoldan çıkacak.
 
 ### KB32. Vekil sözcü
-- **Olgu:** Özgür Özel hafta içi ilçe, hafta sonu il mitingi düzeni kurdu (29.03.2025 Maltepe'de parti 2,2 milyon açıkladı `[KENDİ-BEYAN]`). Dilek İmamoğlu sahneden selamlandı; Kartal'da il başkanının mektup okuduğu aktarımı `[TEYİTSİZ]`. Özel 24.07.2026'da YENİ'yi kurdu; İmamoğlu 12.08.2026'da CHP'den ayrıldı.
+- **Olgu:** Özgür Özel hafta içi ilçe, hafta sonu il mitingi düzeni kurdu (29.03.2025 Maltepe'de parti 2,2 milyon açıkladı `[KENDİ-BEYAN]`). Dilek İmamoğlu sahneden selamlandı. Özel 24.07.2026'da YENİ'yi kurdu; İmamoğlu 12.08.2026'da CHP'den ayrıldı.
 - **Kalıp `[ÇIKARIM]`:** Siyasi vekil, yazılı metin okuyucusu ve ofis sözcüsü ayrı tanımlanır; aile rızası olmadan sözcü yapılmaz.
 - **Sınır:** Vekil ile partinin kaderi bağlanır; parti ayrışınca kanal da değişir.
 
@@ -206,7 +206,7 @@ Yalnız aşama ve tarih; dava hakkında yorum yoktur.
 - **Bedeli ya da sınırı:** Her takvim günü katılımla sınanır; boş kalan gün karşı anlatıya döner.
 
 ### KB34. Ne işe yaradı, ne bilinmiyor
-- **Olgu:** KONDA (24-25.03.2025): tutuklamayı yanlış bulan %65, doğru bulan %30 `[DIŞ]` `[TEYİTSİZ]`. OSW (23.04.2026) kitlesel protestoların hız yitirdiğini, Brookings (Aydıntaşbaş, 17.04.2025) yavaş ivme kaybını yazdı `[DIŞ]`; Democratic Erosion (21.12.2026) protestonun maliyeti artırdığını ama davalara az etki ettiğini savundu `[DIŞ]`. İktidar yanlısı yayınlar miting katılımının düştüğünü öne sürdü `[İKTİDAR-BEYAN]`. 24.12.2026'da Özel yedek aday usulünü anlattı; 30.12 itibarıyla resmi aday değişikliği yok.
+- **Olgu:** KONDA (24-25.03.2025): tutuklamayı yanlış bulan %43, doğru bulan %26, fikri olmayan %31 `[DIŞ]` (bianet). OSW (23.04.2026) kitlesel protestoların hız yitirdiğini, Brookings (Aydıntaşbaş, 17.04.2025) yavaş ivme kaybını yazdı `[DIŞ]`; Democratic Erosion (21.12.2026) protestonun maliyeti artırdığını ama davalara az etki ettiğini savundu `[DIŞ]`. İktidar yanlısı yayınlar miting katılımının düştüğünü öne sürdü `[İKTİDAR-BEYAN]`. 24.12.2026'da Özel yedek aday usulünü anlattı; 30.12 itibarıyla resmi aday değişikliği yok.
 - **Kalıp `[ÇIKARIM]`:** Erken destek yüksek, süre uzadıkça kurum ve ölçüm gerekir; her ay katılım, erişim, gönüllü sayısı izlenir.
 - **Bedeli ya da sınırı:** Boykot etkisi, cezaevi metinlerinin erişimi ve dış yazıların etkisi ölçülmedi.
 - **Aday için `[ÇIKARIM]`:** Ölçüm için sabit üç sayı seç (katılım, erişim, aktif gönüllü), aynı yöntemle tekrar et; kaynağı değiştiyse kıyaslama.

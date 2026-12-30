@@ -195,7 +195,7 @@ Otpor (Direniş) kronolojisinin en ayrıntılı kaynağı, kurucuların sonradan
 ### V11. 2000 sonrası: partileşme ve sönme (2000-2008)
 - **Ne oldu:** Otpor seçim sonrası yeni iktidarı izleyen bekçi köpeği rolünü ilan etti; 19.11.2003'te parti olarak seçime girdi; 28.12.2003'te yaklaşık %1,6 ile barajın altında kaldı; Eylül 2004'te Demokrat Parti'ye katıldı `[TEYİTSİZ]` (Wikipedia; oy sayısı 62.116 ya da 62.545). Kurucuların bir bölümü parti siyasetine, bir bölümü 2002'de CANVAS'a geçti. 2008'de hareket artık yoktu `[SAHA]` (RFE/RL, 18.11.2008).
 - **Hamle:** Marović'e göre en büyük hata seçim sonrasını planlamamak ve toplumun dağılmasına izin vermekti `[HAREKET-BEYAN]` (Mayıs 2024).
-- **Karşı hamle:** Belirleyici bir devlet hamlesi notlarda yok.
+- **Karşı hamle:** Belirleyici bir devlet hamlesi için doğrulanmış kayıt yok.
 - **Rakamlar:** Katılımın sonraki yıllarda %70-80 bandından %50 altına indiği anlatılır `[HAREKET-BEYAN]`. 2004'te eski üyelerin yöneticilere yönelik para iddiaları reddedildi; yargı sonucu bulunamadı `[İDDİA]`.
 - **Sonuç:** Kazanılan: iktidar değişimi. Kazanılamayan: kalıcı sivil güç; parti girişimi güvenilirliği tüketti `[DIŞ]` (Carnegie Council, 2011, özet) `[TEYİTSİZ]`.
 - **Ders:** `[ÇIKARIM]` Kazanım sonrası denetim planı ve parti dönüşümü riski zaferden önce konuşulmalı.
@@ -295,7 +295,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
   - Kasım 2024'te FDU önünde sürücülerin öğrencilerin üzerine araç sürdüğü de aktarıldı. `[SAHA]` (Danas/BBC Sırpça, 17.01.2025)
 - **Hamle:** Sessizlik duruşu; süre kurban sayısına bağlandı ve çöküş saati 11.52 simgeleşti. Cuma günleri trafik durdurma ritüeli aktarılıyor. `[TEYİTSİZ]` (Wikipedia) `[İHTİYAT]` Türkiye'de trafik kesmek hukuki risk taşır; yasal karşılığı izinli alanda ya da kaldırımda sessiz duruştur.
 - **Karşı hamle:** Kalabalığa fiziksel saldırı bildirildi; sorumluluk kesinleşmiş yargı kararıyla belirlenmiş değil. `[İDDİA]`
-- **Rakamlar:** Kalabalık sayısı notlarda yok.
+- **Rakamlar:** Kalabalık sayısı için doğrulanmış kayıt yok.
 - **Sonuç:** Kazanılan: saldırı, blokaj kararının doğrudan tetikleyicisi oldu. Kazanılamayan: saldıranların yargılanması talebi Kasım 2025'te karşılanmamış sayılıyordu. `[SAHA]` (Danas, 1.11.2025)
 - **Ders:** `[ÇIKARIM]` Kısa, sessiz ve tekrarlanabilir bir ritüel, ona yapılan saldırıyı da görünür ve savunulamaz kılar.
 
@@ -349,7 +349,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
   - Bazı okulların greve gittiği (yaklaşık yüzde 35) ve ücret kesintisi yapıldığı aktarıldı. `[TEYİTSİZ]` (Wikipedia derlemesi)
   - Bir değerlendirmeye göre çalışanların çoğu aktif katılmadı; eylem genel grevden çok sivil itaatsizliğe benziyordu. `[TEYİTSİZ]` (Wikipedia derlemesi)
 - **Hamle:** Meslek grubu ayrımlı, gönüllü katılım çağrısı.
-- **Karşı hamle:** Başbakan greve katılan eğitimcileri işten çıkarmakla uyardı. `[TEYİTSİZ]` (Wikipedia derlemesi)
+- **Karşı hamle:** Başbakan, ders vermeyen öğretmenlerin işinin kalmayacağı yönünde konuştu. `[İKTİDAR-BEYAN]` (Tanjug; N1, 03.01.2025)
 - **Rakamlar:** Güvenilir genel katılım rakamı yok.
 - **Sonuç:** Kazanılan: baro gibi kurumsal meslek desteği. Kazanılamayan: tam genel grev.
 - **Ders:** `[ÇIKARIM]` "Genel grev" adı beklentiyi yükseltir; ulaşılamayacaksa her meslek için küçük ve yasal bir katılım biçimi tanımlamak daha dürüsttür. `[İHTİYAT]` Grev ve iş bırakmanın yasal çerçevesi ülkeye göre değişir; hukuki görüş alınmalıdır.
@@ -365,7 +365,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
 - **Ders:** `[ÇIKARIM]` Ortak nöbet, farklı grupların desteğini fotoğraflanabilir hale getirir. `[İHTİYAT]` Kavşak kapatma Türkiye'de hukuki risk taşır; yasal karşılığı valilik bildirimli meydan nöbetidir.
 
 ### V29. Başbakanın istifa açıklaması (28 Ocak 2025)
-- **Ne oldu:** Başbakan Miloš Vučević istifasını açıkladı; kendisi ve Novi Sad Belediye Başkanı Milan Đurić'in nesnel sorumluluk üstlendiğini söyledi. `[SAHA]` (srbija.gov.rs, 28.01.2025; EUnews, 28.01.2025). Đurić'e ilişkin kısım yalnız haber aktarımıdır. `[TEYİTSİZ]`
+- **Ne oldu:** Başbakan Miloš Vučević istifasını açıkladı; kendisi ve Novi Sad Belediye Başkanı Milan Đurić'in nesnel sorumluluk üstlendiğini söyledi. `[SAHA]` (srbija.gov.rs, 28.01.2025; EUnews, 28.01.2025; Al Jazeera, 28.01.2025).
 - **Hamle:** İstifayı yeterli saymadı; dört talebi sürdürdü. `[ÇIKARIM]`
 - **Karşı hamle:** Kişi değiştirerek krizi kapatma girişimi. `[ÇIKARIM]` 16 Nisan 2025'te Đuro Macut hükümeti göreve başladı. `[SAHA]` (CRTA)
 - **Rakamlar:** İki istifa açıklaması.
@@ -386,7 +386,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
   - 11 Mart'ta kamu yayıncısı RTS binalarında 22 saatlik blokaj aktarılıyor. `[TEYİTSİZ]` (Wikipedia)
 - **Hamle:** Bölge kentini sahne yaptı ve kamu medyasını hedef gösterdi.
 - **Karşı hamle:** 14 Mart'ta Novi Sad'da bir sivil hareketten beş kişi ve bir öğrenci, anayasal düzene karşı eylem şüphesiyle gözaltına alındı; delil olarak iktidar yanlısı TV'de yayımlanan bir kayıt gündeme geldi. `[İDDİA]` (Balkan Insight, 20.05.2025; CRTA)
-- **Rakamlar:** 6 gözaltı; 12 Mayıs 2025'te 12 kişilik iddianame. `[İDDİA]` (Balkan Insight) Yargılamanın 2026 durumu bulunamadı. `[TEYİTSİZ]`
+- **Rakamlar:** 6 gözaltı; 12 Mayıs 2025'te 12 kişilik iddianame. `[İDDİA]` (Balkan Insight) Yargılama 24.11.2025'te başladı; Novi Sad Yüksek Mahkemesi 2 Kasım 2026'da, 27 Eylül'de duyurulan af sonrasında davayı düşürdü, ardından tutukluluk ve yakalama kararlarını kaldırdı; mahkûmiyet kararı yok. `[DIŞ]` (Vreme; N1/Beta, 04.11.2026)
 - **Sonuç:** Kazanılan: medya talebi gündemde kaldı. Kazanılamayan: dosya kapanmadı.
 - **Ders:** `[ÇIKARIM]` Gizli kayıt yayını karşısında suçlananların adını ve ayrıntıyı yaymadan hukuki durumu ve savunmayı duyurmak gerekir.
 
@@ -396,7 +396,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
   - Sessizlik duruşunun yaklaşık 11. dakikasında ani bir ses duyuldu ve kalabalık dağıldı. `[SAHA]` (Balkan Insight)
   - Muhalefet ve hak örgütleri ses cihazı (zvučni top, LRAD) kullanıldığını öne sürdü. `[İDDİA]` (Balkan Insight; AP)
 - **Hamle:** Tarihe bağlı başlık, bağımsız kalabalık tahmini, sessizlikle doruk anı.
-- **Karşı hamle:** Ordu elinde böyle bir silah olmadığını, İçişleri Bakanı Dačić polisin cihaza sahip olduğunu ama kullanmadığını söyledi. `[İKTİDAR-BEYAN]` (Wikipedia; AP) `[TEYİTSİZ]`
+- **Karşı hamle:** Ordu elinde böyle bir silah olmadığını, İçişleri Bakanı Dačić polisin cihaza sahip olduğunu ama kullanmadığını söyledi. `[İKTİDAR-BEYAN]` (Wikipedia; AP) Belgrad yüksek savcılığı 2026'da ses silahı kullanıldığına dair delil bulmadığını açıkladı `[İKTİDAR-BEYAN]`; eleştirenler ve AB bağımsız soruşturma istedi `[DIŞ]` (N1; BTA)
 - **Rakamlar:** AJS 275.000-325.000 "ya da daha fazla" (bazı aktarımlar 275-300 bin) `[SAHA]` (021.rs, Balkan Insight, 15.03.2025). İçişleri zirve 107.000; Vučić'in aktardığı güvenlik servisi aralığı 88.000-107.000 `[İKTİDAR-BEYAN]` (RSE, 15.03.2025).
 - **Sonuç:** Kazanılan: hareketin en büyük gösterilerinden biri ve uluslararası dikkat. Kazanılamayan: ses olayında kesin hüküm yok (V62).
 - **Ders:** `[ÇIKARIM]` Büyük kalabalıkta dağılma anı için güvenlik görevlisi, anons ve tanıklık toplama planı önceden hazır olmalıdır.
@@ -463,7 +463,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
   - Süre dolunca öğrenciler yurttaşları direnişe çağırdı; ardından polisle çatışma çıktı. `[SAHA]` (BTA; Vreme)
   - 29 Haziran'dan itibaren ülke geneline yayılan merkezsiz yol blokajları görüldü. `[SAHA]` (Balkan Insight; Vreme) `[İHTİYAT]` Yol kapatma Türkiye'de hukuki risk taşır.
 - **Hamle:** Sembolik tarih ve süreli ültimatom.
-- **Karşı hamle:** Gözaltılar; Dačić 77 kişiden 38'inin tutulduğunu söyledi. `[İKTİDAR-BEYAN]` `[TEYİTSİZ]` (Wikipedia)
+- **Karşı hamle:** Gözaltılar; Dačić 77 kişiden 38'inin tutulduğunu söyledi. `[İKTİDAR-BEYAN]` (PBS NewsHour, 29.06.2025)
 - **Rakamlar:** AJS yaklaşık 140.000, yüzde 10 sapma payıyla ön tahmin `[SAHA]` (RSE). İçişleri yaklaşık 36.000 `[İKTİDAR-BEYAN]` (RSE). Yaralı ve tutuklu sayıları kaynaktan kaynağa değişiyor. `[TEYİTSİZ]`
 - **Sonuç:** Kazanılan: seçim talebinin kitlesel teyidi. Kazanılamayan: seçim ilanı gelmedi; gece şiddetle bitti.
 - **Ders:** `[ÇIKARIM]` Süreli ültimatom verildiğinde süre dolunca ne yapılacağı ve gerilimin nasıl sönümleneceği önceden yazılmalıdır.
@@ -530,7 +530,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
 ### V46. Generalštab yasası ve soruşturma (Kasım - Aralık 2025)
 - **Ne oldu:**
   - Eski Genelkurmay binalarının (Generalštab) anıt korumasını kaldıran özel yasa ivedi usulle kabul edildi. `[SAHA]` (Balkan Insight; Mašina)
-  - Organize suç savcılığı Kültür Bakanı Nikola Selaković ve üç kişi hakkında görevi kötüye kullanma ve sahtecilik iddiasıyla işlem başlattı; Kushner'ın şirketinin projeden çekildiği aktarıldı. `[İDDİA]` (Danas; Beta, 2025) Gün doğrulanmadı. `[TEYİTSİZ]`
+  - Organize suç savcılığı 15.12.2025'te Kültür Bakanı Nikola Selaković ve üç kişi hakkında Genelkurmay binası dosyasında suçlama önergesi verdi; yargılama 04.02.2026'da başladı, sanıklar suçlamaları reddediyor; mahkûmiyet yok. `[İDDİA]` (N1, 2025-2026)
 - **Hamle:** Miras ve usul eleştirisi, yolsuzluk gündemine bağlandı. `[ÇIKARIM]`
 - **Karşı hamle:** Özel yasayla korumayı kaldırma.
 - **Rakamlar:** 4 kişi hakkında işlem (iddia).
@@ -553,7 +553,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
   - 17 ve 27 Ocak'ta Novi Sad ve Belgrad'da mitingler; öğrenciler yolsuzluk karşıtı plan sundu. `[SAHA]` (Al Jazeera, 18.01.2026; Washington Post, 27.01.2026)
   - 28 Ocak'ta meclis "Mrdić yasaları" denen beş yargı yasasını kabul etti; Venedik Komisyonu acil görüşle 9 tavsiye verdi. `[TEYİTSİZ]` (Insajder ve Danas, 2026; ikinci denetimde kontrol edilmedi)
   - 26 Mart gecesi Belgrad Felsefe Fakültesi'nde bir öğrenci pencereden düşerek yaşamını yitirdi; neden açıklanmamıştı. `[SAHA]` (Balkan Insight, 31.03.2026)
-  - 31 Mart'ta polis Belgrad Üniversitesi rektörlüğünü aradı, ekipman ve sunuculara el koydu; Rektör Đokić işlemi haksız buldu. `[TEYİTSİZ]` (Balkan Insight, EWB, 2026; ikinci denetimde kontrol edilmedi)
+  - 31 Mart 2026'da polis, bir soruşturma kapsamında savcılık talimatıyla Belgrad Üniversitesi rektörlüğünü aradı, bilgisayar ve belgelere el koydu; Rektör Đokić işlemin hukuki dayanağı olmadığını söyledi. `[SAHA]` (N1; Times Higher Education, 2026)
 - **Hamle:** Yolsuzluk karşıtı somut plan, programa giden ilk adım. `[HAREKET-BEYAN]`
 - **Karşı hamle:** Eğitim bakanı yönetimi bakanlığın devralması gerektiğini, Vučić ceza yargılaması olabileceğini söyledi. `[İKTİDAR-BEYAN]` (Balkan Insight)
 - **Rakamlar:** 5 yasa, 9 tavsiye.
@@ -582,7 +582,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
   - Öğrenciler Mayıs 2025'ten itibaren adaylarla temas kurdu; fakülte komisyonları, adayın plenum önüne çıkması, seçim komisyonu oylaması ve plenum vetosu; isimler seçim ilanına dek gizli tutuldu. `[DIŞ]` (Wikipedia, Student List; ikincil) `[TEYİTSİZ]`
   - 9 Eylül 2026'da "Studentska lista - Studenti pobeđuju" (Öğrenci Listesi: öğrenciler kazanıyor) 14 kurucuyla kuruldu. `[DIŞ]` (Wikipedia; ikinci denetimde doğrulandı)
   - Listede öğrenci ve resmî lider yoktu; akademisyen, hekim, sanatçı, uzman, girişimci ve kamusal isimler vardı. `[SAHA]` (Vreme, Eylül 2026) İlk sıra kardiyolog Prof. Ilija Srdanović'ti. `[SAHA]` (SEEbiz/Beta, 14.09.2026; Danas)
-- **Hamle:** Ölçütler: öğrenci olmamak; SNS, SPS ve başka partilere hiç üye olmamak; muhalefet yöneticisi olmamak; dar çoğunlukla da olsa plenum vetosu. `[DIŞ]` (Wikipedia; ikinci denetimde doğrulandı) Rektör Đokić için 43-42 veto sayısı doğrulanmadı. `[TEYİTSİZ]`
+- **Hamle:** Ölçütler: öğrenci olmamak; SNS, SPS ve başka partilere hiç üye olmamak; muhalefet yöneticisi olmamak; dar çoğunlukla da olsa plenum vetosu. `[DIŞ]` (Wikipedia; ikinci denetimde doğrulandı)
 - **Karşı hamle:** Dış destekli "renkli devrim" nitelemesi (V64). `[İKTİDAR-BEYAN]`
 - **Rakamlar:** 14 Eylül'de yaklaşık 70.000 imza ve 250 aday; 15 Eylül'de RIK 69.099 imzayı geçerli saydı, liste 3 numara. `[DIŞ]` (Wikipedia; ikinci denetimde ikincil kaynakla doğrulandı)
 - **Sonuç:** Kazanılan: partisiz ve sorgulanmış bir liste. Kazanılamayan: parti dışı kalanların ve elenenlerin itirazları (notlarda ayrıntı yok).
@@ -602,7 +602,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
   - 9 Eylül 2026'da meclis feshedildi, 25 Ekim erken seçimi ilan edildi. `[SAHA]` (srbija.gov.rs, 9.09.2026)
   - 24 Eylül'de Vučić istifasını teyit etti, 27 Eylül'de cumhurbaşkanlığından ayrılıp kendi listesinin başına geçti. `[DIŞ]` (Wikipedia; 05b'de doğrulandı) Haziran'daki ilk açıklamanın günü teyitsiz. `[TEYİTSİZ]`
   - Bazı muhalefet partileri listelerini çekti. `[TEYİTSİZ]` (Wikipedia)
-  - RTS-CeSID tartışmaları 19, 21 ve 22 Ekim'de yapıldı; liste başı Vučić'le TV tartışmasını reddetti. `[TEYİTSİZ]` (Wikipedia)
+  - RTS-CeSID tartışmaları 19, 21 ve 22 Ekim'de yapıldı. `[TEYİTSİZ]` (Wikipedia) Liste başı Ilija Srdanović, Vučić'in TV düellosu davetini reddetti. `[SAHA]` (N1, 2026)
 - **Hamle:** 15-19 Eylül kent turu `[TEYİTSİZ]`; "Student u svakom selu" (Her köyde bir öğrenci) ziyaretleri. `[SAHA]` (Danas/BBC Sırpça, 2.11.2026)
 - **Karşı hamle:** CRTA aktivistlere saldırı, engelleme, kamu kaynaklarının kötüye kullanımı ve medya dengesizliği raporladı. `[SAHA]` (CRTA, 2026)
 - **Rakamlar:** Novi Sad açılışı yaklaşık 6.000 `[TEYİTSİZ]` (Wikipedia).
@@ -653,29 +653,30 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
 ### V58. Devir teslim, gözaltılar ve medya (28 Ekim - 26 Kasım 2026)
 - **Ne oldu:**
   - 28 Ekim'den itibaren RTS genel müdürü haber sorumlusunu görevden aldı ve istifa etti; RTV yöneticileri ayrıldı. `[SAHA]` (US News/AP, 3.11.2026)
-  - Eski Başbakan Vučević, Belgrad Belediye Başkanı Aleksandar Šapić ve bir kriminal polis yöneticisinin adı gözaltılarda geçiyor; hepsi şüphe aşamasında. `[İDDİA]` (AP; RFE/RL, Kasım 2026)
-  - 17 Kasım'da 15. Ulusal Meclis toplandı; 19 Kasım'da Aleksandar Čupić meclis başkanı seçildi. `[SAHA]` (RSE, 19.11.2026) Cumhurbaşkanı vekilliği yalnız arama bilgisi; 140 oy ve rakip 97 doğrulanamadı. `[TEYİTSİZ]`
+  - 1 Kasım'da kriminal polis dairesinin başkanı ve bir polis amiri görevi kötüye kullanma şüphesiyle gözaltına alındı; savcılık bunun seçim sonucuyla ilgisi olmadığını açıkladı. `[İDDİA]` (RFE/RL, 02.11.2026)
+  - 17 Kasım'da 15. Ulusal Meclis toplandı; 19 Kasım'da Aleksandar Čupić meclis başkanı seçildi. `[SAHA]` (RSE, 19.11.2026)
   - 26 Kasım'da AP'nin Vukovar anma kararı Sırbistan'ı eleştirdi; hareket karara tepki gösterdi. `[SAHA]` (Balkan Insight, 26.11.2026)
+  - Kart döneminden sonra: 21-22 Aralık'ta eski Başbakan Vučević ve sekiz kişi yolsuzluk, Belgrad Belediye Başkanı Šapić mal varlığını eksik bildirme şüphesiyle gözaltına alındı; mahkûmiyet yok. `[İDDİA]` (Al Jazeera, 22.12.2026)
 - **Hamle:** Meclis çoğunluğunu kurumsal göreve çevirdi.
-- **Karşı hamle:** SNS gözaltıları siyasi zulüm olarak niteledi; Belgrad yüksek savcılığı da "zulüm ve linç atmosferi"nden yakındı. `[İKTİDAR-BEYAN]` (AP; RFE/RL)
-- **Rakamlar:** İki ayda SNS bağlantılı 90'dan fazla gözaltı aktarıldı. `[TEYİTSİZ]` (Pressenza, Aralık 2026)
+- **Karşı hamle:** Vučić, Aralık gözaltılarını siyasi zulüm olarak niteledi. `[İKTİDAR-BEYAN]` (Al Jazeera, 22.12.2026)
+- **Rakamlar:** Doğrulanmış sayım yok.
 - **Sonuç:** Kazanılan: meclis başkanlığı. Kazanılamayan: davaların hiçbiri kesinleşmedi.
 - **Ders:** `[ÇIKARIM]` Zaferden sonra gözaltıları kutlamak yerine adil yargılanma vurgusu, rövanş suçlamasını boşa çıkarır.
 
 ### V59. Cumhurbaşkanlığı seçimi (27 Aralık 2026)
 - **Ne oldu:**
-  - Öğrenci Listesi'nden seçilen kimya profesörü, SANU (Sırp Bilimler ve Sanatlar Akademisi) üyesi Radomir Saičić aday oldu; "Studenti ponovo pobeđuju!" (Öğrenciler yine kazanıyor) grubunun 26 Kasım'da kurulduğu aktarıldı. `[TEYİTSİZ]` (Wikipedia; PBS)
+  - Öğrenci Listesi'nin desteklediği kimya profesörü Radomir Saičić aday gösterildi. `[SAHA]` (Al Jazeera, 27.11.2026)
   - SNS aday çıkarmadı; "devrimci terör" ve eşitsiz koşulları gerekçe gösterdi. `[İKTİDAR-BEYAN]` (PBS; Euronews, 2026)
   - 28 Aralık itibarıyla sonuç ön sonuçtur; kesinleşmedi. `[SAHA]` (BTA; France24)
 - **Hamle:** İkinci seçimde aynı örgütü sürdürdü.
 - **Karşı hamle:** Yarıştan çekilme ve meşruiyet sorgusu. `[İKTİDAR-BEYAN]`
-- **Rakamlar:** CRTA projeksiyonu Saičić yüzde 83,7, Dačić 9,2, Karić 4,1; katılım yaklaşık 33,2 `[SAHA]` (Danas, 27.12.2026). RIK verisini gösteren gayriresmî ekranda 28.12 00.00 itibarıyla 6.504/8.307 sandık (yüzde 78,3): Saičić 83,7 (1.223.439), Dačić 9,2, Karić 4,4 `[TEYİTSİZ]` (izbori26.rs; Xinhua, 28.12.2026). Hareketin bildirdiği yüzde 86,6 ve 2.166.000'den fazla katılımcı (Saičić'in oyu değil) `[HAREKET-BEYAN]` (Danas; BTA). RIK kesin sonucu birleştirilmiş tutanaklardan sonra 96 saat içinde açıklayacak `[SAHA]` (Xinhua).
+- **Rakamlar:** CRTA projeksiyonu Saičić yüzde 83,7, Dačić 9,2, Karić 4,1; katılım yaklaşık 33,2 `[SAHA]` (Danas, 27.12.2026). RIK'in erken resmî verisinde 8.194/8.307 sandıkta Saičić yüzde 84,75, Dačić yaklaşık 8,5; katılım yaklaşık yüzde 33 `[SAHA]` (ITV; N1, 28.12.2026). Hareketin bildirdiği yüzde 86,6 ve 2.166.000'den fazla katılımcı (Saičić'in oyu değil) `[HAREKET-BEYAN]` (Danas; BTA). RIK kesin sonucu birleştirilmiş tutanaklardan sonra 96 saat içinde açıklayacak `[SAHA]` (Xinhua).
 - **Sonuç:** Kazanılan: ön sonuçta ezici üstünlük. Kazanılamayan: kesin sonuç ve göreve başlama henüz yok; katılım tarihsel olarak düşük aktarılıyor. `[SAHA]` (France24; New Union Post)
 - **Ders:** `[ÇIKARIM]` Rakibin yokluğunda düşük katılım meşruiyet tartışmasının yeni konusudur; kazanım katılımla birlikte duyurulmalıdır.
 
 ### V60. Başbakan adayı ve hükümet süreci (9-28 Aralık 2026)
 - **Ne oldu:**
-  - 9 Aralık öncesinde plenumlar ve liste Jugoslav Gašić'i destekliyordu; o gün oylama usulü değişti, sonra Dejan Šoškić öne geçti. `[SAHA]` (N1, 23.12.2026) Vikipedi 9 Aralık'ta Gašić'in aday gösterildiğini yazıyor. `[TEYİTSİZ]`
+  - 9 Aralık öncesinde plenumlar ve liste Jugoslav Gašić'i destekliyordu; o gün oylama usulü değişti, sonra Dejan Šoškić öne geçti. `[SAHA]` (N1, 23.12.2026) Euronews 9 Aralık'ta Gašić'in aday gösterildiğini yazdı; 23 Aralık'ta Šoškić seçildi. `[SAHA]` (Euronews, 09.12.2026; N1, 23.12.2026)
   - 23 Aralık'ta eski Merkez Bankası başkanı Prof. Šoškić başbakan adayı (mandatar, henüz başbakan değil) seçildi. `[SAHA]` (N1, 23.12.2026; Nedeljnik)
   - Sayım puanla yapıldı: plenum oyu 3 puan, aday oyu 1 puan; toplam 277 puan; 48 plenum oyu 144 puan, liste 133 puan; Gašić 114 puan. `[SAHA]` (N1, 23.12.2026) Bunlar oy sayısı değildir.
 - **Hamle:** Seçimden sonra da plenumları karar sürecinde tuttu.
@@ -686,7 +687,7 @@ Bu bölümün büyük kısmı derleme kaynaklarına dayanır; yalnız derlemeye 
 
 ### V61. Saçak davasının durumu (2025-2026)
 - **Ne oldu:**
-  - 24 Aralık 2025'te mahkeme eski bakan Goran Vesić ile ilgili iddianameyi reddetti; savcılık itiraz edeceğini açıkladı. Sanık sayısı ve gün kaynaklar arasında çelişkili. `[TEYİTSİZ]` (Balkan Insight, 24.12.2025; Wikipedia)
+  - 24 Aralık 2025'te mahkeme eski bakan Goran Vesić ile ilgili iddianameyi reddetti; savcılık itiraz edeceğini açıkladı. `[SAHA]` (Balkan Insight, 24.12.2025)
   - İstinaf iddianameyi 15 Haziran 2026'da onadı; Yargıtay savunmanın başvurularını reddetti; 13 sanıklı dosya Novi Sad Yüksek Mahkemesinde. `[SAHA]` (N1, 23.09.2026)
   - 25 Aralık 2026 itibarıyla yargılama başlamadı, duruşma günü yok. `[SAHA]` (021.rs, 25.12.2026)
 - **Hamle:** Hesap sorma talebini yıllarca açık tuttu.

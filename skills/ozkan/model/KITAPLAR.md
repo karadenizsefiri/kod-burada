@@ -14,11 +14,11 @@ Yarın uygulamak için:
 4. Bir rakamı kullanmadan önce kartın rakam tablosundaki "Durum" sütununa bak.
 5. Satın alınacak kitaplar bölüm 6'dadır.
 
-**Tek taraflı beyan uyarısı.** Kitap, söyleşi ve köşe yazısındaki anlatım Özkan'ın kendi beyanıdır. Etkisi bağımsız olarak sınanmamıştır. Her önemli iddianın yanında "bağımsız teyit: var / yok / çelişiyor" yazar. MediaCat ve Kapital Medya, Özkan'ın kendi beyan ettiği hissedarlık ilişkisi nedeniyle tam bağımsız kaynak sayılmaz (`N01`).
+**Tek taraflı beyan uyarısı.** Kitap, söyleşi ve köşe yazısındaki anlatım Özkan'ın kendi beyanıdır. Etkisi bağımsız olarak sınanmamıştır. Her önemli iddianın yanında "bağımsız teyit: var / yok / çelişiyor" yazar. MediaCat ve Kapital Medya, Özkan'ın kendi beyan ettiği hissedarlık ilişkisi nedeniyle tam bağımsız kaynak sayılmaz.
 
 **Telif notu.** Uzun birebir alıntı yoktur. Anlatım kendi cümlelerimizle özetlenmiştir. Kitaplar bölüm bölüm yeniden kurulmamıştır. Tırnak yalnız slogan, kitap ve film adı gibi kısa adlarda kullanılır.
 
-**Etiketler.** `[ÖZKAN-BEYAN]` kendi sözü ya da yazısı; `[AJANS-İŞ]` ajans ya da kampanya ekibi işi; `[ADAY-PARTİ]` aday ya da parti; `[DIŞ]` bağımsız haber, kurum kaydı, akademik çalışma; `[İDDİA]` doğrulanmamış ileri sürüm; `[ÇIKARIM]` bu modelin yorumu. Güven: `Y` yüksek, `O` orta, `D` düşük. `N02`, `N07` gibi kodlar araştırma notlarıdır. `K`, `A` kodları kampanya kartlarını ve araçları gösterir.
+**Etiketler.** `[ÖZKAN-BEYAN]` kendi sözü ya da yazısı; `[AJANS-İŞ]` ajans ya da kampanya ekibi işi; `[ADAY-PARTİ]` aday ya da parti; `[DIŞ]` bağımsız haber, kurum kaydı, akademik çalışma; `[İDDİA]` doğrulanmamış ileri sürüm; `[ÇIKARIM]` bu modelin yorumu. Güven: `Y` yüksek, `O` orta, `D` düşük. `K`, `A` kodları kampanya kartlarını ve araçları gösterir.
 
 ## 2. Kitap dökümü
 
@@ -41,9 +41,9 @@ Kitap sayısı kaynaklarda tutmuyor. Site ve IAPC profili 5 kitap diyor, mağaza
 
 - Yayınevi: MediaCat Kitapları (Kapital Medya), 1. basım, Ekim 2019, 29 ve 30 Ekim'de çıktı. ISBN 9786052314272. 15x22 cm. `[DIŞ, Y]` https://www.dr.com.tr/kitap/kahramanin-yolculugu-yeni-nesil-siyasetin-zaferi/necati-ozkan/arastirma-tarih/politika-arastirma/turkiye-politika-/urunno=0001846571001
 - Sayfa: yaklaşık 330–350. Kitapseç 348, Sabah yazarı ve Google Books 331 diyor. Sitedeki "ISBN 12398684" bir mağaza kodudur. `[DIŞ, O]` https://www.kitapsec.com/Products/Kahramanin-Yolculugu-Necati-Ozkan-MediaCat-Kitaplari-388899.html ; https://www.sabah.com.tr/yazarlar/perspektif/hazal-duran/2019/11/09/chpyi-bolen-kitap-kahramanin-yolculugu
-- Önsöz: İmamoğlu. Bu turda yeniden doğrulanmadı (`N11`); `N02` Cumhuriyet üzerinden doğrulanmış sayar. `[DIŞ, O]`
+- Önsöz: İmamoğlu. Bu turda yeniden doğrulanmadı; https://www.cumhuriyet.com.tr/haber/tartisma-yaratan-kitabin-yazari-sadece-iletisimci-gozuyle-bakiyorum-1700753
 - Fiyat (görüldüğü anda): D&R 194,74 TL (liste 260 TL), Kitapseç 213 TL, site mağazası 151 TL. `[DIŞ, D]` (aynı ürün sayfaları; fiyat değişebilir)
-- Çeviri: İngilizce "Journey of a Hero" adlı bir sürüm duyurulmuş (©2019 Kapital Medya), ama yayımlandığı görülmedi; tanıtım sitesinde yalnız kayıt formu var. `[DIŞ, D]` https://kahramaninyolculugukitap.com/ ; `N02`
+- Çeviri: İngilizce "Journey of a Hero" adlı bir sürüm duyurulmuş (©2019 Kapital Medya), ama yayımlandığı görülmedi; tanıtım sitesinde yalnız kayıt formu var. `[DIŞ, D]` https://kahramaninyolculugukitap.com/
 
 ### Erişim ve inceleme dayanağı
 
@@ -67,8 +67,8 @@ Sıra ve ilkeler Özkan'ın kitap dışı anlatımlarından derlendi. Uygulama b
 2. **Rakibi ve seçmeni ölç.** Rakibe SWOT, seçmene beklenti anketi ve odak grup. `[ÖZKAN-BEYAN, O]` (blog 2019; BirGün 21.05.2019). Araç: `A2`.
 3. **Konumlandırma, mesaj, ton.** Sonra yaratıcı iş. Araç: `A3`.
 4. **Risk senaryosu.** Seçim günü ve gecesi ile itiraz aşaması ayrı planlanır; Özkan bunu en büyük risk sayar, senaryo 3 ay önce. `[ÖZKAN-BEYAN, O]` (blog 17.05.2019)
-5. **Ajans strateji ve mesajı bağlar, sonra sahaya döner.** Kampanya sırasında düzenli rakip analizli toplantı ve sosyal dinleme. `[ÖZKAN-BEYAN, O]` (`N07`). Son dönemde günde 5–6 miting.
-6. **Seçim gecesi.** İki sandık veri kanalı, CHP iç ağı ve YSK karşılaştırması, anlatıyı yönetme. 1.919 okula bilişim görevlisi iddiası yalnız Özkan'a ait; CHP'li Adıgüzel benzer bir sistemi anlatıyor. `[ÖZKAN-BEYAN, O]` (blog 17.05.2019; `N02`). Araçlar: `A14`, `A15`, `A16`.
+5. **Ajans strateji ve mesajı bağlar, sonra sahaya döner.** Kampanya sırasında düzenli rakip analizli toplantı ve sosyal dinleme. `[ÖZKAN-BEYAN, O]`. Son dönemde günde 5–6 miting.
+6. **Seçim gecesi.** İki sandık veri kanalı, CHP iç ağı ve YSK karşılaştırması, anlatıyı yönetme. 1.919 okula bilişim görevlisi iddiası yalnız Özkan'a ait; CHP'li Adıgüzel benzer bir sistemi anlatıyor. `[ÖZKAN-BEYAN, O]` (blog 17.05.2019). Araçlar: `A14`, `A15`, `A16`.
 
 ### İlkeler (uygulama kuralı olarak)
 
@@ -79,7 +79,7 @@ Sıra ve ilkeler Özkan'ın kitap dışı anlatımlarından derlendi. Uygulama b
 | Gündemi ölç | "beka" söylemi Özkan'a göre ilk sıraların çok gerisinde (17.05 yazısında "ilk 30", 21.05'te "ilk 50"); öncelik pahalılık, işsizlik, trafik, çevre | `[ÖZKAN-BEYAN, O]` blog 2019; BirGün 2019 |
 | Ürkütmeyen dil | "değişim" yerine "İstanbul'a yeni bir başlangıç" (AKP seçmenini ürkütmemek için) | `[ÖZKAN-BEYAN, O]` Journo |
 | Yerelde kal | yalnız İstanbul; ulusal polemik yok; olumsuz dil yok; sevgi ve uzlaşma | `[ÖZKAN-BEYAN, O]` blog 2019; Journo |
-| Aday çifte kimliği | kişisel dindarlık ve kamusal demokrat kimliğin birlikte görünmesi | `[ÖZKAN-BEYAN, D]` `N02` |
+| Aday çifte kimliği | kişisel dindarlık ve kamusal demokrat kimliğin birlikte görünmesi | `[ÖZKAN-BEYAN, D]` https://www.birgun.net/makale/imamoglu-nun-kampanya-direktoru-ve-siyasi-danismani-ozkan-haksizligi-anlatacagiz-ama-kenti-unutmayacagiz-256566 |
 | Düşman medya | saldırıya cevap verme; her yayından söyleşi kabul et; rakipten söz etme | `[ÖZKAN-BEYAN, O]` Journo |
 | Görsel | üçgen işaret kalbe çevrildi | `[ÖZKAN-BEYAN, O]` Sözcü (`A8`) |
 | Slogan sürekliliği | 2014 sloganı "İmamoğlu varsa çözüm var" sürdürüldü; "Umut" teması | `[ÖZKAN-BEYAN, O]` BirGün 2019 (`A5`, `K01`) |
@@ -96,7 +96,7 @@ Sıra ve ilkeler Özkan'ın kitap dışı anlatımlarından derlendi. Uygulama b
 5. Konuyu 16 milyon seçmenin sorunu yap.
 6. Televizyon tartışmasına çık; stratejiden sapma.
 
-`[ÖZKAN-BEYAN, O]` bağımsız teyit: yok (BirGün 21.05.2019; Sözcü 25.06.2019). Seçim gecesinde yaklaşık 13 açıklama yapıldığı bilgisi `[ÖZKAN-BEYAN, D]` (`N02`). Araç: `A12`. Kampanya: `K03`.
+`[ÖZKAN-BEYAN, O]` bağımsız teyit: yok (BirGün 21.05.2019; Sözcü 25.06.2019). Seçim gecesinde yaklaşık 13 açıklama yapıldığı bilgisi `[ÖZKAN-BEYAN, D]`. Araç: `A12`. Kampanya: `K03`.
 
 ### Filmler (dipnot başlıklarından)
 
@@ -109,8 +109,7 @@ Sıra ve ilkeler Özkan'ın kitap dışı anlatımlarından derlendi. Uygulama b
 ### Sloganlar
 
 - "Her şey çok güzel olacak" ajans üretimi değildir; genç seçmen Berkay Gezgin'in sözünden doğdu. `[DIŞ, O]` https://12punto.com.tr/gundem/berkay-gezgin-her-sey-cok-guzel-olacak-sloganinin-hikayesini-anlatti-81897 ; https://anlatilaninotesi.com.tr/20190514/imamoglunun-kampanya-direktoru-ozkan-her-sey-daha-guzel-olacak-diyerek-kampanyamiza-yardim-etmis-1039045838.html . Tam günü tek kaynaklı.
-- Bazı iktidar yanlısı siteler sloganı FETÖ kaynaklı olmakla suçluyor `[İDDİA, D]` (superhaber; `N02`). Doğrulama yoktur.
-- "Mazbatamızı istiyoruz" aday ve parti söylemidir `[ADAY-PARTİ, O]` (`N02`).
+- "Mazbatamızı istiyoruz" aday ve parti söylemidir `[ADAY-PARTİ, O]`.
 - "İmamoğlu varsa çözüm var": odak grupta yaklaşık %90 hatırlandığını Özkan söylüyor. `[ÖZKAN-BEYAN, O]` bağımsız teyit: yok.
 
 Yarın uygulama: sahadan doğan sözü duy, sahiplen, ajans sloganı gibi sunma `[ÇIKARIM]` (`A5`).
@@ -120,7 +119,7 @@ Yarın uygulama: sahadan doğan sözü duy, sahiplen, ajans sloganı gibi sunma 
 | Terim | Kısa tanım | Dayanak |
 |---|---|---|
 | Kampanya Makinası | sorumlusu belli birimlerden oluşan, disiplinli ve hiyerarşik kampanya örgütü | `[ÖZKAN-BEYAN, O]` blog 2019 |
-| Kahramanın Yolculuğu | adayın hazırlık, sınav, darbe ve dönüş aşamalarıyla anlatılması (Campbell ve Vogler çerçevesi) | `[ÖZKAN-BEYAN, O]` kitap tanıtımı; `N02` |
+| Kahramanın Yolculuğu | adayın hazırlık, sınav, darbe ve dönüş aşamalarıyla anlatılması (Campbell ve Vogler çerçevesi) | `[ÖZKAN-BEYAN, O]` kitap tanıtımı; https://kahramaninyolculugukitap.com/ |
 | Yeni nesil siyaset | alt başlıktaki kavram; olumlu dil, gönüllü, araştırma ve dijitali birleştiren siyaset biçimi (tanım bizim) | `[ÇIKARIM, D]` |
 | İstanbul Gönüllüleri | parti üyeliğine bağlı olmayan sivil saha ve sandık ağı | `[DIŞ, O]` https://www.setav.org/dijital-medya/chpyi-bolen-kitap-kahramanin-yolculugu |
 | Öğrenilmiş çaresizlik | muhalefet seçmenindeki "kazanamayız" hali (SETA aktarımı) | `[DIŞ, D]` SETA |
@@ -150,23 +149,23 @@ Aynı çerçeve konuşmalarda da geçer: Brand Week 2019 oturumu (https://brandw
 | Tartışmayı izleyenlerin %28'i ilk kez münazara izledi | yok | yalnız Özkan |
 | 1.919 okula bilişim görevlisi | CHP'li Adıgüzel benzer sistemi anlatıyor, sayıyı değil | yalnız Özkan |
 | "Her Şey Çok Güzel Olacak" Ad*Watch'ta %15,2 (en çok hatırlanan 2.), beğenide 11. (78,1), 3 Felis | MediaCat (https://mediacat.com/2019un-en-etkili-6-kampanyasi/2/) | `[DIŞ, O]`; MediaCat tam bağımsız değil |
-| Kampanya bütçesi | kitapta yok (Kriter arama özeti: https://kriterdergi.com/kitaplik/bir-kampanyanin-kitabi) | dış rakamlar iddia: 710 bin TL sözleşme (Takvim) `[İDDİA, D]` ve 832.500 TL (VeryansınTV, Öykü'nün CHP'ye davası) `[İDDİA, D]` (`N02`) |
+| Kampanya bütçesi | kitapta yok (Kriter arama özeti: https://kriterdergi.com/kitaplik/bir-kampanyanin-kitabi) | dış rakamlar iddia: 710 bin TL sözleşme (Takvim) `[İDDİA, D]` ve 832.500 TL (VeryansınTV, Öykü'nün CHP'ye davası) `[İDDİA, D]` |
 
 Ödül (kitapla değil kampanyayla ilgili): Reed Awards 2020'de 2019 kampanyasına 5 ödül `[DIŞ, Y]` https://campaignsandelections.com/awards/reed-awards/2020-reed-award-winners/
 
 ### Ekip ve atıf
 
-- Kitaptaki ekip listesi sırası (Cumhuriyet, Sabah, Karar aktarımı): 1 İmamoğlu, 2 Özkan, 3 Murat Ongun, 6 Buğra Kavuncu (İYİ Parti il başkanı), 9 ve sonuncu Kaftancıoğlu. `[DIŞ, O]` (`N02`)
+- Kitaptaki ekip listesi sırası (Cumhuriyet, Sabah, Karar aktarımı): 1 İmamoğlu, 2 Özkan, 3 Murat Ongun, 6 Buğra Kavuncu (İYİ Parti il başkanı), 9 ve sonuncu Kaftancıoğlu. `[DIŞ, O]`
 - Zeyrek ayrıca Öykü Ajans, Emrah Şahan (proje koordinatörü), Melih Geçek (bilişim), Özgür Karabat, Fatih Keleş (lojistik ve finans) ve Burcu Aydın'ı (avukat) sayar. `[DIŞ, O]` https://www.sozcu.com.tr/2019/yazarlar/deniz-zeyrek/istanbulu-makina-mi-kazandi-5442592/
-- Ödül künyesi: kampanya direktörü ve stratejist Özkan; kreatif direktör Özer Özbey; metin Baskın Bıçakçı ve Ruhi Topçuoğlu; müşteri ilişkileri Mutlu Çağ; stratejist Hatice Özbaş; sanat Gülşah Üskent ve Erkan Kocaoğlu; grafik Soner Ugan ve Özgür Burma. Ongun bu künyede yok. `[AJANS-İŞ, O]` (MediaCat ödül sayfası, `N02`; tam bağımsız değil)
-- "Radikal Sevgi" çerçevesi literatürde (Journal of Democracy 31/2, 2020, Wuthrich ve Ingleby; Middle East Eye) CHP'den Ateş İlyas Başsoy'a atfedilir; Özkan'ın kitap anlatımlarında bulunamadı. Doğru ifade: Özkan'ın yönettiği İstanbul kampanyası; "Radikal Sevgi" çerçevesi literatürde Başsoy'a atfedilir. "Kazanan stratejiyi tek başına Özkan kurdu" deme. `[DIŞ, O]` (`N02`)
+- Ödül künyesi: kampanya direktörü ve stratejist Özkan; kreatif direktör Özer Özbey; metin Baskın Bıçakçı ve Ruhi Topçuoğlu; müşteri ilişkileri Mutlu Çağ; stratejist Hatice Özbaş; sanat Gülşah Üskent ve Erkan Kocaoğlu; grafik Soner Ugan ve Özgür Burma. Ongun bu künyede yok. `[AJANS-İŞ, O]` (MediaCat ödül sayfası https://mediacat.com/2019un-en-etkili-6-kampanyasi/2/ ; tam bağımsız değil)
+- "Radikal Sevgi" çerçevesi literatürde (Journal of Democracy 31/2, 2020, Wuthrich ve Ingleby; Middle East Eye) CHP'den Ateş İlyas Başsoy'a atfedilir; Özkan'ın kitap anlatımlarında bulunamadı. Doğru ifade: Özkan'ın yönettiği İstanbul kampanyası; "Radikal Sevgi" çerçevesi literatürde Başsoy'a atfedilir. "Kazanan stratejiyi tek başına Özkan kurdu" deme. `[DIŞ, O]`
 
 ### Tartışma ve eleştiri
 
 Zaman çizelgesi:
 
 1. **06.11.2019, Kaftancıoğlu** (Twitter, ad vermeden): yazarın kendini öne koyduğunu, verilerin eksik ya da yanlış olduğunu, parti örgütünün ve ittifak emeğine saygısızlık yapıldığını ileri sürdü; Seyit Torun paylaştı. `[İDDİA, O]` https://www.diken.com.tr/?p=743566 ; https://www.birgun.net/haber/kaftancioglu-ndan-imamoglu-nun-kampanya-direktorune-sert-tepki-chp-de-kim-kazandirdi-kavgasi-275407
-2. **06.11.2019, Özkan yanıtı:** Kaftancıoğlu'na saygı ve sevgi duyduğunu, bir hata varsa öğrenince anlayacağını söyledi. `[ÖZKAN-BEYAN, O]` https://anlatilaninotesi.com.tr/20191106/imamoglu-kitabini-yazan-necati-ozkan-canan-kaftancioglunu-severim-bir-yanlislik-varsa-ne-oldugunu-1040570906.html . Bazı CHP'lilerin Dilek İmamoğlu filmini fazla elit bulup kaldırılmasını istediği ve ön izleme talebinin reddedildiği de aktarılır `[ÖZKAN-BEYAN, O]` (`N02`).
+2. **06.11.2019, Özkan yanıtı:** Kaftancıoğlu'na saygı ve sevgi duyduğunu, bir hata varsa öğrenince anlayacağını söyledi. `[ÖZKAN-BEYAN, O]` https://anlatilaninotesi.com.tr/20191106/imamoglu-kitabini-yazan-necati-ozkan-canan-kaftancioglunu-severim-bir-yanlislik-varsa-ne-oldugunu-1040570906.html . Bazı CHP'lilerin Dilek İmamoğlu filmini fazla elit bulup kaldırılmasını istediği ve ön izleme talebinin reddedildiği de aktarılır `[ÖZKAN-BEYAN, O]`.
 3. **07.11.2019, Özkan:** kitabı siyasi amaçla değil iletişimci olarak, siyasetçiler için değil iletişimciler için yazdığını söyledi; Kaftancıoğlu'na doğrudan yanıt vermedi; CHP'nin slogan ve şarkıyı haftalar öncesinden hazırlama yaklaşımını eleştirdi. `[ÖZKAN-BEYAN, O]` https://www.cumhuriyet.com.tr/haber/tartisma-yaratan-kitabin-yazari-sadece-iletisimci-gozuyle-bakiyorum-1700753
 4. **08.11.2019, İmamoğlu:** yaklaşık 6 yıllık ortak çalışmayı ve Özkan'ın bakışını değerli buldu, ama "kahraman" nitelemesine şerh koydu, kendini öyle görmediğini, işin yeni başladığını ve ortak emeği sahiplendiğini söyledi. `[ADAY-PARTİ, Y]` https://www.birgun.net/haber/imamoglu-ndan-kahramanin-yolculugu-kitabi-aciklamasi-serh-koyuyorum-275669 . DW Türkçe'ye: Kaftancıoğlu'nun hakkına saygı duyduğunu, ama kamuya açık eleştiriyi doğru bulmadığını söyledi `[ADAY-PARTİ, O]` https://www.birgun.net/haber/imamoglu-ndan-kaftancioglu-nun-kitap-elestirisine-yanit-275767
 5. **Kılıçdaroğlu:** kitabı okumadığını, tartışmayı kitabın reklamı saydığını, örgütün iyi çalıştığını söyledi. `[ADAY-PARTİ, O]` https://www.gercekgundem.com/siyaset/132829/kilicdaroglundan-tartisma-konusu-olan-kahramanin-yolculugu-adli-kitapla-ilgili-ilk-yorum
@@ -182,7 +181,7 @@ Yorumlar:
 
 **Akademi ve okur.** Okuroğlu ve Dağtaş (Türkiye Sosyal Araştırmalar Dergisi 25(2), 379–406, 2021) kaynakçasında kitabı anar; son 10 günün 31 konuşmasını adayı kahraman, rakibi olumsuz çerçeveleyen yapı olarak inceler. `[DIŞ, O]` https://dergipark.org.tr/tr/pub/tsadergisi/issue/64726/783262 . Kriter'de M. Akif Memmi kitabı önemli bulur `[DIŞ, D]` (arama özeti). Okur yorumları karışık (1000kitap 6/10, arama özeti) `[DIŞ, D]`. Doğrulanmış tez atfı bulunamadı.
 
-**Sonraki hukuki durum (kitaba ilişkin değil).** Özkan 23 Mart 2025'te tutuklandı ve hâlâ tutuklu; İBB davasında savcı 21 Aralık 2026'da örgüt üyeliğinden ceza istedi. Kesinleşmiş hüküm yok, Özkan suçlamaları reddediyor. `[DIŞ, Y]` (`N10`, `N11`)
+**Sonraki hukuki durum (kitaba ilişkin değil).** Özkan 23 Mart 2025'te tutuklandı ve hâlâ tutuklu; İBB davasında savcı 21 Aralık 2026'da örgüt üyeliğinden ceza istedi. Kesinleşmiş hüküm yok, Özkan suçlamaları reddediyor. `[DIŞ, Y]`
 
 ### Modele katkı
 
@@ -201,7 +200,7 @@ Tamamı bizim çıkarımımızdır `[ÇIKARIM]`, dayanak yukarıdaki alanlardır
 
 ### Kaynaklar ve güven
 
-Ana kaynaklar: içindekiler ve dipnot arşivi (necatiozkan.com.tr), mağaza kayıtları, blog 17.05.2019, BirGün 21.05.2019, Journo 15.01.2020, Sözcü 25.06.2019, Artı Gerçek 13.05.2023, Unbias 05.09.2025 ve tartışma haberleri. Notlar: `N02`, `N07`, `N08`, `N10`, `N11`, `N12`.
+Ana kaynaklar: içindekiler ve dipnot arşivi (necatiozkan.com.tr), mağaza kayıtları, blog 17.05.2019, BirGün 21.05.2019, Journo 15.01.2020, Sözcü 25.06.2019, Artı Gerçek 13.05.2023, Unbias 05.09.2025 ve tartışma haberleri.
 
 Kart güveni: künye `Y`; yöntem `O` (tek taraflı beyan, kitap okunmadı); rakamlar `D`; tartışma olayları `O`/`Y`.
 
@@ -211,7 +210,7 @@ Kart güveni: künye `Y`; yöntem `O` (tek taraflı beyan, kitap okunmadı); rak
 
 - MediaCat, İstanbul, 2002, 317 sayfa, resimli. Kapakta yazar Özkan; Ali Atıf Bir "ek yazar" ya da katkıda bulunan olarak geçer, rolü belirtilmemiş. `[DIŞ, Y]` https://katalog.hacettepe.edu.tr/client/tr_TR/default_tr/search/detailnonmodal/ent:$002f$002fSD_ILS$002f0$002fSD_ILS:89873/ada ; https://books.google.com.tr/books/about/T%C3%BCrkiye_ve_d%C3%BCnyadan_%C3%B6rneklerle_se%C3%A7im.html?id=DU-OAAAAMAAJ
 - ISBN 9789758378760 (katalog). Bazı satıcılarda 9799758378769 geçer; ISBN-10 kökü aynı (9758378767). `[DIŞ, O]` https://www.simurgkitabevi.com/secim-kazandiran-kampanyalar-turkiye-ve-dunyadan-orneklerle-2002 ; https://www.kitapyurdu.com/kitap/secim-kazandiran-kampanyalar-turkiye-ve-dunyadan-orneklerle/48956.html ; https://www.kolnkutuphane.de/secim-kazandiran-kampanyalar-69420
-- 2014 baskısı: 03.02.2014, 360 sayfa. Baskı numarası bilinmiyor; bir kaynak 2002 yılıyla "3. baskı" anar. `[DIŞ, D]` (`N02`, `N03`)
+- 2014 baskısı: 03.02.2014, 360 sayfa. Baskı numarası bilinmiyor; bir kaynak 2002 yılıyla "3. baskı" anar. `[DIŞ, D]`
 - Site mağazası fiyatı: 190,00 TL (görüldüğü anda). `[DIŞ, D]` (https://necatiozkan.com.tr/urun/4905/)
 - Çeviri bulunamadı.
 
@@ -222,7 +221,7 @@ Kart güveni: künye `Y`; yöntem `O` (tek taraflı beyan, kitap okunmadı); rak
 
 ### Ana tez
 
-Kampanyalar 1946–2002 Türkiye seçimleri ile ABD ve İngiltere deneyimlerinden ders çıkarılarak okunabilir; başarının belirli etkenleri vardır. Kitabın dört ayağı: Türk kampanya tarihi, dünyadan kazanan kampanyalar, etkili siyasal iletişim ilkeleri ve danışmanlığın temelleri. Bu tez tanıtım düzeyinden alınmıştır; kitabın argümanı ayrıca okunmadı. Bağımsız teyit: yok. `[ÖZKAN-BEYAN, D]` (`N02`, `N03`; https://necatiozkan.blogspot.com/2007/)
+Kampanyalar 1946–2002 Türkiye seçimleri ile ABD ve İngiltere deneyimlerinden ders çıkarılarak okunabilir; başarının belirli etkenleri vardır. Kitabın dört ayağı: Türk kampanya tarihi, dünyadan kazanan kampanyalar, etkili siyasal iletişim ilkeleri ve danışmanlığın temelleri. Bu tez tanıtım düzeyinden alınmıştır; kitabın argümanı ayrıca okunmadı. Bağımsız teyit: yok. `[ÖZKAN-BEYAN, D]` (https://necatiozkan.blogspot.com/2007/)
 
 ### Yapı
 
@@ -242,7 +241,7 @@ Kitabın yöntem adımları hiçbir kaynakta yok: **bulunamadı**. Aşağıdaki 
 
 ### Kavram sözlüğü
 
-Kitaba özgü kavram tanımı bulunamadı (`N02`, `N03`).
+Kitaba özgü kavram tanımı bulunamadı.
 
 ### Örnek verdiği kampanyalar
 
@@ -259,7 +258,7 @@ Kitaba özgü kavram tanımı bulunamadı (`N02`, `N03`).
 
 ### Tartışma ve eleştiri
 
-İnceleme yazısı ya da akademik eleştiri bulunamadı. Kitapyurdu'nda 2015–2025 arası 5 okur yorumu var; biri kitabı yüksek lisans tezinde kullandığını söylüyor. Goodreads kaydı var. `[DIŞ, D]` (`N02`). Fenerbahçe Üniversitesi PRA304 dersi kitabı kaynak olarak listeliyor `[DIŞ, D]` (arama özeti) https://ois.fbu.edu.tr/bilgipaketi/eobsakts/ders/ders_id/24106/program_kodu/0201001/s/6/st/M/ln/tr
+İnceleme yazısı ya da akademik eleştiri bulunamadı. Kitapyurdu'nda 2015–2025 arası 5 okur yorumu var; biri kitabı yüksek lisans tezinde kullandığını söylüyor. Goodreads kaydı var. `[DIŞ, D]`. Fenerbahçe Üniversitesi PRA304 dersi kitabı kaynak olarak listeliyor `[DIŞ, D]` (arama özeti) https://ois.fbu.edu.tr/bilgipaketi/eobsakts/ders/ders_id/24106/program_kodu/0201001/s/6/st/M/ln/tr
 
 ### Modele katkı
 
@@ -268,7 +267,7 @@ Kitaba özgü kavram tanımı bulunamadı (`N02`, `N03`).
 
 ### Kaynaklar ve güven
 
-Katalog, Google Books, satıcı sayfaları, blog 2007, Fikir Turu, `N02`, `N03`, `N08`. Güven: künye `Y`; içerik ve yöntem `D`.
+Katalog, Google Books, satıcı sayfaları, blog 2007, Fikir Turu. Güven: künye `Y`; içerik ve yöntem `D`.
 
 ## B3: Seçim Zamanı 2004
 
@@ -277,7 +276,7 @@ Katalog, Google Books, satıcı sayfaları, blog 2007, Fikir Turu, `N02`, `N03`,
 - Özkan adıyla site mağazasında "Seçim Zamanı" adlı ürün satılıyor (178 TL); sayfada künye yok. `[DIŞ, O]` https://necatiozkan.com.tr/urun/secim-zamani/
 - Özkan'ın 2007 blog listesi: MediaCat İstanbul, 2005–2006, 2004–2005 yerel, genel, cumhurbaşkanlığı ve AP seçimleri ile Avrupa demokrasilerinde referandumların analizi. `[ÖZKAN-BEYAN, O]` https://necatiozkan.blogspot.com/2007/
 - biyografiler.com "Seçim Zamanı 2004" (2004) adını listeliyor. Aynı site "4 kitap, 2 telif 2 editörlük" diyor; bu düşük güvenlidir. `[DIŞ, D]` https://www.biyografiler.com/kimdir/necati-ozkan
-- Telif mi derleme mi: künye doğrulanmadı (`N11`). ISBN, sayfa bulunamadı.
+- Telif mi derleme mi: künye doğrulanmadı. ISBN, sayfa bulunamadı.
 - Yıl çelişkisi: cilt adı 2004, blog listesi yayın için 2005–2006 diyor.
 
 ### Erişim ve inceleme dayanağı
@@ -321,7 +320,7 @@ Yok (şimdilik).
 
 ### Kaynaklar ve güven
 
-Site ürün sayfası, blog 2007, biyografiler.com; `N02`, `N03`, `N11`. Güven `D`.
+Site ürün sayfası, blog 2007, biyografiler.com, https://www.biyografiler.com/kimdir/necati-ozkan. Güven `D`.
 
 ## B4: Seçim Zamanı 2005
 
@@ -390,7 +389,7 @@ Küçük bir merkez ekip geniş bir seçmen kitlesine ulaşabilir; Obama modelin
 
 ### Yapı
 
-Tanıtıma göre: ABD seçim arka planı, Demokrat ön seçim, Obama'nın yaşamı ve kariyeri, kampanya ayrıntıları. `[AJANS-İŞ, D]` (`N02`)
+Tanıtıma göre: ABD seçim arka planı, Demokrat ön seçim, Obama'nın yaşamı ve kariyeri, kampanya ayrıntıları. `[AJANS-İŞ, D]`
 
 ### Yöntem ve adımlar
 
@@ -449,7 +448,7 @@ Bağımsız eleştiri bulunamadı. İlgili sektör yazısı: Brand Week 2013'te 
 
 ### Kaynaklar ve güven
 
-Kitapyurdu, Kitapseç, D&R kayıtları; 2009 Pİ yazısı ve söyleşi (blog); MediaCat 2013; `N02`, `N03`, `N07`. Güven: künye `Y`; yöntem `O` (kitap değil, yazı).
+Kitapyurdu, Kitapseç, D&R kayıtları; 2009 Pİ yazısı ve söyleşi (blog); MediaCat 2013. Güven: künye `Y`; yöntem `O` (kitap değil, yazı).
 
 ## B6: Tutuklulukta yazıldığı bildirilen kitaplar (teyitsiz)
 
@@ -459,7 +458,7 @@ Yok. Eşinin anlatımına göre (tek kaynak, arama özeti) yaklaşık 3 yayımla
 
 ### Erişim ve inceleme dayanağı
 
-**İncelenemedi.** Tam metne erişilemedi; kart ikincil kaynaklara dayanır. 2025–26'da yayımlanmış kitap ya da derleme, çeviri, önsöz, bölüm ya da rapor bulunamadı (`N02`, `N03`).
+**İncelenemedi.** Tam metne erişilemedi; kart ikincil kaynaklara dayanır. 2025–26'da yayımlanmış kitap ya da derleme, çeviri, önsöz, bölüm ya da rapor bulunamadı.
 
 ### Ana tez
 
@@ -499,7 +498,7 @@ Kitap değil ama aynı dönemden: Hakikat Mektupları #1–#8 (9 Ocak, 11 Şubat
 
 ### Kaynaklar ve güven
 
-Medyascope (arama özeti), site; `N02`, `N08`. Güven `D`.
+Medyascope (arama özeti), site. Güven `D`.
 
 ## 4. Makaleler, köşe yazıları, yazı dizileri
 
@@ -655,8 +654,8 @@ Hiçbir kitabın tam metni incelenemedi: ücretli ürünler için satın alma ya
 |---|---|---|---|
 | `content` (PDF, Bilgi Üniversitesi tezi, 180 bin gönüllü bilgisi) | https://openaccess.bilgi.edu.tr/server/api/core/bitstreams/c4ce4acd-ee27-4c8e-8961-ba36912bab16/content | bilinmiyor | `B1` gönüllü rakamı için bakılabilir |
 | `article-file/1546958` (PDF) | https://dergipark.org.tr/en/download/article-file/1546958 | bilinmiyor | 2019 kampanyası |
-| `article-file/790875` (PDF) | dergipark (`N12`) | bilinmiyor | 2019 kampanyası |
-| `Akyol_Ahval_Istanbul.pdf` | `N12` | bilinmiyor | 2019 kampanyası |
+| `article-file/790875` (PDF) | dergipark | bilinmiyor | 2019 kampanyası |
+| `Akyol_Ahval_Istanbul.pdf` | https://clips.cato.org/sites/default/files/Akyol_Ahval_Istanbul.pdf | bilinmiyor | 2019 kampanyası |
 
 Kitaplara ait PDF ya da EPUB görülmedi.
 

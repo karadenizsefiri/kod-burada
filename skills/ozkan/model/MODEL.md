@@ -6,7 +6,7 @@ Veri kesim tarihi: 25 Aralık 2026. Hukuki süreç satırları (`HUKUKI-CERCEVE.
 
 **Amaç:** Yeni bir kampanya ya da iletişim projesinde strateji, hikâye, mesaj, yaratıcı iş ve pazarlama kurarken Özkan'ın yöntem izini kontrollü biçimde uygulamak.
 
-**Ne zaman okunur:** "Özkan'a göre kur" ya da "Özkan'a göre uyarla" dendiğinde; kampanya planı, slogan, film, saha veya dijital planı yazılırken. "Özkan olsa bunu nasıl yapardı" türü her soruda bu dosyadan sonra `OZKAN-GIBI-DUSUN.md` okunur; yanıt oradaki düşünme sırası (§2) ve şablonla (§4) verilir. Basın ve kriz yanıtı için `murat-ongun\MODEL.md` (bkz. §14).
+**Ne zaman okunur:** "Özkan'a göre kur" ya da "Özkan'a göre uyarla" dendiğinde; kampanya planı, slogan, film, saha veya dijital planı yazılırken. "Özkan olsa bunu nasıl yapardı" türü her soruda bu dosyadan sonra `OZKAN-GIBI-DUSUN.md` okunur; yanıt oradaki düşünme sırası (§2) ve şablonla (§4) verilir. Zorunlu okuma dar tutulur; bölüm listesi `SKILL.md` "Sıra" başlığındadır. Basın ve kriz yanıtı için `murat-ongun\MODEL.md` (bkz. §14).
 
 **Ayrıntı dosyaları**
 
@@ -15,7 +15,6 @@ Veri kesim tarihi: 25 Aralık 2026. Hukuki süreç satırları (`HUKUKI-CERCEVE.
 | `KITAPLAR.md` | `B1`-`B6`, `Y1`-`Y37` | Kitaplar ve yazılar |
 | `KAMPANYA-KUTUPHANESI.md` | `K01`-`K12` | Kampanya kartları |
 | `YARATICI-ARAC-SETI.md` | `A1`-`A16` | Şablonlar ve kontrol listeleri |
-| ham araştırma notu (bu sürümde yok) | `N00`-`N12` | Kaynak notları; `N11` ve `N12` doğrulama, çelişkide geçerli |
 | anlatı raporu (bu sürümde yok) | yok | Anlatı raporu |
 | `OZKAN-GIBI-DUSUN.md` | `D01`-`D49`, `KA1`-`KA7`, `ÖR1`-`ÖR4` | Yanıt protokolü: düşünme sırası, okuma haritası, yanıt şablonu, karar ağaçları, durum kataloğu |
 | `KANIT-TABANI.md` | `E01`-`E30` | Bilimsel kanıt: her ilkenin kanıt hükmü, kanıtın yöntemi düzelttiği 10 yer |
@@ -35,17 +34,17 @@ Veri kesim tarihi: 25 Aralık 2026. Hukuki süreç satırları (`HUKUKI-CERCEVE.
 
 | Alan | Bilgi |
 |---|---|
-| Doğum | 20 Mayıs 1960, Ankara (yalnız ansiklopedik kaynaklar) `[DIŞ, O]` `N11` |
-| Eğitim | Kara Harp Okulu 1981; Ankara Hukuk 1983-87; ODTÜ MBA 1997-99'da okudu (bitirme teyitsiz) `[ÖZKAN-BEYAN, O]` `N01` `N11` |
-| Ordudan ayrılış (1983) | Özkan: mahkemesiz ihraç, 2012'de iade, kıdemli albay olarak emeklilik `[ÖZKAN-BEYAN, O]`; ansiklopedik kayıt: kararnameyle emeklilik `[DIŞ, O]` `N11` |
-| Ajans | Öykü Reklam Ajansı, sonra Öykü / Dialogue International. Ankara 1985, İstanbul 2001 `[ÖZKAN-BEYAN, O]`. Kapanışı 27 Kasım 2026'da Özkan cezaevinden duyurdu `[DIŞ, Y]` `N11` |
-| Uluslararası görevler | EAPC başkanlığı 2014-2016 `[DIŞ, Y]`; Dialogue International dünya başkanlığı 2012-2015 `[DIŞ, O]`; IAPC başkan yardımcılığı ve kurul üyeliği 2020-2024 `[DIŞ, O]` `N11` |
+| Doğum | 20 Mayıs 1960, Ankara (yalnız ansiklopedik kaynaklar) `[DIŞ, O]` https://www.biyografiler.com/kimdir/necati-ozkan |
+| Eğitim | Kara Harp Okulu 1981; Ankara Hukuk 1983-87; ODTÜ MBA 1997-99'da okudu (bitirme teyitsiz) `[ÖZKAN-BEYAN, O]` https://www.kongre.tzv.org.tr/2022/konusmaci/necati-ozkan/ |
+| Ordudan ayrılış (1983) | Özkan: mahkemesiz ihraç, 2012'de iade, kıdemli albay olarak emeklilik `[ÖZKAN-BEYAN, O]`; ansiklopedik kayıt: kararnameyle emeklilik `[DIŞ, O]` https://www.biyografiler.com/kimdir/necati-ozkan |
+| Ajans | Öykü Reklam Ajansı, sonra Öykü / Dialogue International. Ankara 1985, İstanbul 2001 `[ÖZKAN-BEYAN, O]`. Kapanışı 27 Kasım 2026'da Özkan cezaevinden duyurdu `[DIŞ, Y]` https://velev.press/politika/imamoglunun-kampanyasini-yuruten-necati-ozkanin-41-yillik-ajansi-kapandi/ |
+| Uluslararası görevler | EAPC başkanlığı 2014-2016 `[DIŞ, Y]`; Dialogue International dünya başkanlığı 2012-2015 `[DIŞ, O]`; IAPC başkan yardımcılığı ve kurul üyeliği 2020-2024 `[DIŞ, O]` https://eapc.eu/become-a-member/current-members/turkey/necati-ozkan/ ; https://mediacat.com/dialogue-internationalin-dunya-baskani-necati-ozkan/ ; https://www.eapc.eu/new-iapc-board-elected/ |
 | Kitaplar | Özkan 5 kitap der. "Kahramanın Yolculuğu" (2019, `B1`), "Seçim Kazandıran Kampanyalar" (`B2`), "Seçim Zamanı" (2004, 2005; `B3`, `B4`), "Obama'nın Liderlik Sırları" (`B5`); tutukluluk kitapları yayımlanmadı (`B6`) |
 | Başlıca kampanyalar | 2009 İstanbul, Kılıçdaroğlu, kayıp (`K06`); 2014 Beylikdüzü (`K01`); 2019 İBB iki seçim (`K02`, `K03`); 2024 İBB (`K04`); KA.DER (`K10`); turizm, Paraf (`K11`) |
-| Ödüller | Öykü, Reed kazanan listelerinde 2016'da 3 (KA.DER), 2017'de 2, 2020'de 5, 2025'te 4 (İstanbul 2019 ve 2024) ödülle yer alıyor `[DIŞ, Y]`. Pollie 2025'te 12 `[ÖZKAN-BEYAN, O]`. IAPC Demokrasi Madalyası ve EAPC Avrupa Demokrasi Ödülü (2025) tanınma ödülleridir `[DIŞ, Y]` `N11` |
-| Hukuki durum | 19 Mart 2025'te gözaltı, 23 Mart 2025'te tutuklama, hâlâ tutuklu. İBB davasında savcılık 21 Aralık 2026 mütalaasında örgüt üyeliğinden ceza istedi; savunmalar 4 Ocak 2027'de. Ayrı "casusluk" davasında 23 Aralık 2026'da ara mütalaa ve tutukluluğun devamı; esas hakkında mütalaa henüz yok, duruşma 16 Mart 2027. Özkan reddediyor; IAPC tahliye istedi. **Kesinleşmiş hüküm bildirilmiyor** `[DIŞ, Y]` `N11` `K12` |
+| Ödüller | Öykü, Reed kazanan listelerinde 2016'da 3 (KA.DER), 2017'de 2, 2020'de 5, 2025'te 4 (İstanbul 2019 ve 2024) ödülle yer alıyor `[DIŞ, Y]`. Pollie 2025'te 12 `[ÖZKAN-BEYAN, O]`. IAPC Demokrasi Madalyası ve EAPC Avrupa Demokrasi Ödülü (2025) tanınma ödülleridir `[DIŞ, Y]` https://eapc.eu/?p=864 |
+| Hukuki durum | 19 Mart 2025'te gözaltı, 23 Mart 2025'te tutuklama, hâlâ tutuklu. İBB davasında savcılık 21 Aralık 2026 mütalaasında örgüt üyeliğinden ceza istedi; savunmalar 4 Ocak 2027'de. Ayrı "casusluk" davasında 23 Aralık 2026'da ara mütalaa ve tutukluluğun devamı; esas hakkında mütalaa henüz yok, duruşma 16 Mart 2027. Özkan reddediyor; IAPC tahliye istedi. **Kesinleşmiş hüküm bildirilmiyor** `[DIŞ, Y]` `K12` https://www.evrensel.net/haber/6015176/casusluk-davasinda-ara-karar-merdan-yanardag-ev-hapsiyle-tahliye-edildi |
 | Yaptığını söylediği | Seçim kampanyasını dış hizmet olarak yürüttü; sözleşmeler CHP ile; İstanbul Senin için tanıtım filmi `[ÖZKAN-BEYAN, O]` `K12` |
-| Yapmadığını söylediği | İBB'de görevi ve ihalesi yok; İBB ile para akışı yok; suçlamaları reddediyor `[ÖZKAN-BEYAN, O]` `K12` `N10` |
+| Yapmadığını söylediği | İBB'de görevi ve ihalesi yok; İBB ile para akışı yok; suçlamaları reddediyor `[ÖZKAN-BEYAN, O]` `K12` https://necatiozkan.com.tr/necati-ozkan-savunma-metni/ |
 
 ## 2. Atıf katmanları
 
@@ -123,7 +122,7 @@ Teper: taban ihmal edilir ya da CHP tarzı yaklaşık %30 sandığa gitmeme risk
 
 **İ7 Araştırma karar değiştirir** `[ÖZKAN-BEYAN, O]`
 Yapar: rakip SWOT'u, seçmen araştırması, gündem ölçümü; sonucu mesaj ve bütçe kararına bağlar.
-Dayanak: `B1`, `A2`, `K02`, `N07`.
+Dayanak: `B1`, `A2`, `K02`.
 İşler: bulgu bir kararı değiştirebiliyorsa.
 Teper: yalnız rapor olarak kalırsa; yarış anketini yayımlamak da ayrı risktir (`Y29`).
 
@@ -141,7 +140,7 @@ Teper: aday geç belli olursa 8 haftalık plan 3 haftaya sıkışır (2014 beyan
 
 **İ10 Seçim günü ve gecesi ayrı plandır** `[ÖZKAN-BEYAN, O]`
 Yapar: risk ve itiraz senaryolarını üç ay önceden yazar; iki veri kanalı, YSK ile karşılaştırma, tek açıklayıcı.
-Dayanak: `B1`, `A14`, `K02`; parti örgütü de sahiplenir `[ADAY-PARTİ, O]` `N12`.
+Dayanak: `B1`, `A14`, `K02`; parti örgütü de sahiplenir `[ADAY-PARTİ, O]`.
 İşler: yakın yarış ve güven sorunu varsa.
 Teper: tek veri hattı ya da hazır olmayan açıklama.
 
@@ -159,7 +158,7 @@ Teper: kampanya yalnız şikâyete dönerse; kanıtsız "oy çalındı" dili ür
 
 **İ13 Satmıyorsa yaratıcı değildir** `[ÖZKAN-BEYAN, O]`
 Yapar: yaratıcı işi tek büyük fikre bağlar ve oy artışıyla (satış gibi) değerlendirir.
-Dayanak: `N06`, `Y2`.
+Dayanak: `Y2`.
 İşler: ölçülebilir hedef varsa.
 Teper: etki kanıtlanamayan savunuculuk işlerinde satış ölçütü yanıltır (`K10`) `[ÇIKARIM]`.
 
@@ -315,9 +314,9 @@ Genişletilmiş durum kataloğu (`D` kodları) ve karar ağaçları (`KA1`-`KA7`
 
 ### (a) İç zayıflıklar
 - Kaybedilen işler var: 2009 İstanbul, 2014 Ankara ve İstanbul (`K06`, `K12`).
-- Kanıtın büyük bölümü Özkan'ın beyanı; yöntem ve sayıların çoğu teyitsiz (`N11`, `N12`).
+- Kanıtın büyük bölümü Özkan'ın beyanı; yöntem ve sayıların çoğu teyitsiz.
 - Negatif kampanya: 2011'de inanmadığı negatif kampanyayı reddettiğini söyler; 2020'de rakibin zayıf noktasına basmayı anlatır. Bu bir gerilimdir (ana strateji mi, fırsat mı) (`A12`).
-- Dijital: 2025'te dijitalin kendi alanı olmadığını söylediği aktarılır; 2019 blogunda dijital makinenin birimidir. Kısmi gerilim (`N12`).
+- Dijital: 2025'te dijitalin kendi alanı olmadığını söylediği aktarılır; 2019 blogunda dijital makinenin birimidir. Kısmi gerilim.
 - Benzerlik tartışmaları: Paraf filmi (Özkan üç sahnede benzerliği kabul etti) ve kitaba intihal iddiası `[İDDİA: Sabah, D]`, incelenmedi (`K12`).
 - Danışman görünürlüğü eleştirisi: kitap kampanyacıları öne çıkardı, örgüt ve ittifak eksik kaldı eleştirisi `[ADAY-PARTİ, Y]` (`K12`).
 
@@ -349,8 +348,8 @@ Genişletilmiş durum kataloğu (`D` kodları) ve karar ağaçları (`KA1`-`KA7`
 | Aracı ya da taşeron üzerinden ödeme düzeni olduğu ileri sürülen yapılar | İddia; uyarı: her ödeme doğrudan, faturalı, banka yoluyla (`K12`) |
 | Rakip hakkında doğrulanmamış iddia paylaşımı | Geri tepti |
 | Benzerliğe açık yaratıcı iş | Paraf ve intihal tartışması |
-| Ödül sayısını şişirme ve toplamları olgu gibi sunma | 45+, 70+, 80+ gibi toplamlar teyitsiz; kurum listeli sayılar kullanılır (`N11`) |
-| Teyitsiz rakamları olgu gibi kullanma | Tanınırlık %14,4'ten %94'e (sonda %96), gönüllü 225 bin gibi sayılar yalnız Özkan beyanı; kaynakla yazılır (`N12`); gönüllü sayıları kaynağa göre değişir (`DJ50`-`DJ55`) |
+| Ödül sayısını şişirme ve toplamları olgu gibi sunma | 45+, 70+, 80+ gibi toplamlar teyitsiz; kurum listeli sayılar kullanılır |
+| Teyitsiz rakamları olgu gibi kullanma | Tanınırlık %14,4'ten %94'e (sonda %96), gönüllü 225 bin gibi sayılar yalnız Özkan beyanı; kaynakla yazılır; gönüllü sayıları kaynağa göre değişir (`DJ50`-`DJ55`) |
 | Özel hayat, aile, sağlık bilgisi | Kampanya yöntemine katkısı yok; etik sınır |
 
 ## 13. Uyarlama protokolü ve çıktı şablonu

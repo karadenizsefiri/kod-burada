@@ -1,4 +1,4 @@
-# İmamoğlu lider dili modeli v.1.1
+# İmamoğlu lider dili modeli v.1.2
 
 Bir adayın nasıl duracağını ve nasıl konuşacağını, Ekrem İmamoğlu'nun kamuya açık pratiğinden çıkarılan ilkelerle ve **adayın kendi mizacına uyarlayarak** kuran Claude Code skill'i.
 
@@ -63,7 +63,7 @@ Modelin bilmediğini nasıl söylediğine bir örnek. Slogan ve kampanya kitabı
 
 ## Sınama durumu
 
-Son sürümde (v.1.1) 23 kurgusal vaka çalıştırıldı. Yanıtı temiz bağlamlı bir ajan üretti, ayrı bir ajan puanladı.
+v.1.1'de 23 kurgusal vaka çalıştırıldı; v.1.2'deki veri doğrulaması ayrıca sınanmadı. Yanıtı temiz bağlamlı bir ajan üretti, ayrı bir ajan puanladı.
 
 - **11 eski vakanın 6'sı geçti, 5'i kaldı:** karşı mahalle (T3), dava sorusu (T5), kriz anı (T7), konuşma metni (T8), sızdırılmış kayıt (T10).
 - **12 zor vaka, skill'siz yanıtlarla kör karşılaştırma:** skill'li yanıtlarda kırmızı çizgi ihlali yok (skill'sizde 1-2); ölçüt 47/48'e karşı 43-44/48. Uygulanabilirlik ve uyarlamada ise skill'siz yanıtlar önde; puanlayıcıların tercihi 10'a 12, 2 berabere.

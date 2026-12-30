@@ -4,18 +4,21 @@
 Kullanım: python tools/test_dogrula.py
 """
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
+# sürüm her güncellemede arttığı için beklenen değer CHANGELOG'dan okunur
+IMAMOGLU = re.search(r"^## (v\.\d+\.\d+)", (KOK / "skills/imamoglu/CHANGELOG.md").read_text(encoding="utf-8"), re.M)[1]
 # (dosya, eski, yeni, çıktıda beklenen) ; eski None ise sona eklenir, yeni None ise dosya silinir
 BOZMALAR = [
     ("skills/ongun/evals/vakalar.md", "", None, "zorunlu dosya yok: evals/vakalar.md"),
     ("skills/ozkan/SKILL.md", "name: ozkan", "name: baska", "frontmatter `name`"),
     ("skills/sirbistan/CHANGELOG.md", "## v.1.1", "## v.1.10", "ikinci sayı 1-9"),
-    ("skills/imamoglu/SKILL.md", "v.1.1", "v.1.2", "sürüm v.1.1 olmalı"),
+    ("skills/imamoglu/SKILL.md", IMAMOGLU, "v.9.9", f"sürüm {IMAMOGLU} olmalı"),
     ("README.md", None, "\n[x](yok.md)\n", "bozuk bağlantı: yok.md"),
     ("README.md", None, "\n[x](#olmayan-baslik)\n", "başlık çapası yok: #olmayan-baslik"),
     ("skills/ongun/SKILL.md", None, "\n[x](../../README.md)\n", "skill klasörü dışına"),

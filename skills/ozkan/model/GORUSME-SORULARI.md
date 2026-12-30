@@ -19,7 +19,7 @@ Kısaltmalar: MDL = `MODEL.md`, KK = `KAMPANYA-KUTUPHANESI.md`, TZ = `TURKIYE-ZE
 |---|---|---|---|
 | | **A. Özkan ya da ajans ekibiyle çalışmış birine** | | |
 | `GS01` | Brief'ten filme iş sırası gerçekten rakip, araştırma, konum, mesaj mıydı; nerede atlandı? | MDL `İ1`, TKY `TK01` | `İ1` etiketi ve güveni |
-| `GS02` | Bir araştırma bulgusu hangi mesaj ya da bütçe kararını değiştirdi? Örnek ve tarih. | MDL `İ7`, KK N07 | `İ7` satırı; `TK01` güveni |
+| `GS02` | Bir araştırma bulgusu hangi mesaj ya da bütçe kararını değiştirdi? Örnek ve tarih. | MDL `İ7` | `İ7` satırı; `TK01` güveni |
 | `GS03` | Sloganlar önceden seçmende sınandı mı; hangi adaylar elendi? | MDL `İ2`, `E03` | `İ2`, `A1` uygulama notu |
 | `GS04` | Rakibin adını anma ve negatif iş konusunda 2014 ve 2019'da kural neydi; istisnası oldu mu? | MDL `İ5`, §11 gerilimi | §11 "negatif" satırı, §15 çelişkiler |
 | `GS05` | Tek karar hattında son sözü kim söylüyordu; aday, parti ve ajans çatışınca ne oldu? | MDL `İ8`, §14 | `İ8` satırı, §2 "Kimin işi" |
@@ -33,7 +33,7 @@ Kısaltmalar: MDL = `MODEL.md`, KK = `KAMPANYA-KUTUPHANESI.md`, TZ = `TURKIYE-ZE
 | `GS12` | İstanbul Gönüllüleri ile parti örgütü arasında görev ayrımı ve itiraz oldu mu? | OGD `D22` | `D22` etiketi; MDL `İ11` |
 | `GS13` | Gönüllülere yazılı sınır (ne söylenir, ne yapılmaz) verildi mi? | MDL `İ11` | `İ11`, `A10` |
 | `GS14` | Sandık gecesi planı kâğıtta var mıydı; kim, hangi adımı yaptı? | MDL `İ10` | `İ10`, `A14` |
-| `GS15` | 2019 "çalışmıyor" algısı ve tanınırlık ölçümü hangi şirketle, kaç dalga yapıldı? | MDL §15 teyitsizler, KK N12 | §15; KK rakam satırları |
+| `GS15` | 2019 "çalışmıyor" algısı ve tanınırlık ölçümü hangi şirketle, kaç dalga yapıldı? | MDL §15 teyitsizler | §15; KK rakam satırları |
 | `GS16` | "Her şey çok güzel olacak" kampanyaya nasıl alındı; kimin kararıydı? | MDL §2, KK `K03` | §2 satırı, `K03` |
 | `GS17` | Basın ekibi ile ajans çatışınca "rakibin gündemine girme" mi "hızlı yanıt" mı seçildi? | MDL §14 | §14 çatışma kuralı |
 | `GS18` | Aile filmi ya da diğer filmler yayın öncesi ön teste girdi mi? | MDL §7 film | §7 (ön test önerisi) |
