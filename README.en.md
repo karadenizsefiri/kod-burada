@@ -66,6 +66,12 @@ Windows PowerShell:
 
 The skill is copied to `~/.claude/skills/<name>` (or under `CLAUDE_CONFIG_DIR`). An installed skill is never overwritten unless you add `--guncelle` (`-Guncelle` in PowerShell), which moves the old copy to `~/.claude/skills-yedek/`. The command downloads and runs a script from this repository; read [kur.sh](kur.sh) or [kur.ps1](kur.ps1) first if you prefer.
 
+## Getting updates
+
+- Choose **Watch → Custom → Releases** at the top of this page (a GitHub account is required) to be notified of each new version.
+- Then run the install command again with `--guncelle` (`-Guncelle` in PowerShell), or `git pull` if you cloned the repository.
+- Changes are listed on the [releases page](https://github.com/karadenizsefiri/kod-burada/releases) and in each skill's `CHANGELOG.md`.
+
 ## Versioning
 
 Each skill is versioned on its own: `v.1.1` … `v.1.9`, then `v.2.1`. The version appears in the `SKILL.md` title, and the change is recorded in that skill's `CHANGELOG.md`.

@@ -166,6 +166,12 @@ Windows PowerShell:
 
 Sonra Claude Code'da "Ongun'a göre uyarla: …", "Özkan'a göre kur: …", "Sırbistan modeline göre kur: …" ya da "İmamoğlu modeline göre kur: …" deyin.
 
+## Güncellemelerden haberdar olmak
+
+- Bu sayfanın sağ üstünde **Watch → Custom → Releases** seçin (GitHub hesabı gerekir). Her yeni sürümde bildirim alırsınız.
+- Sürümü aldıktan sonra: kurulum komutunu `--guncelle` (PowerShell'de `-Guncelle`) ile yeniden çalıştırın. Depoyu klonladıysanız `git pull` yeterli.
+- Neyin değiştiği [sürümler sayfasında](https://github.com/karadenizsefiri/kod-burada/releases) ve her skill'in `CHANGELOG.md` dosyasında yazar.
+
 ## Etiket sistemi
 
 Her olgu satırı kimin söylediğini ve ne kadar güvenilir olduğunu taşır. Dört modelde ortak olanlar:
