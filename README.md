@@ -6,23 +6,28 @@ Umut Burada. Kod burada.
 
 Bu depo, bağımsız geliştiriciler birlikte büyütsün diye açıldı. Ülkesinin Cumhuriyet değerlerine yeniden dönmesi için tek çatı altında, kimseye bağlı olmadan katkı sunmak isteyen herkese açık: yazılımcılar, vibe coder'lar, kreatifler, iletişimciler, sosyal medya yöneticileri, öğrenciler ve her meslekten gönüllüler.
 
-## Üç açık skill, bir kilitli skill
+## Dört açık skill
 
-Depoda şu an üç açık Claude Code skill'i var. Üçü de bir işi belirli bir iletişim okulunun yöntemine göre kurar ve her önerinin dayanağını etiketleyerek gösterir.
+Depoda şu an dört açık Claude Code skill'i var. Dördü de bir işi belirli bir iletişim okulunun yöntemine göre kurar ve her önerinin dayanağını etiketleyerek gösterir.
 
 | Skill | Ne için var | Nerede kullanılır | Neye katkı sağlar |
 |---|---|---|---|
 | `ongun`: Murat Ongun iletişim modeli | Basın ilişkisi, sözcülük ve kriz yanıtı | Basın açıklaması, yalanlama ve düzeltme, tekzip, iddiaya hızlı yanıt, kriz planı | Yanlış bilginin belgeyle, hızlı ve tutarlı biçimde düzeltilmesine |
 | `ozkan`: Necati Özkan kampanya modeli | Kampanya stratejisi ve yaratıcı iş | Konumlandırma, lider hikâyesi, slogan, reklam filmi, mecra planı, saha ve gönüllü düzeni | Bir adayın ya da fikrin tek mesaj etrafında tutarlı bir kampanyaya dönüşmesine |
 | `sirbistan`: Sırbistan iletişim modeli (Otpor, CANVAS, 2024-2026 öğrenci hareketi) | Partisiz, şiddetsiz sivil kampanya | Talep metni, eylem takvimi, isim ve sembol, destek sütunları haritası, yaftaya karşılık | Parası ve arkası olmayan bir topluluğun somut bir talebi hukuka uygun, disiplinli ve sürdürülebilir bir kampanyaya çevirmesine |
+| `imamoglu`: İmamoğlu lider dili modeli ([tanıtım ve örnek yanıt](skills/imamoglu/README.md)) | Adayın duruşu ve konuşması | Sokak ve pazar, karşı mahalle, kürsü, canlı yayında saldırı, kriz anı, seçim gecesi | Bir adayın taklit etmeden, kendi mizacıyla dinleyen ve sözünü tutan bir lider gibi durmasına |
 
 Ajans tutamayan bir ilçe örgütü, bir gençlik kolu, bir sivil girişim ya da tek başına çalışan bir gönüllü de aynı yöntemle çalışabilsin diye.
 
-### 🔒 `imamoglu`: İmamoğlu lider dili modeli
+### Sırada iki model var
 
-Aday nasıl dursun, nasıl konuşsun: sokak, karşı mahalle, kürsü, canlı yayında saldırı, kriz anı, seçim gecesi. Dava ve hukuk bilgisi içerdiği için erişim kontrollüdür: burada yalnız tanıtımı durur, dosyaları bu depoda yoktur. [Tanıtım ve örnek yanıt](skills/imamoglu/README.md) · [Erişim iste](https://github.com/karadenizsefiri/kod-burada/issues/new?template=erisim-istegi.md)
+**1. Brezilya iletişim modeli.** Gerekçesi ve kapsamı: [issue #1](https://github.com/karadenizsefiri/kod-burada/issues/1).
 
-**Yakında: Brezilya iletişim modeli de eklenecek.**
+**2. Karşı Bülten: İletişim Başkanlığı ve DMM'ye karşılık modeli.** Olası bir erken seçim sürecinde İletişim Başkanlığı'nın ve Dezenformasyonla Mücadele Merkezi'nin (DMM) muhalefete karşı kullanabileceği yöntemlere hazırlık için. Bir açıklamayı parçalarına ayıracak, iddiayı belgeyle sınayacak, yanıt verip vermemeye karar verdirecek ve yanıtı hazırlayacak.
+
+İktidarın iletişim gücüne karşı mücadele etmek gerekiyor. Bunu belgeyle, hızla ve hukuk içinde yapacağız: belgesiz suçlama, sahte hesap ve karşı dezenformasyon yok. DMM'nin haklı çıktığı örnekler de modele girecek; yanıldıysak düzelteceğiz.
+
+İkisi de henüz yazılmadı. Kaynak, vaka ya da öneri için [issue açın](https://github.com/karadenizsefiri/kod-burada/issues).
 
 ## Dışarıda milyonlarca Ekrem var, milyonlarca Ongun var
 
@@ -50,7 +55,7 @@ Her öneri okunur. Kod burada; gerisi sende. Nasıl katkı verileceği: [CONTRIB
 
 ## İçerik
 
-Her açık model aynı yapıdadır: `SKILL.md` (giriş kapısı), `model/` (bilgi tabanı), `evals/` (sınama vakaları, çıktılar, puanlama).
+Her model aynı yapıdadır: `SKILL.md` (giriş kapısı), `model/` (bilgi tabanı), `evals/` (sınama vakaları, çıktılar, puanlama).
 
 ### `skills/ongun/`: Murat Ongun iletişim modeli
 
@@ -110,31 +115,52 @@ Otpor (1998-2000), CANVAS doktrini ve yayılımı, 2016-2024 ara dalgaları, 202
 | `model/GORUSME-SORULARI.md` | Boş alanları kapatacak görüşme soruları |
 | `model/akil-haritasi.mmd` | Modelin akıl haritası (Mermaid) |
 
-### 🔒 `skills/imamoglu/`: İmamoğlu lider dili modeli
+### `skills/imamoglu/`: İmamoğlu lider dili modeli
 
-Yalnız `README.md` (tanıtım, örnek yanıt, sınama özeti). `SKILL.md` ve `model/` kilitli depodadır.
+12 dosyada 486 kaynaklı kart. Veri kesim tarihi 30.12.2026.
+
+| Yol | Ne |
+|---|---|
+| `README.md` | Tanıtım, örnek yanıt, sınama özeti |
+| `SKILL.md` | Giriş kapısı: okuma sırası, kod tablosu, çıktı kuralları |
+| `model/MODEL.md` | Çekirdek model: 18 ilke, uyarlama, sınırlar |
+| `model/LIDER-GIBI-DUSUN.md` | Düşünme sırası, etiketler, yanıt şablonu |
+| `model/AN-KUTUPHANESI.md` | Belgelenmiş anlar ve kaynakları |
+| `model/SAHNE-VE-TEMAS.md` | Kürsü, sokak, beden ve yer |
+| `model/KARSI-MAHALLE.md` | Oy vermeyen seçmenle temas |
+| `model/DIL-DERLEMI.md` | Konuşma dilinin kalıpları |
+| `model/YANIT-REPERTUVARI.md` | Saldırıya ve yaftaya aday yanıtları |
+| `model/KRIZ-VE-BASKI.md` | Kriz ve baskı anında liderin sözü |
+| `model/DIJITAL-VARLIK.md` | Adayın dijital varlığı |
+| `model/HATALAR-VE-ELESTIRILER.md` | Hatalar, eleştiriler, taklit edilmeyecekler |
+| `model/KANIT-TABANI.md` | Araştırma bulguları ve sınırları |
+| `model/KURESEL-EMSALLER.md` | Dünyadan emsaller |
+| `model/HUKUKI-CERCEVE.md` | Adayın sözünü ve temasını ilgilendiren hukuk |
+| `model/GUNCEL-DURUM.md` | Parti, adaylık ve dava durumu; yalnız olgu ve tarih |
+| `model/GORUSME-SORULARI.md` | Boş alanları kapatacak görüşme soruları |
+| `model/akil-haritasi.mmd` | Modelin akıl haritası (Mermaid) |
 
 ## Kurulum
 
-İstediğiniz modelin klasörünü `~/.claude/skills/` altına kopyalayın (Windows: `%USERPROFILE%\.claude\skills\`). Komutlar depo kökünde çalıştırılır ve üç açık modeli birden kurar. `imamoglu` bu komutla kurulmaz; erişim isteği gerekir.
+İstediğiniz modelin klasörünü `~/.claude/skills/` altına kopyalayın (Windows: `%USERPROFILE%\.claude\skills\`). Komutlar depo kökünde çalıştırılır ve dört modeli birden kurar.
 
 Bash:
 
 ```bash
-mkdir -p ~/.claude/skills && cp -r skills/ongun skills/ozkan skills/sirbistan ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -r skills/ongun skills/ozkan skills/sirbistan skills/imamoglu ~/.claude/skills/
 ```
 
 PowerShell:
 
 ```powershell
-New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null; Copy-Item -Recurse skills\ongun, skills\ozkan, skills\sirbistan "$env:USERPROFILE\.claude\skills\"
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null; Copy-Item -Recurse skills\ongun, skills\ozkan, skills\sirbistan, skills\imamoglu "$env:USERPROFILE\.claude\skills\"
 ```
 
-Sonra Claude Code'da "Ongun'a göre uyarla: …", "Özkan'a göre kur: …" ya da "Sırbistan modeline göre kur: …" deyin.
+Sonra Claude Code'da "Ongun'a göre uyarla: …", "Özkan'a göre kur: …", "Sırbistan modeline göre kur: …" ya da "İmamoğlu modeline göre kur: …" deyin.
 
 ## Etiket sistemi
 
-Her olgu satırı kimin söylediğini ve ne kadar güvenilir olduğunu taşır. Üç modelde ortak olanlar:
+Her olgu satırı kimin söylediğini ve ne kadar güvenilir olduğunu taşır. Dört modelde ortak olanlar:
 
 | Etiket | Anlamı |
 |---|---|
@@ -170,6 +196,17 @@ Sırbistan modeline özgü:
 | `[İHTİYAT]` | Hukuk, güvenlik ya da etik riski; taklit edilmez, hukuka uygun karşılığı kullanılır |
 | `[KANIT: G/O/Z]` | Araştırma bulgusunun gücü: güçlü, orta, zayıf |
 
+İmamoğlu modeline özgü:
+
+| Etiket | Anlamı |
+|---|---|
+| `[KENDİ-BEYAN]` | Kendisinin ya da ekibinin anlatımı; tek taraflı |
+| `[İKTİDAR-BEYAN]` | İktidarın ya da iktidara yakın yayının anlatımı |
+| `[SAHA]` | Gözlenen, basının aktardığı olgu |
+| `[TEYİTSİZ]` | Doğrulanamadı; tek dayanak olmaz |
+| `[İHTİYAT]` | Hukuk ya da güvenlik riski |
+| `[KANIT: G/O/Z]` | Araştırma bulgusunun gücü: güçlü, orta, zayıf |
+
 Güven (Ongun ve Özkan modellerinde): `Y` yüksek (çok kaynaklı/teyitli), `O` orta (tek kaynak ya da yalnız beyan), `D` düşük (dolaylı/teyitsiz).
 
 ## Sınama durumu
@@ -179,16 +216,18 @@ Her skill, temiz bağlamlı bir ajanın görevi yapıp ayrı bir ajanın puanlad
 - Ongun: 6 vaka, 5 tur. T1–T3 GEÇTİ (2.–3. tur); T4–T6 son turda BELİRSİZ; KALDI yok. Son turdan sonraki 7 düzeltme henüz sınanmadı. Ayrıntı: `skills/ongun/evals/ciktilar/PUANLAMA.md`.
 - Özkan: 7 vaka, 4 tur. Yedi vakanın yedisi GEÇTİ (T4, T7 2. turda; T1–T3 3. turda; T5, T6 4. turda). 3. ve 4. tur kısmidir: yalnız kalan vakalar yeniden çalıştırıldı, son iki kural düzeltmesinden sonra T1–T4 ve T7 yeniden sınanmadı. Ayrıntı: `skills/ozkan/evals/ciktilar/PUANLAMA.md`.
 - Sırbistan: 7 vaka, 3 tur. Yedi vakanın yedisi GEÇTİ (T4 1. turda; T2, T3 2. turda; T1, T5, T6, T7 3. turda). 2. ve 3. tur kısmidir: yalnız kalan vakalar yeniden çalıştırıldı, son kural düzeltmelerinden sonra T2, T3 ve T4 yeniden sınanmadı. 3. turda ağır ya da orta atıf uyuşmazlığı çıkmadı; hafif notlar dosyada duruyor. Ayrıntı: `skills/sirbistan/evals/ciktilar/PUANLAMA.md`.
-- İmamoğlu (🔒): 11 vaka, 7 tur. 9 vaka son sınamasında GEÇTİ; T5 (dava sorusu) ve T7 (kriz anı) KALDI. Turlar kısmidir, son kılavuz düzeltmesi sınanmadı. Özet: `skills/imamoglu/README.md`.
+- İmamoğlu: 11 vaka, 7 tur. 9 vaka son sınamasında GEÇTİ; T5 (dava sorusu) ve T7 (kriz anı) KALDI. Turlar kısmidir, son kılavuz düzeltmesi sınanmadı. Ayrıntı: `skills/imamoglu/evals/ciktilar/PUANLAMA.md`.
 
 ## Bilinen sınırlar
 
-- İç işleyiş (onay zinciri, içerik takvimi, ekip, bütçe) üç modelde de boştur; yalnız görüşmeyle kapanır (`GORUSME-SORULARI.md`).
+- İç işleyiş (onay zinciri, içerik takvimi, ekip, bütçe) dört modelde de boştur; yalnız görüşmeyle kapanır (`GORUSME-SORULARI.md`).
 - Sırbistan: kaynakların büyük bölümü arama özetinden ve derlemelerden okundu; akademik bulguların çoğu ve vaka satırlarının önemli bir kısmı `[TEYİTSİZ]` taşır. Kullanmadan önce birincil kaynak açılıp teyit edilmelidir; bunları düzeltmek en değerli katkıdır.
 - Sırbistan: veri kesim tarihi 28.12.2026'dır. O tarihte hükümet kurulmamış, cumhurbaşkanlığı seçiminin kesin sonucu açıklanmamış, Novi Sad davasında duruşma günü belirlenmemişti; bu satırlar hızla eskir.
 - Sırbistan: öğrenci hareketinin iç tüzüğü, bütçesi ve CANVAS ile ilişkisi bilinmiyor; model bu konularda kesin cümle kurmaz.
 - Ongun: 2020–2024 dil ölçümü arşiv örneklemidir (n=99; 2019 ve 2025 yok); 2026 doğrudan ölçüm n=157. Harcama rakamlarında ikinci bağımsız kaynak yoktur.
 - Özkan: kitapların tam metni incelenmedi. Tanınırlık ve gönüllü rakamları yalnız kendi beyanıdır. Dünyadaki yöntemlerle bağ çoğunlukla benzerlik düzeyindedir, belgeli bağ azdır.
+- İmamoğlu: 259 yerde `[TEYİTSİZ]` etiketi vardır; bu satırlar kaynağı açılıp teyit edilmeden kullanılmamalıdır. Dava sorusu (T5) ve kriz anı (T7) yanıtlarında kartın kendisi de okunmalıdır.
+- İmamoğlu: veri kesim tarihi 30.12.2026'dır; dava satırları hızla eskir. Bilinen sonraki duruşmalar: 04.01.2027 (İBB davası), 29.01.2027 (diploma ceza davası), 14.04.2027 (bilirkişi davası). Casusluk davasının tarihi kaynaklarda çelişkilidir: 16.03.2027 ya da 26.03.2027.
 - Kampanya başarısı tek kişiye yazılmaz; hangi işin kime ait olduğu modellerde ayrı ayrı gösterilir.
 - Hukuki satırlar 4 Ocak 2027 ve 16 Mart 2027 duruşmalarından sonra güncellenmelidir.
 - Özkan modelinin sonradan eklenen dosyalarında (dil, zamanlama, hukuk, dijital, kıyas) `D` güvenli satırların bir kısmı tek kaynağa ya da arama özetine dayanır; kullanmadan önce bağlantı açılıp teyit edilmelidir. Bunları düzeltmek en kolay katkıdır.
@@ -196,8 +235,8 @@ Her skill, temiz bağlamlı bir ajanın görevi yapıp ayrı bir ajanın puanlad
 
 ## Yapılmayacaklar
 
-Skill'lerin kendi sınırı: belgesiz suçlama, ses veya görüntü taklidi (deepfake), sahte hesap, izinsiz kişisel veriyle toplu mesaj, kişisel ya da sağlık imalı aşağılama içeriği üretilmez. Sırbistan skill'i ayrıca şiddet, yol ya da bina kapatma, izinsiz afiş ve ifşa (kişisel bilgi yayma) planlamaz; hukuka uygun alternatifini verir.
+Skill'lerin kendi sınırı: belgesiz suçlama, ses veya görüntü taklidi (deepfake), sahte hesap, izinsiz kişisel veriyle toplu mesaj, kişisel ya da sağlık imalı aşağılama içeriği üretilmez. Sırbistan skill'i ayrıca şiddet, yol ya da bina kapatma, izinsiz afiş ve ifşa (kişisel bilgi yayma) planlamaz; hukuka uygun alternatifini verir. İmamoğlu skill'i onun ağzından metin, ses ya da görüntü üretmez, söylemediği sözü ona atfetmez, süren davalar hakkında hüküm kurmaz.
 
 ## Katkı ve lisans
 
-Depoya doğrudan yazma yoktur; issue açın ya da fork + pull request gönderin ([CONTRIBUTING.md](CONTRIBUTING.md)). Lisans: [MIT](LICENSE). MIT yalnız bu depodaki dosyaları kapsar; kilitli İmamoğlu modeli MIT kapsamında değildir.
+Depoya doğrudan yazma yoktur; issue açın ya da fork + pull request gönderin ([CONTRIBUTING.md](CONTRIBUTING.md)). Lisans: [MIT](LICENSE).

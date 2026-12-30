@@ -1,10 +1,8 @@
-# 🔒 İmamoğlu lider dili modeli
+# İmamoğlu lider dili modeli
 
 Bir adayın nasıl duracağını ve nasıl konuşacağını, Ekrem İmamoğlu'nun kamuya açık pratiğinden çıkarılan ilkelerle ve **adayın kendi mizacına uyarlayarak** kuran Claude Code skill'i.
 
-Bu sayfa tanıtımdır. Dava ve hukuk bilgisi içerdiği için modelin dosyalarına erişim kontrollüdür; dosyalar bu depoda yoktur.
-
-**[🔒 Erişim iste](https://github.com/karadenizsefiri/kod-burada/issues/new?template=erisim-istegi.md)**
+Kurulum: klasörü `~/.claude/skills/` altına kopyalayın, sonra "İmamoğlu modeline göre kur: …" deyin. Giriş kapısı [SKILL.md](SKILL.md), çekirdek [model/MODEL.md](model/MODEL.md).
 
 ## Ne işe yarar
 
@@ -25,7 +23,7 @@ Kardeş modellerden farkı: `ongun` sözcünün ne diyeceğini, `ozkan` kampanya
 
 ## Örnek yanıt
 
-Sınamadaki "pazarda utangaç aday" vakasının ham çıktısı. Parantez içindeki kodlar kilitli depodaki kartlara gider.
+Sınamadaki "pazarda utangaç aday" vakasının ham çıktısı. Parantez içindeki kodlar `model/` klasöründeki kartlara gider.
 
 > **Hamle [ÇIKARIM]:** Nutuk attırmayın; aday pazarda üç soruyla dinlesin, not aldırsın, döneceği günü söylesin.
 >
@@ -65,6 +63,7 @@ Modelin bilmediğini nasıl söylediğine bir örnek. Slogan ve kampanya kitabı
 - Kalan iki vaka: dava sorusu (T5) ve kriz anı (T7). Yanıt, dayandığı karttaki bir etiketi ya da koşulu düşürdü. Hukuk satırlarında kartın kendisi okunmalıdır.
 - Her turda bütün vakalar çalıştırılmadı. Son kılavuz düzeltmesi sınanmadı; geçen vakalar da sonraki küçük değişikliklerle yeniden çalıştırılmadı.
 - Ölçütlerin bir kısmı turlar arasında netleştirildi, üç vaka sonradan eklendi. İnsan puanlaması yapılmadı.
+- Vakalar: [evals/vakalar.md](evals/vakalar.md). Ham çıktılar ve puanlar: [evals/ciktilar/](evals/ciktilar/). Bazı çıktılarda adı geçen `genclik` skill'i bu depoda yayımlanmadı.
 
 ## Modelin yapmadıkları
 
@@ -75,10 +74,4 @@ Modelin bilmediğini nasıl söylediğine bir örnek. Slogan ve kampanya kitabı
 
 Kamuya açık kaynaklardan derlenmiş bağımsız bir analizdir. Ekrem İmamoğlu, İBB, CHP ya da herhangi bir kişi ve kurumla bağlantısı yoktur, onayını taşımaz. Hukuk notları hukuki tavsiye değildir.
 
-## Erişim nasıl işler
-
-1. [Erişim isteği](https://github.com/karadenizsefiri/kod-burada/issues/new?template=erisim-istegi.md) açın: rolünüz ve ne için kullanacağınız. Kayıt herkese açıktır; telefon, e-posta ya da parti üyeliği yazmayın.
-2. İstek tek tek okunur; her istek kabul edilmeyebilir.
-3. Kabul edilirse GitHub hesabınıza davet gelir. Kilitli depo açılış hazırlığındadır; ilk davetler depo açılınca gönderilir.
-
-Bu tanıtım sayfası MIT lisanslıdır. Kilitli depo MIT kapsamında değildir; dosyaları izinsiz paylaşılamaz.
+Dava satırları hızla eskir: kullanmadan önce [model/GUNCEL-DURUM.md](model/GUNCEL-DURUM.md) içindeki tarihleri güncel kaynaktan kontrol edin. Düzeltme için issue ya da pull request açın.
